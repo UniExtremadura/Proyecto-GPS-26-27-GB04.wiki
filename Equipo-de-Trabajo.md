@@ -1,6 +1,8 @@
-# Roles del Equipo
----
+En esta sección, indicaremos la estructura del proyecto desde quien forma parte de él.
 
+# Roles del Equipo
+
+---
 # Team Charter
 ---
 
