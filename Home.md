@@ -4,4 +4,4 @@
 
 ---
 
-# Descripción general
+# Descripción del proyecto
