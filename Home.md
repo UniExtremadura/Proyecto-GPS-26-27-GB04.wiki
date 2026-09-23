@@ -1,5 +1,6 @@
 Bienvenido a la Wiki del Proyecto GPS GB04
 Aquí está toda la información sobre cómo planificamos, desarrollamos y gestionamos el proyecto, separada por bloques para que sea fácil de leer.
+
 ---
 # Índice Wiki
 - [Sección 1: Equipo de Trabajo](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Equipo-de-Trabajo)
