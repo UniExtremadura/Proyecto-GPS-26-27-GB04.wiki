@@ -5,8 +5,8 @@
 Participantes:
 - Celia González Cerrato
 - David Muñoz Torrero Pérez
-- Adrián 
-- Jose Antonio
+- Adrián Muñoz Ruiz
+- Jose Antonio Ramos Barragan
 Un miembro no pudo asistir a la reunión por causa justificada.
 
 Objetivos:
