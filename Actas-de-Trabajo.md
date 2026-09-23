@@ -1,6 +1,6 @@
 # Práctica 1
 
-## Primera acta: Miércoles 23 de Septiembre
+### Primera acta: Miércoles 23 de Septiembre
 
 Participantes:
 - 
