@@ -1,1 +1,1 @@
-Welcome to the Proyecto-GPS-26-27-GB04 wiki!
+(Debemos documentar todo el proceso y detallando las justificaciones de las decisiones tomadas.)
