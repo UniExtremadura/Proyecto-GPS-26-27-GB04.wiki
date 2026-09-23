@@ -1,1 +1,0 @@
-Primera práctica del Proyecto-GPS-26-27-GB04
