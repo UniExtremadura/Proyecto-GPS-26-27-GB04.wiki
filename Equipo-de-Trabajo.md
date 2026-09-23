@@ -1,7 +1,7 @@
 # Roles del Equipo
 ---
 
-# Team charter
+# Team Charter
 ---
 
 # Métodos de Comunicación
