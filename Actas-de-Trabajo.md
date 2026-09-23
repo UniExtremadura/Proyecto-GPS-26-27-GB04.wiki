@@ -10,9 +10,9 @@ Participantes:
 Un miembro no pudo asistir a la reunión por causa justificada.
 
 Objetivos:
-- [] Crear la estructura básica de la Wiki
-- [] Definir el Team Charter
-- [] Repartir los roles de desarrollo
+- [ ] Crear la estructura básica de la Wiki
+- [ ] Definir el Team Charter
+- [ ] Repartir los roles de desarrollo
 
 Decisiones:
 - 
