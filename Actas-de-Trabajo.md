@@ -15,7 +15,6 @@ Objetivos:
 - [ ] Repartir los roles de desarrollo
 
 Decisiones:
-- 
 
 ---
 
