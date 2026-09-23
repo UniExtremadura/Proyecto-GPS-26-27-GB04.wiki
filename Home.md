@@ -9,4 +9,5 @@ Aquí está toda la información sobre cómo planificamos, desarrollamos y gesti
 - [Sección 4: Informes de cada Práctica](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Informes-Pr%C3%A1cticas)
 
 ---
-# Descripción del Proyecto
+# Descripción General del Proyecto
+Este documento sirve como índice y punto de partida del proyecto nuestro proyecto de GPS. En cada apartado detallamos un aspecto diferente, desde la idea de la empresa hasta la planificación y el trabajo del equipo, dándote una visión global y bien estructurada.
