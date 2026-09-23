@@ -2,19 +2,19 @@
 
 ## Primera acta: Miércoles 23 de Septiembre
 
-*Participantes:*
+Participantes:
 - 
 - 
 - Celia González Cerrato
-- 
+- David Muñoz Torrero Pérez
 Un miembro no pudo asistir a la reunión por causa justificada.
 
-**Objetivos:**
-[] Crear la estructura básica de la Wiki
-[] Definir el Team Charter
-[] Repartir los roles de desarrollo
+Objetivos:
+- [] Crear la estructura básica de la Wiki
+- [] Definir el Team Charter
+- [] Repartir los roles de desarrollo
 
-**Decisiones: **
+Decisiones:
 - 
 
 ---
