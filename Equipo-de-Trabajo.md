@@ -1,11 +1,11 @@
 En esta sección, indicaremos la estructura del proyecto desde quien forma parte de él.
 
 # Roles del Equipo
-- Product Owner:
-- Lead Techs:
-- DevOps/QA:
-- Scrum Master:
-- Developer:
+- Product Owner: Celia Gonzalez Cerrato
+- Lead Techs: José Antonio Ramos Barragán
+- DevOps/QA: Adrián Muñoz Ruiz
+- Scrum Master: David Muñoz Torrero Pérez
+- Developer: María Belén Muñoz Ortiz
 
 # Team Charter
 ## Canales de comunicación síncrona y asíncrona y tiempo esperado de respuesta.
@@ -46,15 +46,3 @@ Se usará Github para la documentación del proyecto, tanto en los respectivos M
 
 Se utilizará Google Drive para intercambiar documentos necesarios, en una carpeta compartida
 
-
-# Métodos de Comunicación
----
-
-# Frecuencia de Reuniones
----
-
-# Herramientas de Colaboración
----
-
-# Métodos para Resolver Conflictos
----
