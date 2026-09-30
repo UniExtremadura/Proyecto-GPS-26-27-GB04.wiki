@@ -6,8 +6,8 @@ En esta sección, indicaremos la estructura del proyecto desde quien forma parte
 | Rol | Responsable | Descripción |
 | :--- | :--- | :--- |
 | **Product Owner** | Celia González Cerrato | Define la visión del producto, prioriza el backlog y gestiona a los stakeholders para maximizar el valor. |
-| **Lead Tech** | José Antonio Ramos Barragán | Define la arquitectura y estándares técnicos. Supervisa la calidad del código y gestiona la deuda técnica. |
-| **DevOps / QA** | Adrián Muñoz Ruiz | Gestiona el CI/CD, los despliegues, los entornos y define la estrategia integral de pruebas. |
+| **Lead Tech** | José Antonio Ramos Barragán | Define la arquitectura y estándares técnicos y supervisa la calidad del código. |
+| **DevOps / QA** | Adrián Muñoz Ruiz | Gestiona el CI/CD, los despliegues, los entornos y define la estrategia de pruebas. |
 | **Scrum Master** | David Muñoz Torrero Pérez | Facilita las ceremonias ágiles, protege el proceso del equipo y fomenta la mejora continua. |
 | **Developer** | María Belén Muñoz Ortiz | Implementa funcionalidades y corrige errores asegurando la entrega de valor según los estándares técnicos. |
 
