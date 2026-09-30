@@ -2,19 +2,29 @@
 
 ## Primera acta: Miércoles 23 de Septiembre
 
-Participantes:
+### Participantes:
 - Celia González Cerrato
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
 - Jose Antonio Ramos Barragan
 Un miembro no pudo asistir a la reunión por causa justificada.
 
-Objetivos:
+### Objetivos:
 - [x] Crear la estructura básica de la Wiki
 - [x] Definir el Team Charter
 - [ ] Repartir los roles de desarrollo
 
-Decisiones:
+### Decisiones:
+Se ha definido un borrador Team Charter para el proyecto. Los principales canales de comunicación utilizados serán el chat grupal de Whatsapp y el envío de correos al profesor. En cuanto a las faltas de asistencia, se ha definido que deberán ser comunicadas con antelación y en caso de desentendimiento por parte de uno de los miembros, se comunicaría al profesor para tomar las medidas necesarias.
+
+## Segunda acta: Miércoles 30 de Septiembre
+### Participantes:
+- Celia González Cerrato
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- Jose Antonio Ramos Barragan
+
 
 ---
 
