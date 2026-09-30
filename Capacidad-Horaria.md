@@ -16,7 +16,7 @@ Aquí detallamos las horas diarias de cada integrante para un sprint normal de 5
 
 > **Nota:** Las "horas-esfuerzo disponibles" salen de coger nuestras horas base y restarles el tiempo que dedicamos a otras asignaturas, asuntos personales y tareas de gestión o reuniones de Scrum.
 
-## Justificación de los tiempos descontados
+## Justificación de los Tiempos Descontados
 
 Para cumplir con lo que pide la práctica, no hemos restado el mismo porcentaje de tiempo a todo el mundo de forma automática. Hemos ajustado los descuentos a la situación real y al rol de cada persona:
 
