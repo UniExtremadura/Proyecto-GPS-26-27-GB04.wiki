@@ -8,6 +8,7 @@ En esta sección, indicaremos la estructura del proyecto desde quien forma parte
 - Developer: María Belén Muñoz Ortiz
 
 # Team Charter
+---
 ## Canales de comunicación síncrona y asíncrona y tiempo esperado de respuesta.
 Se emplearán canales de comunicación como el uso de un chat grupal en whatsapp y Discord donde todos los integrantes pueden participar en la conversación o llamadas en línea para realizar reuniones. En estos casos el tiempo de respuesta esperado es mínimo, de un hora como máximo en el caso del chat grupal.
 
