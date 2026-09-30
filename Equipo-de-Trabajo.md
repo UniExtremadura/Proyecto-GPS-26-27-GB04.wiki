@@ -14,7 +14,7 @@ Se emplearán canales de comunicación como el uso de un chat grupal en whatsapp
 Como canal de comunicación asíncrono se va a emplear el envío de correos electrónicos. Este canal se utilizará principalmente para comunicarse con el profesor. El tiempo de respuesta esperado es de un día o dos como mucho.
 
 ## Frecuencia, duración y finalidad de las reuniones.
-Las reuniones se realizarán en el horario de clase (4 horas semanales) y de forma extraescolar durante los fines de semana (con media de 1 hora, pero puede ser más dependiendo del tema de reunión). En fechas cercanas a la entrega, las reuniones se organizarán con mayor frecuencia de forma extraordinaria y se comunicarán por los respectivos medios de comunicación.
+Las reuniones se realizarán en el horario de clase (4 horas semanales) y de forma extraescolar durante los fines de semana (con media de 2 hora, pero puede ser más dependiendo del tema de reunión). En fechas cercanas a la entrega, las reuniones se organizarán con mayor frecuencia de forma extraordinaria y se comunicarán por los respectivos medios de comunicación.
 
 ## Horarios, disponibilidad y procedimiento para comunicar ausencias.
 Las reuniones extraescolares se realizarán en horario de tarde, aunque podrá variar dependiendo de la disponibilidad de los miembros del equipo.
