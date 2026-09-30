@@ -12,7 +12,7 @@
 ### Objetivos:
 - [x] Crear la estructura básica de la Wiki
 - [x] Definir el Team Charter
-- [x] Repartir los roles de desarrollo
+- [ ] Repartir los roles de desarrollo
 
 ### Decisiones:
 Se ha definido un borrador Team Charter para el proyecto. Los principales canales de comunicación utilizados serán el chat grupal de Whatsapp y el envío de correos al profesor. En cuanto a las faltas de asistencia, se ha definido que deberán ser comunicadas con antelación y en caso de desentendimiento por parte de uno de los miembros, se comunicaría al profesor para tomar las medidas necesarias.
@@ -30,9 +30,12 @@ Se ha definido un borrador Team Charter para el proyecto. Los principales canale
 ### Objetivos:
 - [x] Terminar de definir la práctica de la semana 1.
 - [x] Comenzar las tareas de la segunda semana.
+- [x] Repartir los roles de desarrollo
 
 ### Decisiones:
 Se han terminado de redactar los archivos `constitution.md`, `mission.md` y `goals.md`. Se ha definido la misión principal del proyecto, una web de temática 'friki' para realizar compras u organizar eventos. Además, se han establecido diferentes metas a seguir y la estructura general de los diversos cambios que se implementarán más adelante.
+
+Se han terminado de repartir los roles de equipo entre los diferentes miembros del grupo.
 
 Así, se da por finalizada la tarea de la primera semana para la Práctica 1.
 
