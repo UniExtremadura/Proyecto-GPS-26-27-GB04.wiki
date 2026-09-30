@@ -1,7 +1,7 @@
 En esta sección, indicaremos la estructura del proyecto desde quien forma parte de él.
 
 # Roles del Equipo
-- Product Owner: Celia Gonzalez Cerrato
+- Product Owner: Celia González Cerrato
 - Lead Techs: José Antonio Ramos Barragán
 - DevOps/QA: Adrián Muñoz Ruiz
 - Scrum Master: David Muñoz Torrero Pérez
