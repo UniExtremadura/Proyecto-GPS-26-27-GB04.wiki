@@ -28,7 +28,11 @@ Se ha definido un borrador Team Charter para el proyecto. Los principales canale
 - Jose Antonio Ramos Barragan
 
 ### Objetivos:
-- [ ] Terminar de definir la práctica de la semana 1.
+- [ x ] Terminar de definir la práctica de la semana 1.
+- [ x ] Comenzar las tareas de la segunda semana.
+
+### Decisiones:
+Se han terminado de redactar los archivos `constitution.md`, `mission.md` y `goals.md`. Se ha definido la misión principal del proyecto, una web de temática 'friki' para realizar compras u organizar eventos. Además, se han establecido diferentes metas a seguir y la estructura general de los diversos cambios que se implementarán más adelante.
 
 
 ---
