@@ -40,11 +40,7 @@ Se han terminado de repartir los roles de equipo entre los diferentes miembros d
 Así, se da por finalizada la tarea de la primera semana para la Práctica 1.
 
 
----
-
-# Práctica 2
-
-## Tercera acta: Jueves 30 de Septiembre
+## Tercera acta: Jueves 1 de Octubre
 
 ### Participantes:
 - Celia González Cerrato
@@ -59,6 +55,10 @@ Así, se da por finalizada la tarea de la primera semana para la Práctica 1.
 - [ ] MoSCoW prioritization
 
 ### Decisiones:
+Se han registrado los requisitos en el excel y anotado la disponibilidad de cada integrante.
+
+
+# Práctica 2
 
 
 
