@@ -44,4 +44,22 @@ Así, se da por finalizada la tarea de la primera semana para la Práctica 1.
 
 # Práctica 2
 
+## Tercera acta: Jueves 30 de Septiembre
+
+### Participantes:
+- Celia González Cerrato
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- Jose Antonio Ramos Barragan
+
+### Objetivos:
+- [x] Calcular disponibilidad de cada integrante y equipo
+- [ ] Detallar los requisitos del sistema (épicas e historias de usuario)
+- [ ] MoSCoW prioritization
+
+### Decisiones:
+
+
+
 # Práctica 3
