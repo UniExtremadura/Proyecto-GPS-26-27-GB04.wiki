@@ -7,6 +7,7 @@ Aquí está toda la información sobre cómo planificamos, desarrollamos y gesti
 - [Sección 2: Empresa Seleccionada](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Empresa-Seleccionada)
 - [Sección 3: Actas de Trabajo](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Actas-de-Trabajo)
 - [Sección 4: Informes de cada Práctica](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Informes-Pr%C3%A1cticas)
+- [Sección 5: Capacidad Horaria](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Capacidad-Horaria)
 
 ---
 # Descripción General del Proyecto
