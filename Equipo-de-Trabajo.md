@@ -18,6 +18,7 @@ Las reuniones se realizarán en el horario de clase (4 horas semanales) y de for
 
 ## Horarios, disponibilidad y procedimiento para comunicar ausencias.
 Las reuniones extraescolares se realizarán en horario de tarde, aunque podrá variar dependiendo de la disponibilidad de los miembros del equipo.
+
 Las ausencias se deberán comunicar con una  antelación de dos días a la reunión para poder realizar una organización acorde.
 
 ## Forma de adoptar y registrar decisiones.
@@ -25,7 +26,9 @@ Las decisiones se tomarán en base a la resolución de los objetivos del proyect
 
 ## Gestión de conflictos, feedback y desacuerdos técnicos.
 Para la gestión de conflictos se emplearán técnicas ya aprendidas en asignaturas anteriores. Dependiendo del tipo de conflicto identificado se empleará la técnica de resolución adecuada: acuerdo, compromiso, votación… 
+
 Para el feedback se organizarán reuniones de revisión en las cuales cada uno de los miembros podrá aportar sus sugerencias sobre diversos aspectos del proyecto.
+
 En caso de que un miembro se “desentienda” del proyecto, se dará un aviso al miembro en cuestión. En caso de no haber respuesta o que la falta de participación continúe, se procederá a comunicar al profesor correspondiente dicha ausencia y desinterés para implantar las medidas adecuadas.
 
 ## Acuerdos de calidad, límite de trabajo en curso y uso de herramientas.
