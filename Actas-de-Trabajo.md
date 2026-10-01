@@ -2,37 +2,37 @@
 
 ## Primera acta: Miércoles 23 de Septiembre
 
-### Participantes:
+### Participantes
 - Celia González Cerrato
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
 - Jose Antonio Ramos Barragan
 - Un miembro no pudo asistir a la reunión por causa justificada.
 
-### Objetivos:
+### Objetivos
 - [x] Crear la estructura básica de la Wiki
 - [x] Definir el Team Charter
 - [ ] Repartir los roles de desarrollo
 
-### Decisiones:
+### Decisiones
 Se ha definido un borrador Team Charter para el proyecto. Los principales canales de comunicación utilizados serán el chat grupal de Whatsapp y el envío de correos al profesor. En cuanto a las faltas de asistencia, se ha definido que deberán ser comunicadas con antelación y en caso de desentendimiento por parte de uno de los miembros, se comunicaría al profesor para tomar las medidas necesarias.
 
 
 ## Segunda acta: Miércoles 30 de Septiembre
 
-### Participantes:
+### Participantes
 - Celia González Cerrato
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
 - Jose Antonio Ramos Barragan
 
-### Objetivos:
+### Objetivos
 - [x] Terminar de definir la práctica de la semana 1.
 - [x] Comenzar las tareas de la segunda semana.
 - [x] Repartir los roles de desarrollo
 
-### Decisiones:
+### Decisiones
 Se han terminado de redactar los archivos `constitution.md`, `mission.md` y `goals.md`. Se ha definido la misión principal del proyecto, una web de temática 'friki' para realizar compras u organizar eventos. Además, se han establecido diferentes metas a seguir y la estructura general de los diversos cambios que se implementarán más adelante.
 
 Se han terminado de repartir los roles de equipo entre los diferentes miembros del grupo.
@@ -42,20 +42,22 @@ Así, se da por finalizada la tarea de la primera semana para la Práctica 1.
 
 ## Tercera acta: Jueves 1 de Octubre
 
-### Participantes:
+### Participantes
 - Celia González Cerrato
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
 - Jose Antonio Ramos Barragan
 
-### Objetivos:
+### Objetivos
 - [x] Calcular disponibilidad de cada integrante y equipo
-- [ ] Detallar los requisitos del sistema (épicas e historias de usuario)
-- [ ] MoSCoW prioritization
+- [x] Detallar los requisitos del sistema (épicas e historias de usuario)
+- [x] MoSCoW prioritization
 
-### Decisiones:
-Se han registrado los requisitos en el excel y anotado la disponibilidad de cada integrante.
+### Decisiones
+Se ha registrado la disponibilidad de cada uno de los integrantes del grupo, teniendo en cuenta las horas dedicadas a otros trabajos y el tiempo personal del que se dispone. Además, se ha elaborado una amplia lista de requisitos basados en épicas e historias de usuario para definir las funciones del proyecto, asignando a cada uno un nivel de prioridad empleando la técnica de MoSCoW.
+
+Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 
 
 # Práctica 2
