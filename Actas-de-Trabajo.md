@@ -74,7 +74,7 @@ Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 - [ ] Terminar sesión 2
 
 ### Decisiones
-Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidido separar el trabajo restante a los diferentes miembros, como la realización del Definition of Done, Definition of Ready, y la documentación a fondo de las Épicas e Historias
+Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidido separar el trabajo restante a los diferentes miembros, como la realización del Definition of Done, Definition of Ready, y la documentación a fondo de las Épicas e Historias. Además, se ha creado un diagrama de dependencias de las distintas historias de usuario.
 
 # Práctica 2
 
