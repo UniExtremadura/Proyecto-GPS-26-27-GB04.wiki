@@ -24,6 +24,7 @@ De esta forma, la tabla de épicas figura así:
 | **EP-07** | **Soporte y contacto:** Permite a los usuarios reportar incidencias o consultar dudas. | **Should:** No es una funcionalidad base, pero permite mejorar la comunicación y la fiabilidad del proyecto. | 3 | Ninguna |
 
 ## 2. Historias de Usuario
+A partir de las épicas de usuario, se han podido delimitar un conjunto de historias de usuarios. Estas historias de usuario tienen un identificador, la épica de la que derivan, una historia de usuario, una prioridad utilizando el esquema MoSCoW anteriormente descrito y la justificación de dicha historia, junto con la estimación en horas de la tarea y las dependencias que tiene.
 
 | ID | Épica | Historia de Usuario | Prioridad (MoSCoW) y Justificación | Est. (h) | Dep. |
 | :--- | :--- | :--- | :--- | :--- | :--- |
