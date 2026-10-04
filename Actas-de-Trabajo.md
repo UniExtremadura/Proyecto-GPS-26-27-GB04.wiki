@@ -67,6 +67,7 @@ Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
 - Jose Antonio Ramos Barragan
+- Celia González Cerrato
 
 ### Objetivos
 - [x] Revisar y finalizar Épicas e Historias.
