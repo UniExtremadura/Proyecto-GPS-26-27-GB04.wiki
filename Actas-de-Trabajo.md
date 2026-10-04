@@ -60,6 +60,21 @@ Se ha registrado la disponibilidad de cada uno de los integrantes del grupo, ten
 Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 
 
+## Cuarta acta: Domingo 4 de Octubre
+
+### Participantes
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- Jose Antonio Ramos Barragan
+
+### Objetivos
+- [x] Revisar y finalizar Épicas e Historias.
+- [ ] Terminar sesión 2
+
+### Decisiones
+Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidido separar el trabajo restante a los diferentes miembros, como la realización del Definition of Done, Definition of Ready, y la documentación a fondo de las Épicas e Historias
+
 # Práctica 2
 
 
