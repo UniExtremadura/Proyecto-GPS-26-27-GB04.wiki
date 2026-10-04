@@ -44,7 +44,7 @@ A partir de las épicas de usuario, se han podido delimitar un conjunto de histo
 | **US-14** | EP-07 | **Formulario de contacto:** Como usuario, quiero rellenar un formulario para enviar incidencias a la tienda. | **Should:** Ofrece una vía oficial de comunicación y ayuda. | 1 | Ninguna |
 | **US-15** | EP-07 | **Ver FAQs:** Como usuario, quiero leer una sección de preguntas frecuentes para resolver dudas rápidas. | **Should:** Reduce la carga de trabajo de soporte técnico. | 2 | Ninguna |
 
-### Diagrama de dependencias
+## Diagrama de dependencias
 Se ha definido el siguiente diagrama de dependencias de las historias de usuario para ver la estructura de estas de una forma más clara y visual:
 
 ![Dependencias](https://i.imgur.com/fcCaPlV.jpeg)
