@@ -1,6 +1,17 @@
 # Product Backlog
 
 ## 1. Catálogo de Épicas
+Se han definido varias épicas e historias de usuario para obtener una primera lista detallada de requisitos que añadir al proyecto durante su desarrollo. Cada Épica tiene un identificador, una descripción y una justificación, además de la estimación en horas que podría tardarse en implementar la épica y sus dependencias.
+
+Se ha utilizado como medida para identificar las prioridades la escala de MoSCoW, siguiendo la siguiente regla:
+| MoSCoW | Rango de escala |
+| :--- | :--- |
+| Must Have | 8-10 |
+| Should Have | 5-7 |
+| Could Have | 2-4 | 
+| Won't Have | 0-1 |
+
+De esta forma, la tabla de épicas figura así:
 
 | Identificador | Épica (Descripción) | Prioridad (MoSCoW) y Justificación | Est. (h) | Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
