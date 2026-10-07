@@ -91,7 +91,7 @@ Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidid
 - [ ] Comenzar la semana 3
 
 ### Decisiones
-
+El miembro Celia González ha realizado la configuración de los agentes, a su vez hemos realizado el reporte de los requisitos.
 
 
 # Práctica 2
