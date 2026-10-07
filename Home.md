@@ -9,6 +9,7 @@ Aquí está toda la información sobre cómo planificamos, desarrollamos y gesti
 - [Sección 4: Informes de cada Práctica](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Informes-Pr%C3%A1cticas)
 - [Sección 5: Capacidad Horaria](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Capacidad-Horaria)
 - [Sección 6: Requisitos](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Requisitos)
+- [Sección 7: Revisiones y Trazabilidad](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Revisiones)
 
 ---
 # Descripción General del Proyecto
