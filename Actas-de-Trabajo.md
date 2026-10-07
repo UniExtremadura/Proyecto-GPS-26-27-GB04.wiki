@@ -76,6 +76,24 @@ Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 ### Decisiones
 Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidido separar el trabajo restante a los diferentes miembros, como la realización del Definition of Done, Definition of Ready, y la documentación a fondo de las Épicas e Historias. Además, se ha creado un diagrama de dependencias de las distintas historias de usuario.
 
+
+## Quinta acta: Miercoles 7 de Octubre
+
+### Participantes
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- Jose Antonio Ramos Barragan
+- Celia González Cerrato
+
+### Objetivos
+- [x] Revisar la sesión 2
+- [ ] Comenzar la semana 3
+
+### Decisiones
+
+
+
 # Práctica 2
 
 
