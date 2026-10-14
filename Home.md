@@ -14,5 +14,5 @@ Aquí está toda la información sobre la planificación, desarrollo y gestión 
 
 ---
 # Descripción General del Proyecto
-<img src="https://i.imgur.com/mxv4oqx.jpeg" style="width:30;">
+<img src="https://i.imgur.com/mxv4oqx.jpeg" style="width:30px;">
 Este documento sirve como índice y punto de partida de nuestro proyecto de GPS. En cada apartado detallamos un aspecto diferente, desde la idea de la empresa hasta la planificación y el trabajo del equipo, dándote una visión global y bien estructurada.
