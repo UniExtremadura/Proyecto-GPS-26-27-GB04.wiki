@@ -49,4 +49,4 @@ A partir de las épicas de usuario, se han podido delimitar un conjunto de histo
 ## Diagrama de dependencias
 Se ha definido el siguiente diagrama de dependencias de las historias de usuario para ver la estructura de estas de una forma más clara y visual:
 
-![Dependencias](https://drive.google.com/file/d/1oRvcdhVe4Tl9OCPh_lqaB2tJVFM1Xzrr/view)
+![Dependencias](https://imgur.com/a/Ip3qEr5)
