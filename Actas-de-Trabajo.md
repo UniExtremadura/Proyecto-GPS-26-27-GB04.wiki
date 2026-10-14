@@ -93,6 +93,24 @@ Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidid
 ### Decisiones
 El miembro Celia González ha realizado la configuración de los agentes, a su vez hemos realizado el reporte de los requisitos.
 
+## Sexta acta: Miercoles 14 de Octubre
+
+### Participantes
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- Jose Antonio Ramos Barragan
+- Celia González Cerrato
+
+### Objetivos
+- [x] Crear nuevas historias de usuario
+- [ ] Crear una nueva pestaña: Capacidad y Equipo
+- [ ] Crear una nueva pestaña: Cuadro de mando y gráficas
+- [ ] Crear una nueva pestaña: Backlog y costes
+- [ ] Crear agente para revisar el proyecto
+
+### Decisiones
+Hemos creado un planificador de tareas para separar las tareas restantes y dividirlas entre los distintos miembros con más facilidad.
 
 # Práctica 2
 
