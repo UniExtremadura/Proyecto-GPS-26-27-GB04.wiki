@@ -32,10 +32,10 @@ Para la estimación del proyecto, se ha elaborado una tabla que refleja las hora
 
 | Sprint | Horas de desarrollo requeridas |
 | :--- | :--- |
-| Sprint 1 | 9,5 |
-| Sprint 2 | 7,5 |
-| Sprint 3 | 5,5 |
-| **Total** | **22,5** |
+| Sprint 1 | 9 |
+| Sprint 2 | 9 |
+| Sprint 3 | 8,5 |
+| **Total** | **26,5** |
 
 Como se puede observar, para realizar el proyecto se van a necesitar unas **22,5 horas netas**. Para confirmar que este volumen de trabajo no satura al equipo, hemos comparado estos datos con nuestro tiempo disponible:
 
