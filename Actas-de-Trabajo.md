@@ -3,13 +3,11 @@
 ## Primera acta: Miércoles 23 de Septiembre
 
 ### Participantes
-```diff
 - Celia González Cerrato
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
 - Jose Antonio Ramos Barragan
 - Un miembro no pudo asistir a la reunión por causa justificada.
-```
 
 ### Objetivos
 - [x] Crear la estructura básica de la Wiki
