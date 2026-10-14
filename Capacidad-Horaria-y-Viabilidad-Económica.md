@@ -58,15 +58,15 @@ Para calcular la viabilidad económica del sistema, hemos establecido tarifas po
 | **María Belén** | Developer | 0,5 | 1 | 23 € | 172,50 € |
 | **Gasto Semanal**| | | | | **1.322,50 €** |
 
-### Método de cálculo
+### Método de Cálculo
 
 Para obtener el total semanal de cada integrante, asumimos semanas laborables de 5 días y aplicamos la siguiente fórmula:
 > `Coste Semanal = 5 días × (Horas de Gestión + Horas de Desarrollo) × Tarifa por Hora`
 
-### Evaluación Económica Final
+### Conclusión Final 
 
-El mantenimiento de todo el equipo operativo supone una inversión de **1.322,50 € por cada Sprint**. 
+El mantenimiento de todo el equipo supone una inversión de **1.322,50 € por cada Sprint**. 
 
-Teniendo en cuenta que nuestra hoja de ruta abarca exactamente 3 Sprints, el coste total para entregar el software completamente funcional será de **3.967,50 €**. 
+Teniendo en cuenta que haremos exactamente 3 Sprints, el coste total para entregar el software será de **3.967,50 €**. 
 
-Este presupuesto demuestra que "El Hogar del Hobbit" es un proyecto estructurado y viable desde el punto de vista financiero. Refleja un equilibrio económico lógico en el que se cubren tanto las labores de dirección técnica y aseguramiento de calidad, como el propio desarrollo y la gestión ágil, sin incurrir en costes descompensados.
+Este presupuesto demuestra que "El Hogar del Hobbit" es un proyecto estructurado y viable desde el punto de vista financiero.
