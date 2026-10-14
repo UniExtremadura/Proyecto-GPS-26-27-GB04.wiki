@@ -61,7 +61,7 @@ Para calcular la viabilidad económica del sistema, hemos establecido tarifas po
 ### Método de Cálculo
 
 Para obtener el total semanal de cada integrante, asumimos semanas laborables de 5 días y aplicamos la siguiente fórmula:
-> `Coste Semanal = 5 días × (Horas de Gestión + Horas de Desarrollo) × Tarifa por Hora`
+Coste Semanal = 5 días × (Horas de Gestión + Horas de Desarrollo) × Tarifa por Hora
 
 ### Conclusión Final 
 
