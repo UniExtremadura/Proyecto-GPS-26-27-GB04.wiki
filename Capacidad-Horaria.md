@@ -25,3 +25,48 @@ Para cumplir con lo que pide la práctica, no hemos restado el mismo porcentaje 
     *   **DevOps/QA (Adrián Muñoz Ruiz) y Lead Tech (Jose Antonio Ramos Barragán):** Se les descuenta 1 hora diaria de programación porque necesitan ese tiempo para organizar cosas técnicas: automatizar las pruebas y tomar decisiones sobre cómo estructurar el código.
     *   **Scrum Master (David Muñoz Torrero Pérez) y Product Owner (Celia González Cerrato):** Tienen un descuento de 0,5 horas al día que usarán para organizar las reuniones del equipo, solucionar bloqueos y mantener al día la lista de tareas del proyecto.
     *   **Developer (María Belén Muñoz Ortiz):** Se le descuenta 0,5 horas diarias para coordinarse técnicamente con el Lead Tech y ayudar a revisar el trabajo de los compañeros.
+
+## Estimación del Proyecto y Viabilidad
+
+Para la estimación del proyecto, se ha elaborado una tabla que refleja las horas totales dedicadas a cada sprint, calculadas sumando las horas estimadas (h-p) de las Historias de Usuario asignadas a lo largo de un ciclo de 3 Sprints.
+
+| Sprint | Horas de desarrollo requeridas |
+| :--- | :--- |
+| Sprint 1 | 9,5 |
+| Sprint 2 | 7,5 |
+| Sprint 3 | 5,5 |
+| **Total** | **22,5** |
+
+Como se puede observar, para realizar el proyecto se van a necesitar unas **22,5 horas netas**. Para confirmar que este volumen de trabajo no satura al equipo, hemos comparado estos datos con nuestro tiempo disponible:
+
+*   **Esfuerzo total necesario:** 22,5 horas.
+*   **Capacidad real del equipo (3 Sprints x 30h/semana):** 90,0 horas.
+*   **Margen:** 67,5 horas.
+
+**Conclusión:** El proyecto es asumible ya que tenemos un colchón de 67,5 horas que nos va a proteger frente a posibles bloqueos técnicos o retrasos, garantizando que no sobreasignamos tareas a ningún compañero.
+
+## Presupuesto y Costes por Rol
+
+Para calcular la viabilidad económica del sistema, hemos establecido tarifas por hora ajustadas a la realidad del mercado para cada perfil (esta información se ha sacado directamente de google).
+
+| Miembro | Rol Asignado | Gestión (h/día) | Desarrollo (h/día) | Tarifa (€/h) | Coste Semanal (€) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Celia** | Product Owner | 0,5 | 2 | 27 € | 337,50 € |
+| **David** | Scrum Master | 0,5 | 1 | 23 € | 172,50 € |
+| **Jose Antonio** | Lead Tech | 1 | 1 | 35 € | 350,00 € |
+| **Adrián** | DevOps / QA | 1 | 1 | 29 € | 290,00 € |
+| **María Belén** | Developer | 0,5 | 1 | 23 € | 172,50 € |
+| **Gasto Semanal**| | | | | **1.322,50 €** |
+
+### Método de cálculo
+
+Para obtener el total semanal de cada integrante, asumimos semanas laborables de 5 días y aplicamos la siguiente fórmula:
+> `Coste Semanal = 5 días × (Horas de Gestión + Horas de Desarrollo) × Tarifa por Hora`
+
+### Evaluación Económica Final
+
+El mantenimiento de todo el equipo operativo supone una inversión de **1.322,50 € por cada Sprint**. 
+
+Teniendo en cuenta que nuestra hoja de ruta abarca exactamente 3 Sprints, el coste total para entregar el software completamente funcional será de **3.967,50 €**. 
+
+Este presupuesto demuestra que "El Hogar del Hobbit" es un proyecto estructurado y viable desde el punto de vista financiero. Refleja un equilibrio económico lógico en el que se cubren tanto las labores de dirección técnica y aseguramiento de calidad, como el propio desarrollo y la gestión ágil, sin incurrir en costes descompensados.
