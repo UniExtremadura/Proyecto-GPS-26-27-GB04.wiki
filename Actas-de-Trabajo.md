@@ -104,7 +104,7 @@ El miembro Celia González ha realizado la configuración de los agentes, a su v
 
 ### Objetivos
 - [x] Crear nuevas historias de usuario
-- [ ] Crear una nueva pestaña: Capacidad y Equipo
+- [x] Crear una nueva pestaña: Capacidad y Equipo
 - [ ] Crear una nueva pestaña: Cuadro de mando y gráficas
 - [ ] Crear una nueva pestaña: Backlog y costes
 - [ ] Crear agente para revisar el proyecto
