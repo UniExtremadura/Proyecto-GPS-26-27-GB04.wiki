@@ -37,11 +37,11 @@ Para la estimación del proyecto, se ha elaborado una tabla que refleja las hora
 | Sprint 3 | 8,5 |
 | **Total** | **26,5** |
 
-Como se puede observar, para realizar el proyecto se van a necesitar unas **22,5 horas netas**. Para confirmar que este volumen de trabajo no satura al equipo, hemos comparado estos datos con nuestro tiempo disponible:
+Como se puede observar, para realizar el proyecto se van a necesitar unas **26,5 horas netas**. Para confirmar que este volumen de trabajo no satura al equipo, hemos comparado estos datos con nuestro tiempo disponible:
 
-*   **Esfuerzo total necesario:** 22,5 horas.
+*   **Esfuerzo total necesario:** 26,5 horas.
 *   **Capacidad real del equipo (3 Sprints x 30h/semana):** 90,0 horas.
-*   **Margen:** 67,5 horas.
+*   **Margen:** 63,5 horas.
 
 **Conclusión:** El proyecto es asumible ya que tenemos un colchón de 67,5 horas que nos va a proteger frente a posibles bloqueos técnicos o retrasos, garantizando que no sobreasignamos tareas a ningún compañero.
 
