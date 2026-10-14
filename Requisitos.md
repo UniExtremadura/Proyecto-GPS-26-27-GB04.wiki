@@ -15,7 +15,7 @@ De esta forma, la tabla de épicas figura así:
 
 | Identificador | Épica (Descripción) | Prioridad (MoSCoW) y Justificación | Est. (h) | Dependencias |
 | :--- | :--- | :--- | :--- | :--- |
-| **EP-01** | **Gestión del Catálogo:** Permitir a los usuarios explorar en la página de la tienda los productos disponibles. | **Must:** Es la característica base del proyecto. | 5 | Ninguna |
+| **EP-01** | **Gestión del Catálogo:** Permitir a los usuarios explorar en la página de la tienda los productos disponibles. | **Must:** Es la característica base del proyecto. | 7,5 | Ninguna |
 | **EP-02** | **Gestión de Eventos:** Permitir a los usuarios explorar los eventos activos en el local. | **Must:** Es una característica base del proyecto. | 5 | Ninguna |
 | **EP-03** | **Gestión de Foro:** Permite a los usuarios interactuar entre ellos mediante mensajes de foro. | **Should:** No es una característica crítica, pero aporta una comunicación adecuada para los usuarios. | 3 | Ninguna |
 | **EP-04** | **Gestión de Usuarios:** Permite a los administradores gestionar las cuentas de usuarios y moderar los foros. | **Must:** Es una característica base para el correcto funcionamiento del sistema. | 3,5 | Ninguna |
