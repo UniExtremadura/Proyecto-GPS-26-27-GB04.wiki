@@ -1,6 +1,8 @@
 # Práctica 1
 
-## Primera acta: Miércoles 23 de Septiembre
+```diff
++ ## Primera acta: Miércoles 23 de Septiembre
+```
 
 ### Participantes
 - Celia González Cerrato
