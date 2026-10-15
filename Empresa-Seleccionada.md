@@ -1,9 +1,24 @@
 # Definición de la Empresa Seleccionada
-Se ha elegido como opción la creación de la empresa **El Hogar del Hobbit**. 
 
-Nuestro objetivo principal es el diseño, desarrollo y documentación de una plataforma web orientada al ocio alternativo, en la cual, ofreceremos servicios desde la compra de productos de entretenimiento (cartas coleccionables, juegos de mesa y rol) hasta la posibilidad de reservar plazas en eventos y torneos locales. 
+## Nombre y propósito
+**El Hogar del Hobbit** es una empresa de ocio alternativo, creada por nuestro equipo, que desarrolla y gestiona su propia plataforma web. Su propósito es reunir en un único lugar la compra de productos de entretenimiento (cartas coleccionables, juegos de mesa y rol) y la inscripción en los eventos y torneos que se celebran en el local físico.
 
-# Motivación para Realizar el Proyecto 
-La motivación principal nace de la necesidad de conectar tanto a los jugadores y coleccionistas en un mismo sitio. En la actualidad, el proceso que deben seguir los usuarios es un proceso largo y confuso, teniendo que utilizar plataformas distintas para comprar sus productos y para poder inscribirse en los torneos locales.
+## Servicios
+- Catálogo online con búsqueda, filtrado y visualización de stock.
+- Cesta y compra simulada.
+- Calendario de eventos e inscripción en torneos.
+- Foro de comunidad.
+- Notificaciones de eventos.
+- Gestión de productos, stock y eventos para administradores.
+- Soporte: formulario de contacto y preguntas frecuentes.
 
-Con **El Hogar del Hobbit**, nuestra motivación es unificar ambas necesidades en un único entorno para que sea más fácil e intuitivo para la mayoría de personas. Queremos aportar valor a la comunidad creando una herramienta que permita a los usuarios comprar y apuntarse a eventos de forma rápida y autónoma.
+## Contexto
+- Usuarios: jugadores y coleccionistas, y administradores de la tienda.
+- Todos los datos son ficticios y todas las acciones son simuladas.
+- Equipo de 5 personas (Product Owner, Tech Lead, DevOps, Scrum Master y Developer).
+- Se trabaja con Scrum, en sprints de una semana y 3 releases de dos semanas.
+
+## Motivación
+Hoy los usuarios deben usar plataformas distintas para comprar sus productos y para inscribirse en torneos locales, lo que resulta largo y confuso. Con El Hogar del Hobbit queremos unificar ambas necesidades en un único entorno, rápido e intuitivo, que permita comprar y apuntarse a eventos ellos mismos.
+
+
