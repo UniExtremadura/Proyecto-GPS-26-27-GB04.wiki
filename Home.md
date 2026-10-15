@@ -10,7 +10,7 @@ Aquí está toda la información sobre la planificación, desarrollo y gestión 
 - [Sección 5: Capacidad Horaria y Viabilidad Económica](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Capacidad-Horaria-y-Viabilidad)
 - [Sección 6: Requisitos](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Requisitos)
 - [Sección 7: Revisiones y Trazabilidad](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Revisiones-y-Trazabilidad)
-- [Sección 7: Planificación](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Planificaci%C3%B3n)
+- [Sección 8: Planificación](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Planificaci%C3%B3n)
 
 ---
 # Descripción General del Proyecto
