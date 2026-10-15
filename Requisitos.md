@@ -32,7 +32,7 @@ A partir de las épicas de usuario, se han podido delimitar un conjunto de histo
 | **US-02** | EP-01 | **Buscar productos:** Como usuario, quiero buscar productos por nombre para encontrarlos rápidamente. | **Must:** Facilita la navegación en catálogos extensos. | 1 | US-01 |
 | **US-03** | EP-01 | **Filtrar por categoría:** Como usuario, quiero filtrar productos por tipo para acotar la búsqueda. | **Should:** Mejora la usabilidad del catálogo. | 1 | US-01 |
 | **US-04** | EP-02 | **Ver calendario de eventos:** Como usuario, quiero ver un calendario con los próximos torneos y actividades. | **Must:** Es la base de la gestión de eventos. | 2 | Ninguna |
-| **US-05** | EP-02 | **Inscribirse en evento:** Como usuario, quiero apuntarme a un evento para asegurar mi plaza. | **Must:** Gestiona de forma adecuada las plazas de las actividades para los usuarios. | 1,5 | US-04 |
+| **US-05** | EP-02 | **Inscribirse en evento:** Como usuario, quiero apuntarme a un evento para asegurar mi plaza. | **Must:** Gestiona de forma adecuada las plazas de las actividades para los usuarios. | 1,5 | US-04, US-09 |
 | **US-06** | EP-02 | **Añadir evento:** Como administrador, quiero crear la ficha de un nuevo evento. | **Must:** Esencial para crear y actualizar el catálogo de eventos. | 1,5 | Ninguna |
 | **US-07** | EP-03 | **Crear tema en foro:** Como usuario, quiero crear un hilo de discusión para interactuar con la comunidad. | **Should:** Fomenta la interacción de los usuarios en el foro de la comunidad. | 1,5 | US-09 |
 | **US-08** | EP-03 | **Responder en foro:** Como usuario, quiero responder en hilos existentes para participar en debates. | **Should:** Necesario para mantener activa la comunidad. | 1,5 | US-07, US-09  |
