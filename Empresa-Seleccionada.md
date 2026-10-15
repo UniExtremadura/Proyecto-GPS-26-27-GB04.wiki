@@ -1,6 +1,6 @@
 # Definición de la Empresa Seleccionada
 
-## Nombre y propósito
+## Nombre y Propósito
 **El Hogar del Hobbit** es una empresa de ocio alternativo, creada por nuestro equipo, que desarrolla y gestiona su propia plataforma web. Su propósito es reunir en un único lugar la compra de productos de entretenimiento (cartas coleccionables, juegos de mesa y rol) y la inscripción en los eventos y torneos que se celebran en el local físico.
 
 ## Servicios
