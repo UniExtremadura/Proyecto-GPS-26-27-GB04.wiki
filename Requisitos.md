@@ -49,8 +49,8 @@ La prioridad se expresa con la escala MoSCoW y se justifica por valor, riesgo y 
 | **US-13** | EP-06 | **Modificar stock:** Como administrador, quiero actualizar las unidades disponibles de un artículo. | **Must:** Esencial para mantener el stock del iventario actualziado. | 1 | US-12 | 2 |
 | **US-14** | EP-07 | **Formulario de contacto:** Como usuario, quiero rellenar un formulario para enviar incidencias a la tienda. | **Should:** Ofrece una vía oficial de comunicación y ayuda. | 1 | Ninguna | 5 |
 | **US-15** | EP-07 | **Ver FAQs:** Como usuario, quiero leer una sección de preguntas frecuentes para resolver dudas rápidas. | **Should:** Reduce la carga de trabajo de soporte técnico. | 2 | Ninguna | 5 |
-| **US-16** | EP-01 | **Añadir productos a la cesta:** Como usuario, quiero añadir a una cesta los productos que tengo intención de comprar para no comprarlos de forma individual. | **Should:** Es un añadido que mejora con creces la experiencia del usuario. | 1 | US-01 | 3 |
-| **US-17** | EP-01 | **Simular compra:** Como usuario, quiero completar una compra simulada de los productos de mi cesta para ver el resultado de mi pedido. | **Should:** Es un añadido que mejora la experiencia del usuario. | 1,5 | US-01, US-13, US-16 | 3 |
+| **US-16** | EP-01 | **Añadir productos a la cesta:** Como usuario, quiero añadir a una cesta los productos que tengo intención de comprar para no comprarlos de forma individual. | **Should:** Es un añadido que mejora la experiencia del usuario. | 1 | US-01 | 3 |
+| **US-17** | EP-01 | **Simular compra:** Como usuario, quiero completar una compra simulada de los productos de mi cesta para ver el resultado de mi pedido. | **Should:** Es una funcionalidad base de la tienda, el usuario debe poder realizar pedidos en línea. | 1,5 | US-01, US-13, US-16 | 3 |
 
 ### Resumen de la carga por prioridad
 | Prioridad | Historias | Carga (h) |
