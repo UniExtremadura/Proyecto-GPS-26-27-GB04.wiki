@@ -6,8 +6,8 @@
 - Celia González Cerrato
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
-- Jose Antonio Ramos Barragan
-- Un miembro no pudo asistir a la reunión por causa justificada.
+- José Antonio Ramos Barragán
+- Ausencia justificada: María Belén Muñoz Ortiz (no pudo asistir a la reunión por causa justificada).
 
 ### Objetivos
 - [x] Crear la estructura básica de la Wiki
@@ -25,7 +25,7 @@ Se ha definido un borrador Team Charter para el proyecto. Los principales canale
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
-- Jose Antonio Ramos Barragan
+- José Antonio Ramos Barragán
 
 ### Objetivos
 - [x] Terminar de definir la práctica de la semana 1.
@@ -47,12 +47,12 @@ Así, se da por finalizada la tarea de la primera semana para la Práctica 1.
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
-- Jose Antonio Ramos Barragan
+- José Antonio Ramos Barragán
 
 ### Objetivos
 - [x] Calcular disponibilidad de cada integrante y equipo
 - [x] Detallar los requisitos del sistema (épicas e historias de usuario)
-- [x] MoSCoW prioritization
+- [x] Priorización MoSCoW
 
 ### Decisiones
 Se ha registrado la disponibilidad de cada uno de los integrantes del grupo, teniendo en cuenta las horas dedicadas a otros trabajos y el tiempo personal del que se dispone. Además, se ha elaborado una amplia lista de requisitos basados en épicas e historias de usuario para definir las funciones del proyecto, asignando a cada uno un nivel de prioridad empleando la técnica de MoSCoW.
@@ -66,7 +66,7 @@ Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
-- Jose Antonio Ramos Barragan
+- José Antonio Ramos Barragán
 - Celia González Cerrato
 
 ### Objetivos
@@ -77,29 +77,29 @@ Todo esto se ha anotado en un Excel que se compartirá con el profesor.
 Se ha revisado la lista de requisitos formada en la acta anterior. Se ha decidido separar el trabajo restante a los diferentes miembros, como la realización del Definition of Done, Definition of Ready, y la documentación a fondo de las Épicas e Historias. Además, se ha creado un diagrama de dependencias de las distintas historias de usuario.
 
 
-## Quinta acta: Miercoles 7 de Octubre
+## Quinta acta: Miércoles 7 de Octubre
 
 ### Participantes
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
-- Jose Antonio Ramos Barragan
+- José Antonio Ramos Barragán
 - Celia González Cerrato
 
 ### Objetivos
 - [x] Revisar la sesión 2
-- [ ] Comenzar la semana 3
+- [x] Comenzar la semana 3
 
 ### Decisiones
-El miembro Celia González ha realizado la configuración de los agentes, a su vez hemos realizado el reporte de los requisitos.
+Celia González Cerrato ha realizado la configuración de los agentes y ha ejecutado el `requirements-reviewer` y generado el primer reporte de requisitos (`requirements-report-v01.md`). 
 
-## Sexta acta: Miercoles 14 de Octubre
+## Sexta acta: Miércoles 14 de Octubre
 
 ### Participantes
 - María Belén Muñoz Ortiz
 - David Muñoz Torrero Pérez
 - Adrián Muñoz Ruiz
-- Jose Antonio Ramos Barragan
+- José Antonio Ramos Barragán
 - Celia González Cerrato
 
 ### Objetivos
@@ -112,8 +112,27 @@ El miembro Celia González ha realizado la configuración de los agentes, a su v
 ### Decisiones
 Hemos creado un planificador de tareas para separar las tareas restantes y dividirlas entre los distintos miembros con más facilidad.
 
+## Séptima acta: Viernes 16 de Octubre
+### Participantes
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- Celia González Cerrato
+### Objetivos
+- [x] Fijar la estructura de sprints de la planificación
+- [x] Revisar y actualizar la Wiki 
+### Decisiones
+- Se planifica el proyecto en 5 sprints de dos semanas, uno por cada una de las 5 entregas del proyecto, con dos semanas para realizar cada entrega. Esta decisión sustituye a la planificación anterior de 3 sprints de una semana.
+- Se actualizan las páginas de Requisitos, Revisiones, Capacidad, Empresa y Equipo para que coincidan con las especificaciones del proyecto.
+
 # Práctica 2
 
 
-
 # Práctica 3
+
+
+# Práctica 4
+
+
+# Práctica 5
