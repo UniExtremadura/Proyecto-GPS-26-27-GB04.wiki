@@ -89,7 +89,7 @@ Para obtener el total de cada integrante, asumimos semanas laborables de 5 días
 | :--- | :--- | :--- | :--- |
 | Horas de desarrollo | 30 h | 60 h | 300 h |
 | Horas de gestión y reuniones + desarrollo | 47,5 h | 95 h | 475 h |
-| Coste | 1.322,50 € | 2.645,00 € | 13.225,00 € |
+| Coste Máximo | 1.322,50 € | 2.645,00 € | 13.225,00 € |
 
 ### Conclusión Final 
 
