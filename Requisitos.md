@@ -1,9 +1,18 @@
 # Product Backlog
 
-## 1. Catálogo de Épicas
-Se han definido varias épicas e historias de usuario para obtener una primera lista detallada de requisitos que añadir al proyecto durante su desarrollo. Cada Épica tiene un identificador, una descripción y una justificación, además de la estimación en horas que podría tardarse en implementar la épica y sus dependencias.
+En esta página se encuentra el catálogo de requisitos de **El Hogar del Hobbit**. 
 
-Se ha utilizado como medida para identificar las prioridades la escala de MoSCoW, siguiendo la siguiente regla:
+## 1. Roles del sistema
+| Rol | Permisos |
+| :--- | :--- |
+| **Visitante** | Consulta el catálogo, los eventos, el foro, las FAQs y el formulario de contacto. |
+| **Cliente** | Tiene que tener cuenta activa y verificada: se inscribe en eventos, crea temas y responde en el foro, y recibe notificaciones. Las cuentas nuevas son siempre Clientes. |
+| **Moderador** | Puede retirar mensajes del foro pero no puede bloquear cuentas ni gestionar usuarios, eventos o productos. |
+| **Administrador** | Crea eventos y productos, actualiza el stock, borra mensajes y bloquea o desbloquea cuentas. |
+
+## 2. Catálogo de Épicas
+
+La prioridad se expresa con la escala MoSCoW y se justifica por valor, riesgo y dependencias, siguiendo esta regla:
 | MoSCoW | Rango de escala |
 | :--- | :--- |
 | Must Have | 8-10 |
@@ -11,42 +20,70 @@ Se ha utilizado como medida para identificar las prioridades la escala de MoSCoW
 | Could Have | 2-4 | 
 | Won't Have | 0-1 |
 
-De esta forma, la tabla de épicas figura así:
-
-| Identificador | Épica (Descripción) | Prioridad (MoSCoW) y Justificación | Est. (h) | Dependencias |
-| :--- | :--- | :--- | :--- | :--- |
-| **EP-01** | **Gestión del Catálogo:** Permitir a los usuarios explorar en la página de la tienda los productos disponibles. | **Must:** Es la característica base del proyecto. | 7,5 | Ninguna |
-| **EP-02** | **Gestión de Eventos:** Permitir a los usuarios explorar los eventos activos en el local. | **Must:** Es una característica base del proyecto. | 5 | Ninguna |
-| **EP-03** | **Gestión de Foro:** Permite a los usuarios interactuar entre ellos mediante mensajes de foro. | **Should:** No es una característica crítica, pero aporta una comunicación adecuada para los usuarios. | 3 | Ninguna |
-| **EP-04** | **Gestión de Usuarios:** Permite a los administradores gestionar las cuentas de usuarios y moderar los foros. | **Must:** Es una característica base para el correcto funcionamiento del sistema. | 3,5 | Ninguna |
-| **EP-05** | **Sistema de Notificaciones:** Permite el envío y recepción de notificaciones sobre eventos del local. | **Could:** No es una funcionalidad base del proyecto pero sería un añadido extra. | 1,5 | EP-02 |
-| **EP-06** | **Gestión de Inventario:** Permitir a los administradores añadir, modificar y eliminar productos del catálogo de la tienda. | **Must:** Necesario para mantener la tienda actualizada con el stock real. | 3 | EP-01 |
-| **EP-07** | **Soporte y contacto:** Permite a los usuarios reportar incidencias o consultar dudas. | **Should:** No es una funcionalidad base, pero permite mejorar la comunicación y la fiabilidad del proyecto. | 3 | Ninguna |
-
-## 2. Historias de Usuario
-A partir de las épicas de usuario, se han podido delimitar un conjunto de historias de usuarios. Estas historias de usuario tienen un identificador, la épica de la que derivan, una historia de usuario, una prioridad utilizando el esquema MoSCoW anteriormente descrito y la justificación de dicha historia, junto con la estimación en horas de la tarea y las dependencias que tiene.
-
-| ID | Épica | Historia de Usuario | Prioridad (MoSCoW) y Justificación | Est. (h) | Dep. |
+| Identificador | Épica (Descripción) | Objetivos | Prioridad (MoSCoW) y Justificación | Est. (h) | Dependencias |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **US-01** | EP-01 | **Ver catálogo general:** Como usuario, quiero ver los productos disponibles para saber qué vende la tienda. | **Must:** Requisito fundamental para la visibilidad de la tienda. | 3 | Ninguna |
-| **US-02** | EP-01 | **Buscar productos:** Como usuario, quiero buscar productos por nombre para encontrarlos rápidamente. | **Must:** Facilita la navegación en catálogos extensos. | 1 | US-01 |
-| **US-03** | EP-01 | **Filtrar por categoría:** Como usuario, quiero filtrar productos por tipo para acotar la búsqueda. | **Should:** Mejora la usabilidad del catálogo. | 1 | US-01 |
-| **US-04** | EP-02 | **Ver calendario de eventos:** Como usuario, quiero ver un calendario con los próximos torneos y actividades. | **Must:** Es la base de la gestión de eventos. | 2 | Ninguna |
-| **US-05** | EP-02 | **Inscribirse en evento:** Como usuario, quiero apuntarme a un evento para asegurar mi plaza. | **Must:** Gestiona de forma adecuada las plazas de las actividades para los usuarios. | 1,5 | US-04, US-09 |
-| **US-06** | EP-02 | **Añadir evento:** Como administrador, quiero crear la ficha de un nuevo evento. | **Must:** Esencial para crear y actualizar el catálogo de eventos. | 1,5 | Ninguna |
-| **US-07** | EP-03 | **Crear tema en foro:** Como usuario, quiero crear un hilo de discusión para interactuar con la comunidad. | **Should:** Fomenta la interacción de los usuarios en el foro de la comunidad. | 1,5 | US-09 |
-| **US-08** | EP-03 | **Responder en foro:** Como usuario, quiero responder en hilos existentes para participar en debates. | **Should:** Necesario para mantener activa la comunidad. | 1,5 | US-07, US-09  |
-| **US-09** | EP-04 | **Registro de usuario:** Como usuario, quiero crear una cuenta con email y contraseña para registrarme en la web. | **Must:** Obligatorio para poder interactuar con los eventos de la tienda. | 2 | Ninguna |
-| **US-10** | EP-04 | **Moderar foro:** Como administrador, quiero poder eliminar mensajes o bloquear cuentas que incumplan las normas. | **Must:** Imprescindible para mantener el control. | 1,5 | US-06 |
-| **US-11** | EP-05 | **Notificación de eventos:** Como usuario, quiero recibir alertas cuando se publique un nuevo evento. | **Could:** Aporta más cercanía a la tienda, pero no es esencial para el funcionamiento. | 1,5 | US-04, US-06 |
-| **US-12** | EP-06 | **Añadir producto:** Como administrador, quiero crear la ficha de un nuevo producto para mostrarlo en tienda. | **Must:** Esencial para crear el catálogo de productos. | 2 | Ninguna |
-| **US-13** | EP-06 | **Modificar stock:** Como administrador, quiero actualizar las unidades disponibles de un artículo. | **Must:** Mantiene el stock del inventario actualizado. | 1 | US-12 |
-| **US-14** | EP-07 | **Formulario de contacto:** Como usuario, quiero rellenar un formulario para enviar incidencias a la tienda. | **Should:** Ofrece una vía oficial de comunicación y ayuda. | 1 | Ninguna |
-| **US-15** | EP-07 | **Ver FAQs:** Como usuario, quiero leer una sección de preguntas frecuentes para resolver dudas rápidas. | **Should:** Reduce la carga de trabajo de soporte técnico. | 2 | Ninguna |
-| **US-16** | EP-01 | **Añadir productos a la cesta:** Como usuario quiero añadir a una cesta los productos que tengo intención de comprar para no comprarlos de forma individual. | **Should:** Es un añadido que mejora con creces la experiencia del usuario. | 1 | US-01 |
-| **US-17** | EP-01 | **Compra:** Como usuario quiero poder comprar los productos con el método de pago que quiera entre los diferentes disponibles. | **Must:** Es una funcionalidad base de la tienda, el usuario debe poder realizar pedidos en línea. | 1.5 | US-01, US-13 |
+| **EP-01** | **Gestión del Catálogo:** Permitir a cualquier persona ver, buscar y filtrar los productos disponibles, añadirlos a una cesta y completar una compra simulada. | G-01, G-04 | **Must:** Es la característica base del proyecto. | 7,5 | EP-06 |
+| **EP-02** | **Gestión de Eventos:** Permitir consultar los próximos torneos y actividades del local, inscribirse en ellos y que el administrador los publique. | G-02, G-04 | **Must:** Es una característica base del proyecto. | 5 | EP-04 |
+| **EP-03** | **Gestión de Foro:** Permite a los usuarios comunicarse y debatir mediante temas y respuestas de foro. | G-03, G-04 | **Should:** No es una característica crítica, pero aporta una comunicación adecuada para los usuarios. | 3 | EP-04 |
+| **EP-04** | **Gestión de Usuarios:** Permite a los administradores gestionar las cuentas de usuarios y moderar los foros. | G-01, G-02, G-03, G-04 | **Must:** Es una característica base para el correcto funcionamiento del sistema. | 3,5 | EP-03 |
+| **EP-05** | **Sistema de Notificaciones:** Permite el envío y recepción de notificaciones sobre eventos del local. | G-02, G-04 | **Could:** No es una funcionalidad base del proyecto pero sería un añadido extra. | 1,5 | EP-02, EP-04 |
+| **EP-06** | **Gestión de Inventario:** Permitir a los administradores añadir productos al catálogo y mantener actualizado su stock. | G-01, G-04 | **Must:** Necesario para mantener la tienda actualizada con el stock real. | 3 | Ninguna |
+| **EP-07** | **Soporte y contacto:** Permite a los usuarios consultar preguntas frecuentes o reportar una incidencia. | G-01, G-04 | **Should:** No es una funcionalidad base, pero permite mejorar la comunicación y la fiabilidad del proyecto. | 3 | Ninguna |
 
-## Diagrama de dependencias
+## 3. Historias de Usuario
+
+| ID | Épica | Historia de Usuario | Prioridad (MoSCoW) y Justificación | Est. (h-p) | Predecesoras | Sprint |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **US-01** | EP-01 | **Ver catálogo general:** Como usuario, quiero ver los productos disponibles para saber qué vende la tienda. | **Must:** Requisito fundamental para la visibilidad de la tienda. | 3 | Ninguna | 1 |
+| **US-02** | EP-01 | **Buscar productos:** Como usuario, quiero buscar productos por nombre para encontrarlos rápidamente. | **Must:** Facilita la navegación en catálogos extensos. | 1 | US-01 | 2 |
+| **US-03** | EP-01 | **Filtrar por categoría:** Como usuario, quiero filtrar productos por tipo para acotar la búsqueda. | **Should:** Mejora la usabilidad del catálogo. | 1 | US-01 | 3 |
+| **US-04** | EP-02 | **Ver calendario de eventos:** Como usuario, quiero ver un calendario con los próximos torneos y actividades. | **Must:** Es la base de la gestión de eventos. | 2 | Ninguna | 1 |
+| **US-05** | EP-02 | **Inscribirse en evento:** Como usuario con cuenta verificada, quiero apuntarme a un evento para asegurar mi plaza. | **Must:** Es la base de la gestión de eventos. | 1,5 | US-04, US-09 | 1 |
+| **US-06** | EP-02 | **Añadir evento:** Como administrador, quiero crear la ficha de un nuevo evento. | **Must:** Esencial para crear y actualizar el catálogo de eventos. | 1,5 | Ninguna | 2 |
+| **US-07** | EP-03 | **Crear tema en foro:** Como usuario con cuenta verificada, quiero crear un hilo de discusión para interactuar con la comunidad. | **Should:** Fomenta la interacción de los usuarios en el foro de la comunidad. | 1,5 | US-09 | 3 |
+| **US-08** | EP-03 | **Responder en foro:** Como usuario con cuenta verificada, quiero responder en hilos existentes para participar en debates. | **Should:** Necesario para mantener activa la comunidad. | 1,5 | US-07, US-09 | 4 |
+| **US-09** | EP-04 | **Registro de usuario:** Como usuario, quiero crear una cuenta con email y contraseña para registrarme en la web. | **Must:** Obligatorio para poder interactuar con los eventos de la tienda. | 2 | Ninguna | 1 |
+| **US-10** | EP-04 | **Moderar foro y bloquear cuentas:** Como administrador, quiero retirar mensajes que incumplan las normas o bloquear cuentas que incumplan las normas. | **Must:** Imprescindible para mantener el control. | 1,5 | US-07, US-08, US-09 | 4 |
+| **US-11** | EP-05 | **Notificación de eventos:** Como usuario con cuenta activa, quiero recibir alertas cuando se publique un nuevo evento. | **Could:** Aporta más cercanía a la tienda, pero no es esencial para el funcionamiento. | 1,5 | US-04, US-06, US-09 | 4 |
+| **US-12** | EP-06 | **Añadir producto:** Como administrador, quiero crear la ficha de un nuevo producto para mostrarlo en tienda. | **Must:** Esencial para crear el catálogo de productos. | 2 | Ninguna | 2 |
+| **US-13** | EP-06 | **Modificar stock:** Como administrador, quiero actualizar las unidades disponibles de un artículo. | **Must:** Esencial para crear el catálogo de productos. | 1 | US-12 | 2 |
+| **US-14** | EP-07 | **Formulario de contacto:** Como usuario, quiero rellenar un formulario para enviar incidencias a la tienda. | **Should:** Ofrece una vía oficial de comunicación y ayuda. | 1 | Ninguna | 5 |
+| **US-15** | EP-07 | **Ver FAQs:** Como usuario, quiero leer una sección de preguntas frecuentes para resolver dudas rápidas. | **Should:** Reduce la carga de trabajo de soporte técnico. | 2 | Ninguna | 5 |
+| **US-16** | EP-01 | **Añadir productos a la cesta:** Como usuario, quiero añadir a una cesta los productos que tengo intención de comprar para no comprarlos de forma individual. | **Should:** Es un añadido que mejora con creces la experiencia del usuario. | 1 | US-01 | 3 |
+| **US-17** | EP-01 | **Simular compra:** Como usuario, quiero completar una compra simulada de los productos de mi cesta para ver el resultado de mi pedido. | **Should:** Es un añadido que mejora con creces la experiencia del usuario. | 1,5 | US-01, US-13, US-16 | 3 |
+
+### Resumen de la carga por prioridad
+| Prioridad | Historias | Carga (h) |
+| :--- | :--- | :--- |
+| Must | US-01, US-02, US-04, US-05, US-06, US-09, US-10, US-12, US-13, US-17 | 17,0 |
+| Should | US-03, US-07, US-08, US-14, US-15, US-16 | 8,0 |
+| Could | US-11 | 1,5 |
+| **Total** | 17 historias | **26,5** |
+
+
+## 4. Diagrama de dependencias
 Se ha definido el siguiente diagrama de dependencias de las historias de usuario para ver la estructura de estas de una forma más clara y visual:
 
-![Dependencias](https://i.imgur.com/7jEzrGP.jpeg)
+```mermaid
+graph LR
+    US01["US-01 Ver catálogo"] --> US02["US-02 Buscar"]
+    US01 --> US03["US-03 Filtrar"]
+    US01 --> US16["US-16 Cesta"]
+    US01 --> US17["US-17 Simular compra"]
+    US12["US-12 Añadir producto"] --> US13["US-13 Modificar stock"]
+    US13 --> US17
+    US16 --> US17
+    US04["US-04 Calendario"] --> US05["US-05 Inscribirse"]
+    US04 --> US11["US-11 Notificaciones"]
+    US06["US-06 Añadir evento"] --> US11
+    US09["US-09 Registro"] --> US05
+    US09 --> US07["US-07 Crear tema"]
+    US09 --> US08["US-08 Responder"]
+    US09 --> US10["US-10 Moderar y bloquear"]
+    US09 --> US11
+    US07 --> US08
+    US07 --> US10
+    US08 --> US10
+    US14["US-14 Contacto"]
+    US15["US-15 FAQs"]
+```
