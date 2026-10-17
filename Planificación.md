@@ -51,7 +51,7 @@ En total, la gestión suma 112,5 horas en los 5 sprints (22,5 h por sprint).
 | Sprint 5 | US-14, US-15 | 3 | 1 de diciembre | Ninguna |
 | **Total** | 17 historias | **26,5** | | |
 
-## 5. Asignación de esfuerzo y comprobación de capacidad
+## 5. Asignación de esfuerzo y capacidad
 
 | Sprint | David | Celia | Adrián | José Antonio | María Belén | Total (h) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
