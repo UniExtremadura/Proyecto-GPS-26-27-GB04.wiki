@@ -96,18 +96,18 @@ Cada entrega coincide con el final del sprint (16 de octubre, 30 de octubre, 13 
 ## 8. Implementación y Seguimiento en Jira
 
 **Proceso de Configuración**
-Para la realización de esta práctica, se ha creado la organización y el proyecto **GXXX-GPS26** en Jira. Todos los miembros han sido añadidos con rol de administrador. Se ha configurado el seguimiento de tiempo global a 8 horas diarias y 5 días laborables por semana para alinear Jira con nuestra capacidad real.
+Para la realización de esta práctica, se ha creado la organización y el proyecto **GB04-GPS26** en Jira. Todos los miembros han sido añadidos con rol de administrador. Se ha configurado el seguimiento de tiempo global a 8 horas diarias y 5 días laborables por semana para alinear Jira con nuestra capacidad real.
 
 ### 8.1. Reparto de Tareas y Requisitos
 Para trasladar la planificación al entorno ágil, la introducción de las Épicas, Tareas (Historias de Usuario) y Subtareas en Jira se ha distribuido de la siguiente manera:
 
-| Miembro del Equipo | Rol Principal | Requisitos y Épicas Asignadas |
+| Miembro del Equipo | Rol Principal | Requisitos y Épicas Asignadas en Jira |
 | :--- | :--- | :--- |
-| **David** | Scrum Master | [Ej: EP-01, US-01, US-02] |
-| **Celia** | Product Owner | [Épicas y US asignadas] |
-| **Adrián** | DevOps / QA | [Épicas y US asignadas] |
-| **José Antonio** | Tech Lead | [Épicas y US asignadas] |
-| **María Belén** | Developer | [Épicas y US asignadas] |
+| **David** | Scrum Master | **EP-01 (Catálogo):** US-01, US-02, US-03, US-16, US-17 |
+| **Celia** | Product Owner | **EP-02 (Eventos):** US-04, US-05, US-06 |
+| **Adrián** | DevOps / QA | **EP-03 (Foro):** US-07, US-08 <br> **EP-05 (Notificaciones):** US-11 |
+| **José Antonio** | Tech Lead | **EP-04 (Usuarios):** US-09, US-10 |
+| **María Belén** | Developer | **EP-06 (Inventario):** US-12, US-13 <br> **EP-07 (Soporte):** US-14, US-15 |
 
 ### 8.2. Análisis de la Asignación (Informes de Jira)
 *(Insertar aquí las capturas de pantalla de los informes de Jira, por ejemplo, el informe del Sprint o el resumen de carga de trabajo).*
