@@ -127,7 +127,17 @@ Hemos creado un planificador de tareas para separar las tareas restantes y divid
 - Se actualizan las páginas de Requisitos, Revisiones, Capacidad, Empresa y Equipo para que coincidan con las especificaciones del proyecto.
 
 # Práctica 2
-
+## Primera acta: Miércoles 21 de octubre
+### Participantes
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- Celia González Cerrato
+### Objetivos
+- [ ] Comenzar a trabajar en Jira
+- [ ] Revisar y actualizar la Wiki 
+### Decisiones
 
 # Práctica 3
 
