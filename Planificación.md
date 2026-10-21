@@ -92,3 +92,27 @@ El **presupuesto máximo** del proyecto es de **13.225,00 €**, de modo que que
 ## 7. Hitos
 
 Cada entrega coincide con el final del sprint (16 de octubre, 30 de octubre, 13 de noviembre, 27 de noviembre y 11 de diciembre de 2026). 
+
+## 8. Implementación y Seguimiento en Jira
+
+**Proceso de Configuración**
+Para la realización de esta práctica, se ha creado la organización y el proyecto **GXXX-GPS26** en Jira. Todos los miembros han sido añadidos con rol de administrador. Se ha configurado el seguimiento de tiempo global a 8 horas diarias y 5 días laborables por semana para alinear Jira con nuestra capacidad real.
+
+### 8.1. Reparto de Tareas y Requisitos
+Para trasladar la planificación al entorno ágil, la introducción de las Épicas, Tareas (Historias de Usuario) y Subtareas en Jira se ha distribuido de la siguiente manera:
+
+| Miembro del Equipo | Rol Principal | Requisitos y Épicas Asignadas |
+| :--- | :--- | :--- |
+| **David** | Scrum Master | [Ej: EP-01, US-01, US-02] |
+| **Celia** | Product Owner | [Épicas y US asignadas] |
+| **Adrián** | DevOps / QA | [Épicas y US asignadas] |
+| **José Antonio** | Tech Lead | [Épicas y US asignadas] |
+| **María Belén** | Developer | [Épicas y US asignadas] |
+
+### 8.2. Análisis de la Asignación (Informes de Jira)
+*(Insertar aquí las capturas de pantalla de los informes de Jira, por ejemplo, el informe del Sprint o el resumen de carga de trabajo).*
+
+Basándonos en los informes de Jira adjuntos, se puede observar que la asignación de tareas... *(explicar brevemente que el trabajo está equilibrado y que las horas estimadas cuadran con la capacidad del equipo)*.
+
+### 8.3. Conclusiones
+*(Reflexión final sobre el uso de Jira, la facilidad para gestionar dependencias respecto a ProjectLibre y cómo ayuda al seguimiento de los Sprints).*
