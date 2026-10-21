@@ -96,7 +96,7 @@ Cada entrega coincide con el final del sprint (16 de octubre, 30 de octubre, 13 
 ## 8. Implementación y Seguimiento en Jira
 
 **Proceso de Configuración**
-Para la realización de esta práctica, se ha creado la organización y el proyecto **gb04-gps en Jira. Todos los miembros han sido añadidos con rol de administrador y los profesores para que puedan corregir las . Se ha configurado el seguimiento de tiempo global a 8 horas diarias y 5 días laborables por semana.
+Para la realización de esta práctica, se ha creado la organización y el proyecto **gb04-gps en Jira. Todos los miembros han sido añadidos con rol de administrador y los profesores para que puedan corregir la práctica. Se ha configurado el seguimiento de tiempo global a 8 horas diarias y 5 días laborables por semana.
 
 ### 8.1. Reparto de Tareas y Requisitos
 
