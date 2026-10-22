@@ -135,9 +135,10 @@ Hemos creado un planificador de tareas para separar las tareas restantes y divid
 - José Antonio Ramos Barragán
 - Celia González Cerrato
 ### Objetivos
-- [ ] Comenzar a trabajar en Jira
-- [ ] Revisar y actualizar la Wiki 
+- [X] Comenzar a trabajar en Jira
+- [X] Revisar y actualizar la Wiki 
 ### Decisiones
+Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos los miembros del equipo y a los profesores. Se han creado las 7 épicas y las 17 historias de usuario con su estimación, prioridad, etiquetas y dependencias, y se han repartido en los 5 sprints según la planificación de la Práctica 1.
 
 # Práctica 3
 
