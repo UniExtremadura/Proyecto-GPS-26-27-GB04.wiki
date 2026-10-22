@@ -149,9 +149,7 @@ Horas de historias por persona y sprint según Jira:
 
 Como podemos ver cada persona carga entre 5 y 5,5 horas de historias en todo el proyecto y la mayor carga de una persona en un solo sprint es de 3 horas de las 10 horas de capacidad efectiva, por lo que nadie supera su capacidad en ningún sprint.
 
-En modo resumen, en el diagrama de carga de trabajo podemos ver el repart del proyecto: María Belén 25 %, Adrián 21 %, José Antonio 21 %, Celia 17 % y David 17 %. En los sprints 4 y 5, con solo 3 y 2 historias, no es posible que participen los cinco miembros pero esa carga se compensa con las tareas de gestión en las que participa todo el equipo en cada sprint.
+En modo resumen, en el diagrama de carga de trabajo podemos ver el reparto del proyecto: María Belén 25 %, Adrián 21 %, José Antonio 21 %, Celia 17 % y David 17 %. En los sprints 4 y 5, con solo 3 y 2 historias, no es posible que participen los cinco miembros pero esa carga se compensa con las tareas de gestión en las que participa todo el equipo en cada sprint.
 
 ### 8.3. Conclusiones
 Jira nos ha permitido tener en un único sitio los requisitos, su prioridad, su estimación, su responsable y el sprint en el que se desarrollan. Además, las dependencias se gestionan como enlaces entre actividades y el cronograma muestra de forma visual cómo se reparten las épicas, algo que en ProjectLibre había que hacerlo a mano.
-
-Como limitaciones, Jira exige mantener la coherencia entre la herramienta y los documentos de planificación (prioridades MoSCoW, reparto de horas y costes), y sus informes de carga cuentan actividades en lugar de horas. Al no haberse iniciado los sprints, los informes de ciclo, tiempo de entrega y finalización no tienen datos todavía; una vez se ejecute el trabajo permitirán hacer el seguimiento real de cada sprint.
