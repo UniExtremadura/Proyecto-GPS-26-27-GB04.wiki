@@ -93,25 +93,65 @@ El **presupuesto máximo** del proyecto es de **13.225,00 €**, de modo que que
 
 Cada entrega coincide con el final del sprint (16 de octubre, 30 de octubre, 13 de noviembre, 27 de noviembre y 11 de diciembre de 2026). 
 
-## 8. Implementación y Seguimiento en Jira
+## 8. Implementación y seguimiento en Jira
 
-**Proceso de Configuración**
-Para la realización de esta práctica, se ha creado la organización y el proyecto **gb04-gps en Jira. Todos los miembros han sido añadidos con rol de administrador y los profesores para que puedan corregir la práctica. Se ha configurado el seguimiento de tiempo global a 8 horas diarias y 5 días laborables por semana.
+### Proceso de configuración
+Para la realización de esta práctica se ha hecho la organización del proyecto en Jira. En la que todos los miembros del equipo han sido añadidos con rol de administrador y también se han añadido los profesores para que puedan corregir la práctica. 
 
-### 8.1. Reparto de Tareas y Requisitos
+En Jira, en modo resumen se ha hecho lo siguiente:
+- Se han creado las 7 épicas (EP-01 a EP-07) y las 17 historias de usuario (US-01 a US-17), cada una con su nombre, descripción, prioridad, etiquetas, estimación y persona responsable.
+- Se han adaptado las prioridades en Jira siguiendo la escala MoSCoW: Must → Highest/High, Should → Medium/Low y Could → Lowest.
+- Las dependencias entre historias se han registrado como enlaces de bloqueo entre actividades.
+- Se han creado los 5 sprints de dos semanas.
 
-| Miembro del Equipo | Rol Principal | Requisitos y Épicas Asignadas en Jira |
-| :--- | :--- | :--- |
-| **David** | Scrum Master | **EP-01 (Catálogo):** US-01, US-02, US-03, US-16, US-17 |
-| **Celia** | Product Owner | **EP-02 (Eventos):** US-04, US-05, US-06 |
-| **Adrián** | DevOps / QA | **EP-03 (Foro):** US-07, US-08 <br> **EP-05 (Notificaciones):** US-11 |
-| **José Antonio** | Tech Lead | **EP-04 (Usuarios):** US-09, US-10 |
-| **María Belén** | Developer | **EP-06 (Inventario):** US-12, US-13 <br> **EP-07 (Soporte):** US-14, US-15 |
+### 8.1. Reparto de tareas y requisitos
 
-### 8.2. Análisis de la Asignación (Informes de Jira)
-*(Insertar aquí las capturas de pantalla de los informes de Jira, por ejemplo, el informe del Sprint o el resumen de carga de trabajo).*
+Se han repartido las historias de manera que queden la participación de los sprint equilibrada.
 
-Basándonos en los informes de Jira adjuntos, se puede observar que la asignación de tareas... *(explicar brevemente que el trabajo está equilibrado y que las horas estimadas cuadran con la capacidad del equipo)*.
+| Miembro | Rol | Épicas | Historias asignadas |
+|---|---|---|---|
+| David | Scrum Master | EP-01 (Catálogo) | US-01, US-02, US-07 |
+| Celia | Product Owner | EP-02 (Eventos) | US-06, US-09, US-17 |
+| Adrián | DevOps / QA | EP-03 (Foro), EP-05 (Notificaciones) | US-04, US-08, US-12 |
+| José Antonio | Tech Lead | EP-04 (Usuarios) | US-05, US-10, US-14, US-16 |
+| María Belén | Developer | EP-06 (Inventario), EP-07 (Soporte) | US-03, US-11, US-13, US-15 |
+
+### 8.2. Análisis de la asignación
+En este apartado vamos a insertar las fotos de Jira a modo resumen:
+
+Backlog con los 5 sprints:
+<img width="1527" height="210" alt="image" src="https://github.com/user-attachments/assets/0fd5cc6a-3831-405f-9a65-b1a34ec90340" />
+<img width="1530" height="213" alt="image" src="https://github.com/user-attachments/assets/ac350be3-b7f2-4875-ae0f-ab33a3f5f757" />
+<img width="1518" height="201" alt="image" src="https://github.com/user-attachments/assets/b9adfb82-e1ab-4d82-9df1-12142d69578b" />
+<img width="1516" height="161" alt="image" src="https://github.com/user-attachments/assets/524aa749-eaf6-49fa-90af-2f3352c9ba88" />
+<img width="1515" height="122" alt="image" src="https://github.com/user-attachments/assets/86d5b64a-fe23-4531-8f69-85b5ea291d96" />
+
+Cronograma:
+<img width="1463" height="347" alt="image" src="https://github.com/user-attachments/assets/05bd0b2f-09d4-49fd-88b0-bb07e9ec75b2" />
+
+Lista de épicas:
+<img width="1517" height="321" alt="image" src="https://github.com/user-attachments/assets/58f778f0-d015-4e07-9da6-5a52095cfe30" />
+
+Resumen con la carga de trabajo del equipo:
+<img width="945" height="548" alt="image" src="https://github.com/user-attachments/assets/4c7f7c09-7bee-4b85-8e9b-e5d80e6e1b46" />
+
+Horas de historias por persona y sprint según Jira:
+
+| Sprint | David | Celia | Adrián | José Antonio | María Belén | Total (h) |
+|---|---|---|---|---|---|---|
+| Sprint 1 | 3 | 2 | 2 | 1,5 | 0 | 8,5 |
+| Sprint 2 | 1 | 1,5 | 2 | 0 | 1 | 5,5 |
+| Sprint 3 | 1,5 | 1,5 | 0 | 1 | 1 | 5 |
+| Sprint 4 | 0 | 0 | 1,5 | 1,5 | 1,5 | 4,5 |
+| Sprint 5 | 0 | 0 | 0 | 1 | 2 | 3 |
+| **Total** | **5,5** | **5** | **5,5** | **5** | **5,5** | **26,5** |
+| Capacidad efectiva por sprint | 10 | 20 | 10 | 10 | 10 | 60 |
+
+Como podemos ver cada persona carga entre 5 y 5,5 horas de historias en todo el proyecto y la mayor carga de una persona en un solo sprint es de 3 horas de las 10 horas de capacidad efectiva, por lo que nadie supera su capacidad en ningún sprint.
+
+En modo resumen, en el diagrama de carga de trabajo podemos ver el repart del proyecto: María Belén 25 %, Adrián 21 %, José Antonio 21 %, Celia 17 % y David 17 %. En los sprints 4 y 5, con solo 3 y 2 historias, no es posible que participen los cinco miembros pero esa carga se compensa con las tareas de gestión en las que participa todo el equipo en cada sprint.
 
 ### 8.3. Conclusiones
-*(Reflexión final sobre el uso de Jira, la facilidad para gestionar dependencias respecto a ProjectLibre y cómo ayuda al seguimiento de los Sprints).*
+Jira nos ha permitido tener en un único sitio los requisitos, su prioridad, su estimación, su responsable y el sprint en el que se desarrollan. Además, las dependencias se gestionan como enlaces entre actividades y el cronograma muestra de forma visual cómo se reparten las épicas, algo que en ProjectLibre había que hacerlo a mano.
+
+Como limitaciones, Jira exige mantener la coherencia entre la herramienta y los documentos de planificación (prioridades MoSCoW, reparto de horas y costes), y sus informes de carga cuentan actividades en lugar de horas. Al no haberse iniciado los sprints, los informes de ciclo, tiempo de entrega y finalización no tienen datos todavía; una vez se ejecute el trabajo permitirán hacer el seguimiento real de cada sprint.
