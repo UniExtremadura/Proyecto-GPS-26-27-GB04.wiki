@@ -141,17 +141,6 @@ Hemos creado un planificador de tareas para separar las tareas restantes y divid
 Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos los miembros del equipo y a los profesores. Se han creado las 7 épicas y las 17 historias de usuario con su estimación, prioridad, etiquetas y dependencias, y se han repartido en los 5 sprints según la planificación de la Práctica 1.
 
 # Práctica 3
-## Primera acta: Miércoles 23 de Octubre
-
-### Participantes
-- Celia González Cerrato
-- David Muñoz Torrero Pérez
-- Maria Belén Muñoz Ortiz
-
-### Objetivos
-
-### Decisiones
-
 ## Segunda acta: Miércoles 28 de Octubre
 
 ### Participantes
