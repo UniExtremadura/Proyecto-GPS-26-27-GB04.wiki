@@ -143,20 +143,21 @@ Hemos creado un planificador de tareas para separar las tareas restantes y divid
 - [x] Unificar coste y datos entre Wiki, Excel, specs, ProjectLibre y Jira
 
 ### Planning Poker
-- Escala en horas-persona: 1, 2, 3, 5, 8, 13, 20.
-- Cada integrante votó a la vez y si la carta más alta era al menos el doble que la más baja, explicaban su voto y se repetía la ronda.
-- Resultado: 17 historias = 131 h-p y 5 tareas nuevas = 19 h-p. **Total 150 h-p** (antes 26,5 h).
-- Los votos individuales de cada ronda están en la hoja `Planning Poker` del Excel.
+- Herramienta: se ha usado planningpokeronline.com, con la escala 1, 2, 3, 5, 8, 13, 20 h-p. Celia leía cada historia y David apuntaba los votos.
+- Cada integrante votó a la vez. Si la carta más alta era el doble o más que la más baja, explicaban su voto y se repetía la ronda.
+- Necesitaron segunda ronda 10 de los 22 elementos: US-01, US-02, US-04, US-07, US-10, US-13, US-15, US-16, US-17 y TK-004. 
+- Resultado: 17 historias = 131 h-p y 5 tareas técnicas nuevas = 19 h-p. **Total 150 h-p** (antes 26,5 h).
+- Los votos individuales de cada elemento están en la hoja Planning Poker del Excel.
 
 ### Decisiones
-- **Marco temporal:** se corrige a **6 sprints de 1 semana**, de miércoles a martes (IT-01 a IT-06, del 21/10 al 01/12/2026), agrupados en **3 releases de 2 semanas**. Sustituye a la decisión de la séptima acta (5 sprints de dos semanas).
-- **Seguimiento:** se añade una **reunión de seguimiento semanal** cada viernes (0,5 h) dentro del sprint.
-- **Carga:** con la reestimación el equipo ocupa el 83 % de su capacidad (150 de 180 h) y deja 30 h de reserva. Nadie queda sobreasignado.
-- **Asignación:** cada historia tiene un responsable y apoyos para revisión y pruebas. 
+- **Marco temporal:** se corrige a **6 sprints de 1 semana**, de miércoles a martes (IT-01 a IT-06, del 21/10 al 01/12/2026), agrupados en **3 releases de 2 semanas**.
+- **Seguimiento:** se añade una reunión de seguimiento semanal cada viernes (0,5 h) dentro del sprint.
+- **Carga:** con la reestimación el equipo ocupa el 83 % de su capacidad y deja 30 h de reserva.
+- **Asignación:** cada historia tiene un responsable y apoyos para revisión y pruebas.
 - **Tareas técnicas:** se añaden TK-001 (arquitectura), TK-002 (CI/CD) y TK-003/004/005 (cierre de cada release).
-- **Coste:** se fija una única cifra: coste planificado 7.119 € + reserva 816 € = presupuesto 7.935 €. Se elimina el presupuesto de 13.225 €.
-- **ProjectLibre:** se rehacen los dos .pod con las tareas repartidas durante toda la semana según la disponibilidad diaria de cada persona.
-- Se actualizan Wiki, Excel, specs y Jira para que todos tengan los mismos ID, estimaciones, sprints, responsables y coste.
+- **Coste:** se fija una única cifra: coste planificado 7.119 € + reserva 816 € = presupuesto 7.935 €. Se elimina el "presupuesto máximo" de 13.225 €.
+- **ProjectLibre:** se rehacen los dos .pod con las tareas repartidas durante toda la semana según la disponibilidad de cada persona.
+- Se actualizan Wiki, Excel, specs y Jira para que todos tengan la misma infromación.
 
 # Práctica 2
 ## Primera acta: Miércoles 21 de octubre
