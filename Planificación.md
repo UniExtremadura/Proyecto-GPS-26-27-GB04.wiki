@@ -1,155 +1,150 @@
-# Planificación
-
 En esta página se resume la planificación de nuestro proyecto **El Hogar del Hobbit**. Los datos proceden del excel y de los ProjectLibre realizados:
 
 - `GB04_Entrega01_Excel_Planificacion_y_viabilidad.xlsx`: incluye los requisitos, capacidad, viabilidad y costes.
 - `GB04_Entrega01_ProjectLibre_Planificacion_por_Sprints.pod`: incluye la planificación ordenada por sprints.
 - `GB04_Entrega01_ProjectLibre_Planificacion_por_Epicas.pod`: incluye la planificación ordenada por épicas.
 
-## 1. Marco temporal y calendario
+## 1. Marco temporal 
 
-El proyecto se planifica en **5 sprints de dos semanas**, uno por cada una de las 5 entregas. 
+El proyecto se planifica con iteraciones de 1 semana que empiezan en miércoles, ocupando el proyecto unas 6 semanas de ejecución real en **3 releases de 2 semanas**.
 
-| Sprint | Fechas | Entrega (Fin de Sprint) |
-| :--- | :--- | :--- |
-| IT 1. Sprint 1 | 5 – 16 de octubre de 2026 | 16 de octubre |
-| IT 2. Sprint 2 | 19 – 30 de octubre de 2026 | 30 de octubre |
-| IT 3. Sprint 3 | 2 – 13 de noviembre de 2026 | 13 de noviembre |
-| IT 4. Sprint 4 | 16 – 27 de noviembre de 2026 | 27 de noviembre |
-| IT 5. Sprint 5 | 30 de noviembre – 11 de diciembre de 2026 | 11 de diciembre |
+| Sprint | Release | Fechas | Hito |
+|---|---|---|---|
+| IT-01 | R1 | 21/10 – 27/10 (mié–mar) | Fin de sprint |
+| IT-02 | R1 | 28/10 – 03/11 (mié–mar) | Cierre R1 |
+| IT-03 | R2 | 04/11 – 10/11 (mié–mar) | Fin de sprint |
+| IT-04 | R2 | 11/11 – 17/11 (mié–mar) | Cierre R2 |
+| IT-05 | R3 | 18/11 – 24/11 (mié–mar) | Fin de sprint |
+| IT-06 | R3 | 25/11 – 01/12 (mié–mar) | Cierre R3 |
 
-## 2. Recursos, capacidad y tarifas
+## 2. Reuniones de cada sprint
 
-| Recurso | Rol | Tarifa (€/h) | Tarifa en ProjectLibre (€/día de 8 h) | Horas diarias de gestión + desarrollo | Capacidad efectiva (h) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| Celia | Product Owner | 27 | 216 | 2,5 | 20 |
-| David | Scrum Master | 23 | 184 | 1,5 | 10 |
-| Adrián | DevOps / QA | 29 | 232 | 2 | 10 |
-| José Antonio | Tech Lead | 35 | 280 | 2 | 10 |
-| María Belén | Developer | 23 | 184 | 1,5 | 10 |
+| Reunión | Día | Duración por persona | Finalidad |
+|---|---|---|---|
+| Sprint Planning | Miércoles (día 1) | 1 h | Objetivo del sprint, selección del backlog y reparto de tareas. |
+| Reunión de Seguimiento Semanal | Viernes (día 3) | 0,5 h | Avance, impedimentos, ajuste de la carga y preparación del siguiente sprint. |
+| Sprint review | Martes (día 5) | 0,5 h | Reunión final del sprint en la que se enseña que se ha hecho |
+| Sprint retrospective | Martes (día 5) | 0,5 h | Reunión final del sprint en la que se habla como ha trabajado el equipo y que se puede mejorar |
+| Gestión técnica (Tech Lead / DevOps) | Diaria | 0,5 h/día | Trabajo de gestión técnica |
 
-## 3. Tareas de gestión
+Total: 2,5 h por persona y el sprint (12,5 h de equipo) + 5 h de gestión técnica = **17,5 h de gestión por sprint, 105 h en el proyecto**. 
 
-| Tarea | Duración por persona | Cuándo (semana del sprint) | Trabajo (h) |
-| :--- | :--- | :--- | :--- |
-| MGT IT n. Sprint planning | 1,5 h | Lunes de la 1.ª semana | 7,5 |
-| MGT IT n. Sprint grooming | 1 h | Lunes de la 2.ª semana | 5 |
-| MGT IT n. Sprint review | 1 h | Jueves de la 2.ª semana | 5 |
-| MGT IT n. Sprint retrospective | 1 h | Viernes de la 2.ª semana | 5 |
-| **Total por sprint** | 4,5 h por persona | | **22,5** |
+## 3. Reparto de historias y tareas por sprint
 
-En total, la gestión suma 112,5 horas en los 5 sprints (22,5 h por sprint).
+| Sprint | Release | Contenido | Carga (h) |
+|---|---|---|---|
+| IT-01 | R1 | TK-001 Arquitectura y proyecto base, TK-002 Pipeline CI/CD y entorno de pruebas, US-01 Ver catálogo general, US-15 Ver FAQs | 26 |
+| IT-02 | R1 | US-09 Registro de usuario, US-04 Ver calendario de eventos, TK-003 Release R1: regresión y despliegue | 24 |
+| IT-03 | R2 | US-05 Inscribirse en evento, US-12 Añadir producto, US-02 Buscar productos, US-03 Filtrar por categoría | 26 |
+| IT-04 | R2 | US-07 Crear tema en foro, US-13 Modificar stock, US-16 Añadir productos a la cesta, TK-004 Release R2: regresión y despliegue | 24 |
+| IT-05 | R3 | US-17 Simular compra, US-08 Responder en foro, US-06 Añadir evento | 26 |
+| IT-06 | R3 | US-10 Moderar foro y bloquear cuentas, US-11 Notificación de eventos, US-14 Formulario de contacto, TK-005 Release R3: regresión y despliegue final | 24 |
 
-## 4. Reparto de historias por sprint y dependencias
+Se ha decidido hacer primero lo que tenga como prioridad **Must** para poder desbloquear las dependencias. Además, hemos puesto que ninguna historia depende de otra del mismo sprint (los predecesores siempre terminan en un sprint anterior). 
 
-| Sprint | Historias de usuario | Estimación (h) | Fecha prevista | Predecesoras |
-| :--- | :--- | :--- | :--- | :--- |
-| Sprint 1 | US-01, US-04, US-09, US-05 | 8,5 | 14 de octubre | US-05: US-04, US-09 |
-| Sprint 2 | US-02, US-06, US-12, US-13 | 5,5 | 20 de octubre | US-02: US-01 · US-13: US-12 |
-| Sprint 3 | US-03, US-16, US-17, US-07 | 5 | 3 de noviembre | US-03, US-16: US-01 · US-17: US-01, US-13, US-16 · US-07: US-09 |
-| Sprint 4 | US-08, US-10, US-11 | 4,5 | 17 de noviembre | US-08: US-07, US-09 · US-10: US-07, US-08, US-09 · US-11: US-04, US-06, US-09 |
-| Sprint 5 | US-14, US-15 | 3 | 1 de diciembre | Ninguna |
-| **Total** | 17 historias | **26,5** | | |
+## 4. Asignación Real por Persona 
 
-## 5. Asignación de esfuerzo y capacidad
+Cada tarea/historia usuario tiene un **responsable** (quien lo desarrolla por lo tanto es el que más horas tiene) y uno o varios **apoyos**.
 
-| Sprint | David | Celia | Adrián | José Antonio | María Belén | Total (h) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Sprint 1 | 1,42 | 2,83 | 1,42 | 1,42 | 1,42 | 8,5 |
-| Sprint 2 | 0,92 | 1,83 | 0,92 | 0,92 | 0,92 | 5,5 |
-| Sprint 3 | 0,83 | 1,67 | 0,83 | 0,83 | 0,83 | 5 |
-| Sprint 4 | 0,75 | 1,5 | 0,75 | 0,75 | 0,75 | 4,5 |
-| Sprint 5 | 0,5 | 1 | 0,5 | 0,5 | 0,5 | 3 |
-| **Total** | 4,42 | 8,83 | 4,42 | 4,42 | 4,42 | 26,5 |
-| **Capacidad efectiva por sprint** | 10 | 20 | 10 | 10 | 10 | 60 |
+| ID | Nombre | Sprint | Est. (h) | Responsable | David | Celia | Adrián | José Antonio | María Belén | Fechas |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TK-001 | Arquitectura y proyecto base | IT-01 | 5 | **José Antonio** | 1 | – | – | 4 | – | 21/10–26/10 |
+| TK-002 | Pipeline CI/CD y entorno de pruebas | IT-01 | 5 | **Adrián** | – | – | 4 | 1 | – | 21/10–27/10 |
+| US-01 | Ver catálogo general | IT-01 | 13 | **Celia** | 3 | 8 | – | – | 2 | 21/10–26/10 |
+| US-15 | Ver FAQs | IT-01 | 3 | **María Belén** | – | 1 | – | – | 2 | 23/10–27/10 |
+| US-09 | Registro de usuario | IT-02 | 13 | **Celia** | – | 7 | – | 4 | 2 | 28/10–02/11 |
+| US-04 | Ver calendario de eventos | IT-02 | 8 | **Adrián** | 3 | 1 | 4 | – | – | 28/10–02/11 |
+| TK-003 | Release R1: regresión y despliegue | IT-02 | 3 | **María Belén** | – | – | 1 | – | 2 | 02/11–03/11 |
+| US-05 | Inscribirse en evento | IT-03 | 8 | **José Antonio** | – | 4 | – | 4 | – | 04/11–09/11 |
+| US-12 | Añadir producto | IT-03 | 8 | **Adrián** | – | 4 | 4 | – | – | 04/11–09/11 |
+| US-02 | Buscar productos | IT-03 | 5 | **David** | 4 | 1 | – | – | – | 04/11–10/11 |
+| US-03 | Filtrar por categoría | IT-03 | 5 | **María Belén** | 1 | – | – | – | 4 | 04/11–10/11 |
+| US-07 | Crear tema en foro | IT-04 | 8 | **David** | 4 | 4 | – | – | – | 11/11–16/11 |
+| US-13 | Modificar stock | IT-04 | 5 | **María Belén** | – | 1 | 1 | – | 3 | 11/11–13/11 |
+| US-16 | Añadir productos a la cesta | IT-04 | 8 | **José Antonio** | 1 | 3 | – | 4 | – | 11/11–17/11 |
+| TK-004 | Release R2: regresión y despliegue | IT-04 | 3 | **Adrián** | – | 1 | 2 | – | – | 16/11–17/11 |
+| US-17 | Simular compra | IT-05 | 13 | **Celia** | – | 6 | 1 | 3 | 3 | 18/11–20/11 |
+| US-08 | Responder en foro | IT-05 | 5 | **Adrián** | 1 | – | 3 | – | 1 | 18/11–23/11 |
+| US-06 | Añadir evento | IT-05 | 8 | **Celia** | 3 | 3 | – | 1 | 1 | 19/11–24/11 |
+| US-10 | Moderar foro y bloquear cuentas | IT-06 | 8 | **José Antonio** | 1 | 3 | – | 4 | – | 25/11–30/11 |
+| US-11 | Notificación de eventos | IT-06 | 8 | **María Belén** | 3 | 1 | – | – | 4 | 25/11–30/11 |
+| US-14 | Formulario de contacto | IT-06 | 5 | **Adrián** | – | 2 | 3 | – | – | 25/11–27/11 |
+| TK-005 | Release R3: regresión y despliegue final | IT-06 | 3 | **Adrián** | – | 1 | 2 | – | – | 30/11–01/12 |
+| | **Total** | | **150** | | **25** | **51** | **25** | **25** | **24** | |
 
-Ninguna persona supera su capacidad efectiva en ningún sprint y no queda trabajo sin asignar.
+## 5. Carga por Persona y sprint frente a su Capacidad
 
-## 6. Coste
+| Sprint | David | Celia | Adrián | José Antonio | María Belén | Total |
+|---|---|---|---|---|---|---|
+| IT-01 | 4 | 9 | 4 | 5 | 4 | 26 |
+| IT-02 | 3 | 8 | 5 | 4 | 4 | 24 |
+| IT-03 | 5 | 9 | 4 | 4 | 4 | 26 |
+| IT-04 | 5 | 9 | 3 | 4 | 3 | 24 |
+| IT-05 | 4 | 9 | 4 | 4 | 5 | 26 |
+| IT-06 | 4 | 7 | 5 | 4 | 4 | 24 |
+| **Total** | **25** / 30 (83 %) | **51** / 60 (85 %) | **25** / 30 (83 %) | **25** / 30 (83 %) | **24** / 30 (80 %) | **150 / 180 (83 %)** |
 
-El coste planificado es la suma de las horas asignadas por su respectiva tarifa:
+Como se puede observar nadie supera su capacidad en ningún sprint y la reserva es de 30 h. En los gráficos por miembro de la hoja del Excel muestran esta carga real frente a la capacidad efectiva.
 
-| Sprint | Historias (€) | Gestión (€) | Total (€) |
-| :--- | :--- | :--- | :--- |
-| Sprint 1 | 232,33 | 616,50 | 848,83 |
-| Sprint 2 | 150,33 | 616,50 | 766,83 |
-| Sprint 3 | 136,67 | 616,50 | 753,17 |
-| Sprint 4 | 123,00 | 616,50 | 739,50 |
-| Sprint 5 | 82,00 | 616,50 | 698,50 |
-| **Total** | **724,33** | **3.082,50** | **3.806,83** |
+## 7. Coste
 
-| Recurso | Horas en historias | Horas de gestión | Total horas | Coste (€) |
-| :--- | :--- | :--- | :--- | :--- |
-| Celia | 8,83 | 22,5 | 31,33 | 846,00 |
-| David | 4,42 | 22,5 | 26,92 | 619,08 |
-| José Antonio | 4,42 | 22,5 | 26,92 | 942,08 |
-| Adrián | 4,42 | 22,5 | 26,92 | 780,58 |
-| María Belén | 4,42 | 22,5 | 26,92 | 619,08 |
-| **Total** | **26,5** | **112,5** | **139** | **3.806,83** |
+**Coste de personal = Σ (horas asignadas × tarifa).**
 
-El **presupuesto máximo** del proyecto es de **13.225,00 €**, de modo que quedan 9.418,17 € de capacidad sin planificar. 
+| Miembro | Tarifa (€/h) | Horas desarrollo | Horas gestión | Horas totales | Coste (€) |
+|---|---|---|---|---|---|
+| David | 23 | 25 | 15 | 40 | 920,00 € |
+| Celia | 27 | 51 | 15 | 66 | 1.782,00 € |
+| Adrián | 29 | 25 | 30 | 55 | 1.595,00 € |
+| José Antonio | 35 | 25 | 30 | 55 | 1.925,00 € |
+| María Belén | 23 | 24 | 15 | 39 | 897,00 € |
+| **Total** | | **150** | **105** | **255** | **7.119,00 €** |
 
-## 7. Hitos
+| Sprint | Release | Desarrollo (€) | Gestión (€) | Total (€) |
+|---|---|---|---|---|
+| IT-01 | R1 | 718,00 € | 502,50 € | 1.220,50 € | 
+| IT-02 | R1 | 662,00 € | 502,50 € | 1.164,50 € | 
+| IT-03 | R2 | 706,00 € | 502,50 € | 1.208,50 € | 
+| IT-04 | R2 | 654,00 € | 502,50 € | 1.156,50 € | 
+| IT-05 | R3 | 706,00 € | 502,50 € | 1.208,50 € | 
+| IT-06 | R3 | 658,00 € | 502,50 € | 1.160,50 € | 
+| **Total** | | **4.104,00 €** | **3.015,00 €** | **7.119,00 €** | 
 
-Cada entrega coincide con el final del sprint (16 de octubre, 30 de octubre, 13 de noviembre, 27 de noviembre y 11 de diciembre de 2026). 
+| Presupuesto | Importe |
+|---|---|
+| Coste planificado de desarrollo + gestión | **7.119,00 €** |
+| Reserva (30 h de margen × tarifa de cada persona) | 816,00 € |
+| **Presupuesto total** | **7.935,00 €** |
 
-## 8. Implementación y seguimiento en Jira
+Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque usa las mismas horas y tarifas (€/h).
+
+## 8. Hitos
+
+| Hito | Fecha |
+|---|---|
+| Release R1 (catálogo, registro, calendario, FAQs) | 03/11/2026 |
+| Release R2 (búsqueda y filtros, inscripción, inventario, cesta, crear tema) | 17/11/2026 |
+| Release R3 (compra simulada, foro, eventos, moderación, notificaciones, contacto) | 01/12/2026 |
+
+## 9. Implementación y seguimiento en Jira
 
 ### Proceso de configuración
-Para la realización de esta práctica se ha hecho la organización del proyecto en Jira. En la que todos los miembros del equipo han sido añadidos con rol de administrador y también se han añadido los profesores para que puedan corregir la práctica. 
+Para la realización de esta práctica se ha hecho la organización del proyecto en Jira. En la que todos los miembros del equipo han sido añadidos con rol de administrador y también se han añadido los profesores para que puedan corregir la práctica.
 
-En Jira, en modo resumen se ha hecho lo siguiente:
-- Se han creado las 7 épicas (EP-01 a EP-07) y las 17 historias de usuario (US-01 a US-17), cada una con su nombre, descripción, prioridad, etiquetas, estimación y persona responsable.
-- Se han adaptado las prioridades en Jira siguiendo la escala MoSCoW: Must → Highest/High, Should → Medium/Low y Could → Lowest.
-- Las dependencias entre historias se han registrado como enlaces de bloqueo entre actividades.
-- Se han creado los 5 sprints de dos semanas.
+En Jira, en modo resumen:
+- Se han creado las 7 épicas (EP-01 a EP-07), las 17 historias de usuario (US-01 a US-17) y las 5 tareas técnicas (TK-001 a TK-005), cada una con nombre, descripción, prioridad, etiquetas, estimación consensuada y responsable.
+- Las prioridades siguen la escala MoSCoW: Must → Highest/High, Should → Medium/Low y Could → Lowest.
+- Las dependencias entre historias se han registrado como enlaces de bloqueo.
+- Se han creado 6 sprints de 1 semana (IT-01 a IT-06, de miércoles a martes) y 3 versiones (R1, R2 y R3), una por release.
+- Las horas de los apoyos se registran como subtareas asignadas a cada persona, para que la carga de Jira coincida con la del Excel.
 
-### 8.1. Reparto de tareas y requisitos
-
-Se han repartido las historias de manera que queden la participación de los sprint equilibrada.
-
-| Miembro | Rol | Épicas | Historias asignadas |
-|---|---|---|---|
-| David | Scrum Master | EP-01 (Catálogo) | US-01, US-02, US-07 |
-| Celia | Product Owner | EP-02 (Eventos) | US-06, US-09, US-17 |
-| Adrián | DevOps / QA | EP-03 (Foro), EP-05 (Notificaciones) | US-04, US-08, US-12 |
-| José Antonio | Tech Lead | EP-04 (Usuarios) | US-05, US-10, US-14, US-16 |
-| María Belén | Developer | EP-06 (Inventario), EP-07 (Soporte) | US-03, US-11, US-13, US-15 |
-
-### 8.2. Análisis de la asignación
-En este apartado vamos a insertar las fotos de Jira a modo resumen:
-
-Backlog con los 5 sprints:
-<img width="1527" height="210" alt="image" src="https://github.com/user-attachments/assets/0fd5cc6a-3831-405f-9a65-b1a34ec90340" />
-<img width="1530" height="213" alt="image" src="https://github.com/user-attachments/assets/ac350be3-b7f2-4875-ae0f-ab33a3f5f757" />
-<img width="1518" height="201" alt="image" src="https://github.com/user-attachments/assets/b9adfb82-e1ab-4d82-9df1-12142d69578b" />
-<img width="1516" height="161" alt="image" src="https://github.com/user-attachments/assets/524aa749-eaf6-49fa-90af-2f3352c9ba88" />
-<img width="1515" height="122" alt="image" src="https://github.com/user-attachments/assets/86d5b64a-fe23-4531-8f69-85b5ea291d96" />
+### Capturas
+Backlog con los 6 sprints:
 
 Cronograma:
-<img width="1463" height="347" alt="image" src="https://github.com/user-attachments/assets/05bd0b2f-09d4-49fd-88b0-bb07e9ec75b2" />
 
-Lista de épicas:
-<img width="1517" height="321" alt="image" src="https://github.com/user-attachments/assets/58f778f0-d015-4e07-9da6-5a52095cfe30" />
 
-Resumen con la carga de trabajo del equipo:
-<img width="945" height="548" alt="image" src="https://github.com/user-attachments/assets/4c7f7c09-7bee-4b85-8e9b-e5d80e6e1b46" />
+Carga de trabajo del equipo:
 
-Horas de historias por persona y sprint según Jira:
 
-| Sprint | David | Celia | Adrián | José Antonio | María Belén | Total (h) |
-|---|---|---|---|---|---|---|
-| Sprint 1 | 3 | 2 | 2 | 1,5 | 0 | 8,5 |
-| Sprint 2 | 1 | 1,5 | 2 | 0 | 1 | 5,5 |
-| Sprint 3 | 1,5 | 1,5 | 0 | 1 | 1 | 5 |
-| Sprint 4 | 0 | 0 | 1,5 | 1,5 | 1,5 | 4,5 |
-| Sprint 5 | 0 | 0 | 0 | 1 | 2 | 3 |
-| **Total** | **5,5** | **5** | **5,5** | **5** | **5,5** | **26,5** |
-| Capacidad efectiva por sprint | 10 | 20 | 10 | 10 | 10 | 60 |
-
-Como podemos ver cada persona carga entre 5 y 5,5 horas de historias en todo el proyecto y la mayor carga de una persona en un solo sprint es de 3 horas de las 10 horas de capacidad efectiva, por lo que nadie supera su capacidad en ningún sprint.
-
-En modo resumen, en el diagrama de carga de trabajo podemos ver el reparto del proyecto: María Belén 25 %, Adrián 21 %, José Antonio 21 %, Celia 17 % y David 17 %. En los sprints 4 y 5, con solo 3 y 2 historias, no es posible que participen los cinco miembros pero esa carga se compensa con las tareas de gestión en las que participa todo el equipo en cada sprint.
-
-### 8.3. Conclusiones
-Jira nos ha permitido tener en un único sitio los requisitos, su prioridad, su estimación, su responsable y el sprint en el que se desarrollan. Además, las dependencias se gestionan como enlaces entre actividades y el cronograma muestra de forma visual cómo se reparten las épicas, algo que en ProjectLibre había que hacerlo a mano.
+### Conclusiones
+Jira reúne en un único sitio los requisitos, su prioridad, su estimación, su responsable y el sprint en el que se desarrollan. Las dependencias se gestionan como enlaces entre actividades y la vista de carga permite comprobar durante el sprint que nadie supera su capacidad.
