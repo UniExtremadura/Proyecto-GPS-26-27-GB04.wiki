@@ -1,5 +1,3 @@
-# Capacidad horaria y viabilidad
-
 En esta sección vamos a calcular las horas reales de trabajo que nuestro equipo puede dedicar al proyecto **El Hogar del Hobbit**. El objetivo es hacer una planificación realista, basándonos en el tiempo que de verdad tenemos disponible para programar después de restar reuniones, descansos y el trabajo de otras asignaturas.
 
 ## 1. Calendario
