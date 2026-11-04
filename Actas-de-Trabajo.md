@@ -126,6 +126,38 @@ Hemos creado un planificador de tareas para separar las tareas restantes y divid
 - Se planifica el proyecto en 5 sprints de dos semanas, uno por cada una de las 5 entregas del proyecto, con dos semanas para realizar cada entrega. Esta decisión sustituye a la planificación anterior de 3 sprints de una semana.
 - Se actualizan las páginas de Requisitos, Revisiones, Capacidad, Empresa y Equipo para que coincidan con las especificaciones del proyecto.
 
+## Octava acta: Miércoles 4 de Noviembre (re-entrega de la Práctica 1)
+
+### Participantes
+- Celia González Cerrato
+- María Belén Muñoz Ortiz
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+
+### Objetivos
+- [x] Analizar las correcciones del profesor sobre la Práctica 1
+- [x] Reestimar el backlog con Planning Poker
+- [x] Asignar cada historia a quien la va a desarrollar
+- [x] Rehacer la planificación con sprints de 1 semana
+- [x] Unificar coste y datos entre Wiki, Excel, specs, ProjectLibre y Jira
+
+### Planning Poker
+- Escala en horas-persona: 1, 2, 3, 5, 8, 13, 20.
+- Cada integrante votó a la vez y si la carta más alta era al menos el doble que la más baja, explicaban su voto y se repetía la ronda.
+- Resultado: 17 historias = 131 h-p y 5 tareas nuevas = 19 h-p. **Total 150 h-p** (antes 26,5 h).
+- Los votos individuales de cada ronda están en la hoja `Planning Poker` del Excel.
+
+### Decisiones
+- **Marco temporal:** se corrige a **6 sprints de 1 semana**, de miércoles a martes (IT-01 a IT-06, del 21/10 al 01/12/2026), agrupados en **3 releases de 2 semanas**. Sustituye a la decisión de la séptima acta (5 sprints de dos semanas).
+- **Seguimiento:** se añade una **reunión de seguimiento semanal** cada viernes (0,5 h) dentro del sprint.
+- **Carga:** con la reestimación el equipo ocupa el 83 % de su capacidad (150 de 180 h) y deja 30 h de reserva. Nadie queda sobreasignado.
+- **Asignación:** cada historia tiene un responsable y apoyos para revisión y pruebas. 
+- **Tareas técnicas:** se añaden TK-001 (arquitectura), TK-002 (CI/CD) y TK-003/004/005 (cierre de cada release).
+- **Coste:** se fija una única cifra: coste planificado 7.119 € + reserva 816 € = presupuesto 7.935 €. Se elimina el presupuesto de 13.225 €.
+- **ProjectLibre:** se rehacen los dos .pod con las tareas repartidas durante toda la semana según la disponibilidad diaria de cada persona.
+- Se actualizan Wiki, Excel, specs y Jira para que todos tengan los mismos ID, estimaciones, sprints, responsables y coste.
+
 # Práctica 2
 ## Primera acta: Miércoles 21 de octubre
 ### Participantes
