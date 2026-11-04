@@ -50,3 +50,15 @@ En este apartado figuran las distintas revisiones de los apartados del proyecto.
 | initial-planning-reviewer (IPR-v04-002) | Mantener etiquetadas por separado horas netas, horas costeadas y coste monetario. | *Aceptada.* Se ha añadido en la wiki de capacidad y viabilidad. |
 
 Los informes v01 a v04 se hicieron con la idea de hacer 3 sprints de una semana (90 h de capacidad y 3.967,50 € de coste). Después, el equipo decidió hacer 5 sprints de dos semanas (300 h de capacidad y 13.225,00 € de presupuesto). 
+
+# Correcciones del profesor (re-entrega P1)
+
+| ID | Corrección | Decisión del equipo | 
+|---|---|---|
+| PROF-01 | La carga en tareas de desarrollo es muy reducida. | *Aceptada.* Reestimación con Planning Poker pasando de 26,5 h a 150 h (83 % de la capacidad). | 
+| PROF-02 | Los gráficos por miembro no muestran la carga real. | *Aceptada.* La carga ya no se reparte en proporción a la capacidad: sale de las horas reales asignadas a cada persona.|
+| PROF-03 | Reestimar con Planning Poker y asignar cada historia a quien la va a hacer. | *Aceptada.* La sesión queda registrada en el acta 8 |
+| PROF-04 | Cinco sprints de dos semanas no es correcto según el enunciado. | *Aceptada.* 6 sprints de 1 semana que empiezan en miércoles y 3 releases de 2 semanas. | 
+| PROF-05 | No hay reunión de seguimiento semanal y en los .pod las historias se hacen en 1-2 días. | *Aceptada.* Se hace el seguimiento semanal los viernes y en ProjectLibre cada persona trabaja a su ritmo diario y las historias duran 3-5 días. | 
+| PROF-06 | Falta coherencia entre Wiki, Excel y specs. | *Aceptada.* Se hace una revisión cruzada para que coincida todo y sea coherente. | 
+| PROF-07 | El coste no es coherente entre elementos. | *Aceptada.* Solo se usa una sola fórmula (Σ horas asignadas × tarifa) y una sola cifra: 7.119 € + 816 € de reserva = 7.935 €, igual en Excel, Wiki y ProjectLibre. |

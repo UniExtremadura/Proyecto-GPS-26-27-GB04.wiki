@@ -17,10 +17,12 @@ En esta sección se presenta la estructura del equipo y sus acuerdos de trabajo.
 **Canales asíncronos:** Los canales de texto de Discord y los comentarios en los *pull requests* de GitHub , con una respuesta esperada de 24 horas como máximo. El correo electrónico se utiliza principalmente para comunicarse con el profesor, con una respuesta esperada de dos o tres días como mucho.
 
 ## Frecuencia, duración y finalidad de las reuniones.
-Las reuniones se realizarán en el horario de clase (4 horas semanales) y de forma extraescolar durante los fines de semana (con una media de 2 horas, pero puede ser más dependiendo del tema de la reunión).
-- **Reuniones en clase:** Se hará la planificación del sprint y el seguimiento del trabajo realizado.
-- **Reuniones extraescolares:** Se avanzará y coordinará el trabajo conjunto y se revisará los entregables antes de cada entrega.
-En fechas cercanas a la entrega, las reuniones se organizarán con mayor frecuencia de forma extraordinaria y se comunicarán por los respectivos medios de comunicación.
+Cada sprint dura una semana (de miércoles a martes) y tiene estas reuniones:
+- **Sprint planning** (miércoles en clase, 1 h): objetivo del sprint y reparto de tareas.
+- **Reunión de seguimiento semanal** (viernes de manera telemática, 0,5 h): avance, impedimentos y refinamiento del siguiente sprint.
+- **Sprint review y retrospectiva** (martes, 0,5 h + 0,5 h).
+
+Además, en el chat de WhatsApp/Discord cada persona escribe qué hizo, qué hará y si tiene bloqueos. 
 
 ## Horarios, disponibilidad y procedimiento para comunicar ausencias.
 Las reuniones extraescolares se realizarán en horario de tarde, aunque podrá variar dependiendo de la disponibilidad de los miembros del equipo.

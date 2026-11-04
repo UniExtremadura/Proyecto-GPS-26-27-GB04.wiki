@@ -17,7 +17,7 @@
 - Usuarios: jugadores y coleccionistas (clientes), moderadores del foro y administradores de la tienda.
 - Todos los datos son ficticios y todas las acciones son simuladas.
 - Equipo de 5 personas (Product Owner, Tech Lead, DevOps, Scrum Master y Developer).
-- Se trabaja con Scrum, en 5 sprints de dos semanas, cada uno correspondiente a una de las 5 entregas del proyecto.
+- Se trabaja con Scrum en 6 sprints de 1 semana (de miércoles a martes), agrupados en 3 releases de 2 semanas.
 
 ## Motivación
 Hoy los usuarios deben usar plataformas distintas para comprar sus productos y para inscribirse en torneos locales, lo que resulta largo y confuso. Con El Hogar del Hobbit queremos unificar ambas necesidades en un único entorno, rápido e intuitivo, que permita comprar y apuntarse a eventos ellos mismos.
