@@ -49,7 +49,7 @@ En este apartado figuran las distintas revisiones de los apartados del proyecto.
 | initial-planning-reviewer (IPR-v03-005) | Coste semanal y total con soporte aritmético. | *Aceptada.* Se mantienen roles, tarifas y fórmula pero los importes se recalculan. |
 | initial-planning-reviewer (IPR-v04-002) | Mantener etiquetadas por separado horas netas, horas costeadas y coste monetario. | *Aceptada.* Se ha añadido en la wiki de capacidad y viabilidad. |
 
-Los informes v01 a v04 se hicieron con la idea de hacer 3 sprints de una semana (90 h de capacidad y 3.967,50 € de coste). Después, el equipo decidió hacer 5 sprints de dos semanas (300 h de capacidad y 13.225,00 € de presupuesto). 
+Los informes v01 a v04 se hicieron con la idea de hacer 3 sprints de una semana (90 h de capacidad y 3.967,50 € de coste). Después, el equipo decidió hacer 5 sprints de dos semanas (300 h de capacidad y 13.225,00 € de presupuesto). Tras la corrección del profesor, la planificación final es de 6 sprints de una semana (180 h de capacidad y 7.935,00 € de presupuesto), como se recoge en la tabla siguiente.
 
 # Correcciones del profesor (re-entrega P1)
 
