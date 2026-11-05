@@ -39,6 +39,7 @@ Para cumplir con lo que pide la práctica, no hemos restado el mismo porcentaje 
 -   **Tareas de gestión según el rol:**
     -   **DevOps/QA (Adrián Muñoz Ruiz) y Tech Lead (José Antonio Ramos Barragán):** Se les descuenta 1 hora diaria de programación porque necesitan ese tiempo para organizar cosas técnicas: automatizar las pruebas y tomar decisiones sobre cómo estructurar el código.
     -   **Scrum Master (David Muñoz Torrero Pérez) y Product Owner (Celia González Cerrato):** Tienen un descuento de 0,5 horas al día que usarán para organizar las reuniones del equipo, solucionar bloqueos y mantener al día la lista de tareas del proyecto.
+    -   **Reuniones del sprint:** el descuento de 0,5 h al día (2,5 h por semana) de todos los miembros cubre las reuniones de cada sprint: sprint planning 1 h, seguimiento semanal 0,5 h, review 0,5 h y retrospectiva 0,5 h.
     -   **Developer (María Belén Muñoz Ortiz):** Se le descuenta 0,5 horas diarias para coordinarse técnicamente con el Tech Lead y ayudar a revisar el trabajo de los compañeros.
 
 ## 4. Viabilidad
