@@ -86,7 +86,7 @@ Cada tarea/historia usuario tiene un **responsable** (quien lo desarrolla por lo
 
 Como se puede observar nadie supera su capacidad en ningún sprint y la reserva es de 30 h. En los gráficos por miembro de la hoja del Excel muestran esta carga real frente a la capacidad efectiva.
 
-## 7. Coste
+## 6. Coste
 
 **Coste de personal = Σ (horas asignadas × tarifa).**
 
@@ -117,7 +117,7 @@ Como se puede observar nadie supera su capacidad en ningún sprint y la reserva 
 
 Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque usa las mismas horas y tarifas (€/h).
 
-## 8. Hitos
+## 7. Hitos
 
 | Hito | Fecha |
 |---|---|
@@ -125,7 +125,7 @@ Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque 
 | Release R2 (búsqueda y filtros, inscripción, inventario, cesta, crear tema) | 17/11/2026 |
 | Release R3 (compra simulada, foro, eventos, moderación, notificaciones, contacto) | 01/12/2026 |
 
-## 9. Implementación y seguimiento en Jira
+## 8. Implementación y seguimiento en Jira
 
 ### Proceso de configuración
 Para la realización de esta práctica se ha hecho la organización del proyecto en Jira. En la que todos los miembros del equipo han sido añadidos con rol de administrador y también se han añadido los profesores para que puedan corregir la práctica.
