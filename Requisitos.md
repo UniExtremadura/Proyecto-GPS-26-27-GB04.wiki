@@ -25,7 +25,7 @@ La prioridad se expresa con la escala MoSCoW y se justifica por valor, riesgo y 
 | **EP-01** | **Gestión del Catálogo:** Permitir a cualquier persona ver, buscar y filtrar los productos disponibles, añadirlos a una cesta y completar una compra simulada. | G-01, G-04 | **Must:** Es la característica base del proyecto. | 44 | EP-06 |
 | **EP-02** | **Gestión de Eventos:** Permitir consultar los próximos torneos y actividades del local, inscribirse en ellos y que el administrador los publique. | G-02, G-04 | **Must:** Es una característica base del proyecto. | 24 | EP-04 |
 | **EP-03** | **Gestión de Foro:** Permite a los usuarios comunicarse y debatir mediante temas y respuestas de foro. | G-03, G-04 | **Should:** No es una característica crítica, pero aporta una comunicación adecuada para los usuarios. | 13 | EP-04 |
-| **EP-04** | **Gestión de Usuarios:** Permite a los administradores gestionar las cuentas de usuarios y moderar los foros. | G-01, G-02, G-03, G-04 | **Must:** Es una característica base para el correcto funcionamiento del sistema. | 21 | EP-03 |
+| **EP-04** | **Gestión de Usuarios:** Permite a los administradores gestionar las cuentas de usuarios y moderar los foros. | G-01, G-02, G-03, G-04 | **Must:** Es una característica base para el correcto funcionamiento del sistema. | 21 | EP-03 (solo US-10, que necesita US-07 y US-08) |
 | **EP-05** | **Sistema de Notificaciones:** Permite el envío y recepción de notificaciones sobre eventos del local. | G-02, G-04 | **Could:** No es una funcionalidad base del proyecto pero sería un añadido extra. | 8 | EP-02, EP-04 |
 | **EP-06** | **Gestión de Inventario:** Permitir a los administradores añadir productos al catálogo y mantener actualizado su stock. | G-01, G-04 | **Must:** Necesario para mantener la tienda actualizada con el stock real. | 13 | Ninguna |
 | **EP-07** | **Soporte y contacto:** Permite a los usuarios consultar preguntas frecuentes o reportar una incidencia. | G-01, G-04 | **Should:** No es una funcionalidad base, pero permite mejorar la comunicación y la fiabilidad del proyecto. | 8 | Ninguna |
@@ -56,7 +56,7 @@ La prioridad se expresa con la escala MoSCoW y se justifica por valor, riesgo y 
 | ID | Tarea técnica | Est. (h-p) | Sprint | Responsable |
 |---|---|---|---|---|
 | TK-001 | Arquitectura y proyecto base | 5 | IT-01 | José Antonio |
-| TK-002 | Pipeline y entorno de pruebas | 5 | IT-01 | Adrián |
+| TK-002 | Pipeline CI/CD y entorno de pruebas | 5 | IT-01 | Adrián |
 | TK-003 | Release R1: regresión y despliegue | 3 | IT-02 | María Belén |
 | TK-004 | Release R2: regresión y despliegue | 3 | IT-04 | Adrián |
 | TK-005 | Release R3: regresión y despliegue final | 3 | IT-06 | Adrián |
