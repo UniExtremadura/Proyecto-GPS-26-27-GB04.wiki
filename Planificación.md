@@ -128,7 +128,7 @@ Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque 
 ## 8. Implementación y seguimiento en Jira
 
 ### 8.1. Proceso seguido
-1. Se creó la organización y el proyecto **GB04-GPS26** y se añadió a los 5 miembros como administradores y a los profesores.
+1. Se creó la organización y el proyecto y se añadió a los 5 miembros como administradores y a los profesores.
 2. Se configuró la estimación en horas, los informes y las versiones **R1, R2 y R3**.
 3. Se crearon los **6 sprints IT-01 a IT-06** con sus fechas y su objetivo.
 4. Se asignó a cada miembro los requisitos de los que es responsable. En la corrección, el Scrum Master asigno la carga en Jira a partir de la planificación acordada por el equipo, y cada responsable revisó lo que tiene que hacer.
