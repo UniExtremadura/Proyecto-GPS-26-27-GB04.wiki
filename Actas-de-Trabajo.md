@@ -191,6 +191,8 @@ Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos 
 | No hay subtareas ni tareas | Se han hecho 5 tareas técnicas, 6 tareas de reuniones y 98 subtareas. |
 | No aparecen las reuniones | Tarea TK-006 a TK-011 por sprint con Planning, Seguimiento, Review y Retrospectiva. |
 | Faltan etiquetas | Se han puesto etiquetas en todas las historias y tareas. |
+| El reparto de la Wiki no se refleja en Jira | Cada historia y tarea asignada a su responsable, con una subtarea por cada compañero que participa y sus horas. |
+| La descripción debe detallar qué hacer | Cada historia y tarea explica qué hay que hacer, quién lo hace y de qué depende. |
 
 # Práctica 3
 ## Segunda acta: Miércoles 28 de Octubre
