@@ -195,7 +195,7 @@ Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos 
 | La descripción debe detallar qué hacer | Cada historia y tarea explica qué hay que hacer, quién lo hace y de qué depende. |
 
 # Práctica 3
-## Segunda acta: Miércoles 28 de Octubre
+## Primera acta: Miércoles 4 de Noviembre
 
 ### Participantes
 - Celia González Cerrato
