@@ -62,3 +62,15 @@ Los informes v01 a v04 se hicieron con la idea de hacer 3 sprints de una semana 
 | PROF-05 | No hay reunión de seguimiento semanal y en los .pod las historias se hacen en 1-2 días. | *Aceptada.* Se hace el seguimiento semanal los viernes y en ProjectLibre cada persona trabaja a su ritmo diario y las historias duran 3-5 días. | 
 | PROF-06 | Falta coherencia entre Wiki, Excel y specs. | *Aceptada.* Se hace una revisión cruzada para que coincida todo y sea coherente. | 
 | PROF-07 | El coste no es coherente entre elementos. | *Aceptada.* Solo se usa una sola fórmula (Σ horas asignadas × tarifa) y una sola cifra: 7.119 € + 816 € de reserva = 7.935 €, igual en Excel, Wiki y ProjectLibre. |
+
+# Correcciones del profesor (Práctica 2)
+
+| ID | Corrección | Decisión del equipo | 
+|---|---|---|
+| P2-01 | Los sprints deben tener objetivos. | *Aceptada.* Objetivo en IT-01 a IT-06. | 
+| P2-02 | Ajustar las fechas de los sprints a la realidad. | *Aceptada.* 6 sprints de 1 semana (21/10 – 01/12), igual que la planificación corregida en la P1. | 
+| P2-03 | El reparto de la Wiki no se refleja en Jira. | *Aceptada.* Responsable asignado en cada historia y tarea y subtareas por persona con sus horas. |
+| P2-04 | No hay subtareas ni tareas. | *Aceptada.* 11 tareas (TK-001 a TK-011) y 98 subtareas. | 
+| P2-05 | No aparecen las reuniones. | *Aceptada.* Una tarea de reuniones por sprint (TK-006 a TK-011). | 
+| P2-06 | La descripción debe detallar qué hacer. | *Aceptada.* Descripción con qué hay que hacer, quién y dependencias. | 
+| P2-07 | No se usan etiquetas en todas las historias. | *Aceptada.* Etiquetas de módulo, capa y release en todo. | 
