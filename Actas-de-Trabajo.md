@@ -173,6 +173,25 @@ Hemos creado un planificador de tareas para separar las tareas restantes y divid
 ### Decisiones
 Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos los miembros del equipo y a los profesores. Se han creado las 7 épicas y las 17 historias de usuario con su estimación, prioridad, etiquetas y dependencias, y se han repartido en los 5 sprints según la planificación de la Práctica 1.
 
+## Segunda acta: Jueves 5 de noviembre (corrección de la Práctica 2)
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+### Objetivos
+- [X] Aplicar las correcciones del profesor a Jira
+- [X] Sincronizar Jira con la planificación de la Wiki y el Excel
+### Decisiones
+| Corrección del profesor | Cambio realizado |
+|---|---|
+| Los sprints deben tener objetivos | Objetivo en cada sprint IT-01 a IT-06. |
+| Ajustar las fechas de los sprints | Sprints renombrados a IT-01…IT-06 con las fechas actualizadas. |
+| No hay subtareas ni tareas | Se han hecho 5 tareas técnicas, 6 tareas de reuniones y 98 subtareas. |
+| No aparecen las reuniones | Tarea TK-006 a TK-011 por sprint con Planning, Seguimiento, Review y Retrospectiva. |
+| Faltan etiquetas | Se han puesto etiquetas en todas las historias y tareas. |
+
 # Práctica 3
 ## Segunda acta: Miércoles 28 de Octubre
 
