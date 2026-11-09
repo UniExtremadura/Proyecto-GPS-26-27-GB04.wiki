@@ -131,12 +131,12 @@ Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque 
 1. Se creó la organización y el proyecto y se añadió a los 5 miembros como administradores y a los profesores.
 2. Se configuró la estimación en horas, los informes y las versiones **R1, R2 y R3**.
 3. Se crearon los **6 sprints IT-01 a IT-06** con sus fechas y su objetivo.
-4. Se asignó a cada miembro los requisitos de los que es responsable. En la corrección, el Scrum Master asigno la carga en Jira a partir de la planificación acordada por el equipo, y cada responsable revisó lo que tiene que hacer.
+4. Se asignó a cada miembro los requisitos de los que es responsable. En la corrección, el Scrum Master cargó en Jira la planificación acordada por el equipo y cada responsable revisó lo que tiene que hacer.
 5. Se añadieron las tareas técnicas (TK-001 a TK-005) y una tarea de reuniones por sprint (TK-006 a TK-011).
 6. Se revisó en Jira que la carga coincide con el Excel y que nadie supera su capacidad.
 
 ### 8.2. Reparto: responsable de cada requisito en Jira
-Cada persona es responsable de varias tareas e historias de usuarios y debe revisarlos en Jira. Cada historia o tarea tiene una subtarea por compañero que participa en la realización de la tarea.
+Cada persona es responsable de varias tareas e historias de usuarios y debe revisarlas en Jira. Cada historia o tarea tiene una subtarea por compañero que participa en la realización de la tarea.
 
 | Miembro | Tarea / Historias que es responsable | Número |
 |---|---|---|
@@ -188,5 +188,5 @@ Cada persona es responsable de varias tareas e historias de usuarios y debe revi
 - Las historias que son Must se concentran en los primeros sprints.
 
 ### 8.6. Conclusiones
-Jira reúne en un único sitio requisitos, prioridad, estimación, responsable, sprint, dependencias y reuniones. Al dividir cada historia en subtareas permite repartir las cosas de manera más fácil, los informes de carga muestran el reparto real y permiten comprobar durante el sprint que nadie supera su capacidad. La principal complicación ha sido mantener Jira sincronizado con la Wiki y el Excel.
+Jira reúne en un único sitio requisitos, prioridad, estimación, responsable, sprint, dependencias y reuniones. Dividir cada historia en subtareas permite repartir las cosas de manera más fácil, los informes de carga muestran el reparto real y permiten comprobar durante el sprint que nadie supera su capacidad. La principal complicación ha sido mantener Jira sincronizado con la Wiki y el Excel.
 
