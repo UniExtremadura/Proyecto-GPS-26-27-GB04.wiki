@@ -127,24 +127,66 @@ Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque 
 
 ## 8. Implementación y seguimiento en Jira
 
-### Proceso de configuración
-Para la realización de esta práctica se ha hecho la organización del proyecto en Jira. En la que todos los miembros del equipo han sido añadidos con rol de administrador y también se han añadido los profesores para que puedan corregir la práctica.
+### 8.1. Proceso seguido
+1. Se creó la organización y el proyecto **GB04-GPS26** y se añadió a los 5 miembros como administradores y a los profesores.
+2. Se configuró la estimación en horas, los informes y las versiones **R1, R2 y R3**.
+3. Se crearon los **6 sprints IT-01 a IT-06** con sus fechas y su objetivo.
+4. Se asignó a cada miembro los requisitos de los que es responsable. En la corrección, el Scrum Master asigno la carga en Jira a partir de la planificación acordada por el equipo, y cada responsable revisó lo que tiene que hacer.
+5. Se añadieron las tareas técnicas (TK-001 a TK-005) y una tarea de reuniones por sprint (TK-006 a TK-011).
+6. Se revisó en Jira que la carga coincide con el Excel y que nadie supera su capacidad.
 
-En Jira, en modo resumen:
-- Se han creado las 7 épicas (EP-01 a EP-07), las 17 historias de usuario (US-01 a US-17) y las 5 tareas técnicas (TK-001 a TK-005), cada una con nombre, descripción, prioridad, etiquetas, estimación consensuada y responsable.
-- Las prioridades siguen la escala MoSCoW: Must → Highest/High, Should → Medium/Low y Could → Lowest.
-- Las dependencias entre historias se han registrado como enlaces de bloqueo.
-- Se han creado 6 sprints de 1 semana (IT-01 a IT-06, de miércoles a martes) y 3 versiones (R1, R2 y R3), una por release.
-- Las horas de los apoyos se registran como subtareas asignadas a cada persona, para que la carga de Jira coincida con la del Excel.
+### 8.2. Reparto: responsable de cada requisito en Jira
+Cada persona es responsable de varias tareas e historias de usuarios y debe revisarlos en Jira. Cada historia o tarea tiene una subtarea por compañero que participa en la realización de la tarea.
 
-### Capturas
-Backlog con los 6 sprints:
+| Miembro | Tarea / Historias que es responsable | Número |
+|---|---|---|
+| David | EP-01, US-02, US-07, TK-006 a TK-011 | 9 |
+| Celia | EP-02, US-01, US-06, US-09, US-17 | 5 |
+| Adrián | EP-03, EP-05, US-04, US-08, US-12, US-14, TK-002, TK-004, TK-005 | 9 |
+| José Antonio | EP-04, US-05, US-10, US-16, TK-001 | 5 |
+| María Belén | EP-06, EP-07, US-03, US-11, US-13, US-15, TK-003 | 7 |
 
-Cronograma:
+### 8.3. Estructura en Jira
+| Elemento | Cantidad | Cómo se ha hecho |
+|---|---|---|
+| Épicas | 7 | EP-01 a EP-07, con descripción y objetivo. |
+| Historias | 17 | US-01 a US-17: historia, qué hay que hacer, criterios de aceptación, dependencias. |
+| Tareas técnicas | 5 | TK-001 a TK-005. |
+| Tareas de reuniones | 6 | TK-006 a TK-011, una por sprint: Planning, Seguimiento, Review y Retrospectiva. |
+| Subtareas | 98 | 56 de desarrollo + 42 de reuniones y gestión técnica. |
+| Sprints | 6 | IT-01 a IT-06, con fechas y objetivo. |
+| Versiones | 3 | R1, R2 y R3. |
 
+**Prioridad:** MoSCoW → Must = Highest/High, Should = Medium/Low, Could = Lowest.
+**Etiquetas:** todas las historias y tareas llevan 3 tipos: módulo (Catalogo, Eventos, Foro, Usuarios, Notificaciones, Inventario, Soporte, Tecnica, Gestion), capa (Frontend, Backend, BaseDeDatos, Seguridad, DevOps, QA, Arquitectura) y release (R1, R2, R3).
+**Dependencias:** enlaces *bloquea / está bloqueada por*.
 
-Carga de trabajo del equipo:
+### 8.4. Objetivos de los sprints
+| Sprint | Fechas | Objetivo |
+|---|---|---|
+| IT-01 | 21/10 – 27/10 | Dejar lista la base técnica (arquitectura y CI/CD) y publicar el catálogo general y las FAQs. |
+| IT-02 | 28/10 – 03/11 | Permitir el registro de usuarios y la consulta del calendario de eventos, y cerrar la Release R1. |
+| IT-03 | 04/11 – 10/11 | Permitir inscribirse en eventos, dar de alta productos y buscar y filtrar el catálogo. |
+| IT-04 | 11/11 – 17/11 | Abrir el foro (crear tema), gestionar el stock y la cesta, y cerrar la Release R2. |
+| IT-05 | 18/11 – 24/11 | Completar la compra simulada, responder en el foro y publicar eventos desde administración. |
+| IT-06 | 25/11 – 01/12 | Añadir moderación, notificaciones y contacto, y cerrar la Release R3 (entrega final). |
 
+### 8.5. Análisis de la asignación con los informes de Jira
 
-### Conclusiones
-Jira reúne en un único sitio los requisitos, su prioridad, su estimación, su responsable y el sprint en el que se desarrollan. Las dependencias se gestionan como enlaces entre actividades y la vista de carga permite comprobar durante el sprint que nadie supera su capacidad.
+| Miembro | Desarrollo (h) | Gestión y reuniones (h) | Total Jira (h) | Capacidad desarrollo (h) | Ocupación |
+|---|---|---|---|---|---|
+| David | 25 | 15 | 40 | 30 | 83 % |
+| Celia | 51 | 15 | 66 | 60 | 85 % |
+| Adrián | 25 | 30 | 55 | 30 | 83 % |
+| José Antonio | 25 | 30 | 55 | 30 | 83 % |
+| María Belén | 24 | 15 | 39 | 30 | 80 % |
+| **Total** | **150** | **105** | **255** | **180** | **83 %** |
+
+- El total de Jira (255 h) coincide con el Excel y con el coste de 7.119 €.
+- Ningún miembro supera su capacidad en ningún sprint (máximo por sprint: Celia 9 h de 10 h).
+- Celia tiene más horas porque su capacidad es el doble, Adrián y José Antonio se le suma la gestión técnica.
+- Las historias que son Must se concentran en los primeros sprints.
+
+### 8.6. Conclusiones
+Jira reúne en un único sitio requisitos, prioridad, estimación, responsable, sprint, dependencias y reuniones. Al dividir cada historia en subtareas permite repartir las cosas de manera más fácil, los informes de carga muestran el reparto real y permiten comprobar durante el sprint que nadie supera su capacidad. La principal complicación ha sido mantener Jira sincronizado con la Wiki y el Excel.
+
