@@ -63,7 +63,7 @@ Los informes v01 a v04 se hicieron con la idea de hacer 3 sprints de una semana 
 | PROF-06 | Falta coherencia entre Wiki, Excel y specs. | *Aceptada.* Se hace una revisión cruzada para que coincida todo y sea coherente. | 
 | PROF-07 | El coste no es coherente entre elementos. | *Aceptada.* Solo se usa una sola fórmula (Σ horas asignadas × tarifa) y una sola cifra: 7.119 € + 816 € de reserva = 7.935 €, igual en Excel, Wiki y ProjectLibre. |
 
-# Correcciones del profesor (Práctica 2)
+# Correcciones del profesor (re-entrega P2)
 
 | ID | Corrección | Decisión del equipo | 
 |---|---|---|
