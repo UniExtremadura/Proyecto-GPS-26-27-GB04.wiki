@@ -195,16 +195,72 @@ Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos 
 | La descripción debe detallar qué hacer | Cada historia y tarea explica qué hay que hacer, quién lo hace y de qué depende. |
 
 # Práctica 3
-## Primera acta: Miércoles 4 de Noviembre
+## Primera acta: Lunes 9 de noviembre (Sprint Planning de IT-01)
 
 ### Participantes
 - Celia González Cerrato
 - David Muñoz Torrero Pérez
-- Maria Belén Muñoz Ortiz
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
 
 ### Objetivos
+- [x] Elegir la tecnología del producto
+- [x] Preparar el repositorio con GitFlow y conectarlo con Jira
+- [x] Iniciar el sprint IT-01 y crear sus ramas desde Jira
+- [x] Acordar el orden de trabajo dentro de cada rama
 
 ### Decisiones
+- **Tecnología:** se comparan cinco opciones y se elige **Python + Flask + SQLite**, por ser la más sencilla de instalar y probar.
+- **Estructura del repositorio:** el código va en la carpeta `Proyecto/` para que la raíz quede solo para la documentación. 
+- **FAQs:** las preguntas frecuentes se ponen como contenido fijo escrito en la página, sin gestor ni base de datos.
+- **Ramas:** se crea `develop` desde `main` y una rama `feature/GB04-X-nombre` por historia o tarea, creada desde Jira a partir de `develop`.
+- **Fechas de los sprints:** la planificación prevé IT-01 del 21/10 al 27/10. Como la implementación empieza con la Práctica 3, el sprint empieza del **04/11 al 10/11**, manteniendo la duración de una semana. Las fechas planificadas se conservan como línea base en las historias y en la página de Planificación.
+- **Forma de trabajo:** dentro de cada rama se trabaja por turnos (un commit y un push por subtarea, y avisar al siguiente) y si son ramas distintas avanzan en paralelo.
+- **Revisiones:** cada revisor deja su informe en `docs/revisiones/GB04-X.md` y lo sube con el smart commit de su subtarea.
+
+## Segunda acta: Martes 10 de noviembre (Sprint Review y Retrospectiva de IT-01)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Revisar lo entregado en IT-01
+- [x] Comparar las horas estimadas con las reales
+- [x] Analizar qué ha ido bien y qué hay que mejorar
+- [x] Completar el sprint IT-01 en Jira
+
+### Sprint Review
+Objetivo del sprint: *Dejar lista la base técnica y hacer el catálogo general y las FAQs.* **Cumplido.**
+
+| Elemento | Resultado | Estimado | Real |
+|---|---|---|---|
+| TK-001 Arquitectura y proyecto base | Integrada en develop | 5 h | 5 h |
+| TK-002 Pipeline CI/CD | Integrada en develop | 5 h | 4 h 45 min |
+| US-01 Ver catálogo general | Integrada en develop | 13 h | 14 h 15 min |
+| US-15 Ver FAQs | Integrada en develop | 3 h | 3 h |
+| TK-006 Reuniones y gestión | Completada | 17 h 30 min | 16 h 30 min |
+| **Total** | | **43 h 30 min** | **43 h 30 min** |
+
+- `develop` contiene el proyecto base, el CI, el catálogo y las FAQs.
+- Todas las subtareas tienen su smart commit con `#time`, `#comment` y `#done`.
+
+### Retrospectiva
+
+| Qué ha ido bien | Qué hay que mejorar | Acción para IT-02 |
+|---|---|---|
+| Cada historia en su propia rama y con sus propios archivos: no ha habido conflictos al integrar | En una integración se llevó la rama a develop sin traer antes develop a la rama | Hay que hacer siempre los dos merges |
+| La estimación total coincidió con las horas reales | El tiempo restante de algunas historias y subtareas no se puso a 0 al cerrarlas | Poner el tiempo restante a 0 al pasar cualquier elemento a «Listo» |
+| La integración entre Jira y GitHub funciona con las ramas y los smart commits | Las horas de reuniones se registraron tarde | Registrar las horas de reuniones el mismo día de la reunión |
+
+### Decisiones
+- **IT-01 completado** en Jira el 10/11.
+- **Alcance de la Práctica 3:** se desarrollan las iteraciones **IT-01, IT-02 e IT-03**.
+- **Calendario:** por el retraso en el inicio de la implementación, IT-02 se ejecuta del **11/11 al 12/11** e IT-03 del **12/11 al 13/11**. La Release R1 se cierra al final de IT-02 con la integración de develop en main.
 
 # Práctica 4
 
