@@ -216,7 +216,7 @@ Se ha creado la organización y el proyecto en Jira y se ha dado acceso a todos 
 - **FAQs:** las preguntas frecuentes se ponen como contenido fijo escrito en la página, sin gestor ni base de datos.
 - **Ramas:** se crea `develop` desde `main` y una rama `feature/GB04-X-nombre` por historia o tarea, creada desde Jira a partir de `develop`.
 - **Fechas de los sprints:** la planificación prevé IT-01 del 21/10 al 27/10. Como la implementación empieza con la Práctica 3, el sprint empieza del **04/11 al 10/11**, manteniendo la duración de una semana. Las fechas planificadas se conservan como línea base en las historias y en la página de Planificación.
-- **Forma de trabajo:** dentro de cada rama se trabaja por turnos (un commit y un push por subtarea, y avisar al siguiente) y si son ramas distintas avanzan en paralelo.
+- **Forma de trabajo:** dentro de cada rama se trabaja por turnos y si son ramas distintas avanzan en paralelo.
 - **Revisiones:** cada revisor deja su informe en `docs/revisiones/GB04-X.md` y lo sube con el smart commit de su subtarea.
 
 ## Segunda acta: Martes 10 de noviembre (Sprint Review y Retrospectiva de IT-01)
@@ -253,8 +253,8 @@ Objetivo del sprint: *Dejar lista la base técnica y hacer el catálogo general 
 
 | Qué ha ido bien | Qué hay que mejorar | Acción para IT-02 |
 |---|---|---|
-| Cada historia en su propia rama y con sus propios archivos: no ha habido conflictos al integrar | En una integración se llevó la rama a develop sin traer antes develop a la rama | Hay que hacer siempre los dos merges |
-| La estimación total coincidió con las horas reales | El tiempo restante de algunas historias y subtareas no se puso a 0 al cerrarlas | Poner el tiempo restante a 0 al pasar cualquier elemento a «Listo» |
+| Cada historia se he hecho en su propia rama y con sus propios archivos y no ha habido conflictos al integrar | En una integración se llevó la rama a develop sin traer antes develop a la rama | Hay que hacer siempre los dos merges |
+| La estimación total coincidió con las horas reales | El tiempo restante de algunas historias y subtareas no se puso automáticamente a 0 al cerrarlas | Poner el tiempo restante a 0 al pasar cualquier elemento a Listo |
 | La integración entre Jira y GitHub funciona con las ramas y los smart commits | Las horas de reuniones se registraron tarde | Registrar las horas de reuniones el mismo día de la reunión |
 
 ### Decisiones
