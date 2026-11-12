@@ -262,6 +262,76 @@ Objetivo del sprint: *Dejar lista la base técnica y hacer el catálogo general 
 - **Alcance de la Práctica 3:** se desarrollan las iteraciones **IT-01, IT-02 e IT-03**.
 - **Calendario:** por el retraso en el inicio de la implementación, IT-02 se ejecuta del **11/11 al 12/11** e IT-03 del **12/11 al 13/11**. La Release R1 se cierra al final de IT-02 con la integración de develop en main.
 
+## Tercera acta: Miércoles 11 de noviembre (Sprint Planning de IT-02)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Iniciar el sprint IT-02 y crear sus ramas desde Jira
+- [x] Repartir las subtareas de US-04, US-09 y TK-003
+- [x] Aplicar las acciones de mejora de la retrospectiva de IT-01
+
+### Decisiones
+- **Objetivo del sprint:** *Permitir el registro de usuarios y la consulta del calendario de eventos, y cerrar la Release R1.*
+- **Fechas:** IT-02 se ejecuta del **11/11 al 12/11**, como se acordó al cerrar IT-01.
+- **Orden de trabajo:** US-04 y US-09 avanzan en paralelo, cada una en su rama. TK-003 empieza cuando las dos estén integradas en develop.
+- **Registro de usuario:** el alta solo es posible con una invitación válida de un solo uso, la contraseña se guarda cifrada y el correo de verificación es simulado. Se añade el inicio de sesión, necesario para comprobar que una cuenta sin verificar no puede entrar.
+- **Menú:** con la sesión iniciada muestra el nombre del usuario y «Cerrar sesión», y sin ella «Registro» e «Iniciar sesión».
+- **Git:** se usa siempre `git pull --ff-only` y los dos merges en orden, develop → feature y feature → develop.
+
+## Cuarta acta: Jueves 12 de noviembre (Sprint Review y Retrospectiva de IT-02)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Revisar lo entregado en IT-02 y la Release R1
+- [x] Comparar las horas estimadas con las reales
+- [x] Analizar qué ha ido bien y qué hay que mejorar
+- [x] Completar el sprint IT-02 y publicar la versión R1 en Jira
+
+### Sprint Review
+Objetivo del sprint: *Permitir el registro de usuarios y la consulta del calendario de eventos, y cerrar la Release R1.* **Cumplido.**
+
+| Elemento | Resultado | Estimado | Real |
+|---|---|---|---|
+| US-04 Ver calendario de eventos | Integrada en develop | 8 h | 6 h |
+| US-09 Registro de usuario | Integrada en develop | 13 h | 10 h 45 min |
+| TK-003 Release R1: regresión y despliegue | R1 en main con la etiqueta R1 | 3 h | 2 h 15 min |
+| TK-007 Reuniones y gestión | Completada | 17 h 30 min | 15 h 40 min |
+| **Total** | | **41 h 30 min** | **34 h 40 min** |
+
+- `main` y `develop` contienen el catálogo, las FAQs, el calendario de eventos y el registro de usuario, y pasan las 60 pruebas automáticas.
+- La regresión de R1 comprobó de nuevo US-01, US-15, US-04 y US-09 sin encontrar fallos.
+- El CI ha salido en verde en todos los push, también en `main`.
+- El tiempo real es menor que el estimado porque el proyecto base y la forma de trabajar de IT-01 ya estaban preparados y el sprint se hizo en dos días.
+
+### Retrospectiva
+
+| Qué ha ido bien | Qué hay que mejorar | Acción para IT-03 |
+|---|---|---|
+| La Release R1 está entregada en `main` con su etiqueta | En US-09 se integró en develop sin traer antes develop a la rama | Antes del merge final, comprobar en el historial que existe el commit «Integrados los últimos cambios de develop» |
+| El CI ha salido en verde en todos los push | Un `git pull` sin `--ff-only` creó en develop un commit de merge de más | Usar siempre `git pull --ff-only` |
+| Todas las revisiones y la regresión están documentadas en `docs/revisiones` | Un commit se subió con un autor genérico y hubo que corregirlo | Comprobar `git config user.name` y `user.email` antes del primer commit |
+| Cada subtarea tiene sus horas reales y el tiempo restante a 0 | El informe de la regresión se guardó dentro de `Proyecto/` y hubo que moverlo | Volver a la raíz con `cd ..` y revisar `git status` antes de cada commit |
+| Los merges entre ramas no han tenido conflictos | Un merge no trajo nada porque develop estaba desactualizado en local | Antes de cada merge, `git checkout develop` y `git pull --ff-only` |
+| | Windows y OneDrive bloquearon carpetas al cambiar de rama | Responder «n» al aviso, no cortar con Ctrl + C y no tener el repositorio en OneDrive |
+| | Las horas de reuniones se registraron otra vez al final del sprint | Registrar las horas al terminar cada reunión |
+
+### Decisiones
+- **IT-02 completado** en Jira el 12/11, sin elementos pendientes.
+- **Versión R1 publicada** en Jira el 12/11. Las épicas siguen abiertas porque tienen historias en R2 y R3.
+- **IT-03** se ejecuta del **12/11 al 13/11** con US-05, US-12, US-02, US-03 y TK-008.
+
 # Práctica 4
 
 
