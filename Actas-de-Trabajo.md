@@ -277,10 +277,9 @@ Objetivo del sprint: *Dejar lista la base técnica y hacer el catálogo general 
 - [x] Aplicar las acciones de mejora de la retrospectiva de IT-01
 
 ### Decisiones
-- **Objetivo del sprint:** *Permitir el registro de usuarios y la consulta del calendario de eventos, y cerrar la Release R1.*
+- **Objetivo del sprint:** Permitir que los usuarios se puedan registrar y consultar el calendario de eventos, y cerrar la Release R1.
 - **Fechas:** IT-02 se ejecuta del **11/11 al 12/11**, como se acordó al cerrar IT-01.
 - **Orden de trabajo:** US-04 y US-09 avanzan en paralelo, cada una en su rama. TK-003 empieza cuando las dos estén integradas en develop.
-- **Registro de usuario:** el alta solo es posible con una invitación válida de un solo uso, la contraseña se guarda cifrada y el correo de verificación es simulado. Se añade el inicio de sesión, necesario para comprobar que una cuenta sin verificar no puede entrar.
 - **Menú:** con la sesión iniciada muestra el nombre del usuario y «Cerrar sesión», y sin ella «Registro» e «Iniciar sesión».
 - **Git:** se usa siempre `git pull --ff-only` y los dos merges en orden, develop → feature y feature → develop.
 
@@ -300,7 +299,7 @@ Objetivo del sprint: *Dejar lista la base técnica y hacer el catálogo general 
 - [x] Completar el sprint IT-02 y publicar la versión R1 en Jira
 
 ### Sprint Review
-Objetivo del sprint: *Permitir el registro de usuarios y la consulta del calendario de eventos, y cerrar la Release R1.* **Cumplido.**
+Objetivo del sprint: Permitir que los usuarios se puedan registrar y consultar el calendario de eventos, y cerrar la Release R1.
 
 | Elemento | Resultado | Estimado | Real |
 |---|---|---|---|
@@ -310,27 +309,22 @@ Objetivo del sprint: *Permitir el registro de usuarios y la consulta del calenda
 | TK-007 Reuniones y gestión | Completada | 17 h 30 min | 15 h 40 min |
 | **Total** | | **41 h 30 min** | **34 h 40 min** |
 
-- `main` y `develop` contienen el catálogo, las FAQs, el calendario de eventos y el registro de usuario, y pasan las 60 pruebas automáticas.
-- La regresión de R1 comprobó de nuevo US-01, US-15, US-04 y US-09 sin encontrar fallos.
-- El CI ha salido en verde en todos los push, también en `main`.
-- El tiempo real es menor que el estimado porque el proyecto base y la forma de trabajar de IT-01 ya estaban preparados y el sprint se hizo en dos días.
+- `main` y `develop` contienen el catálogo, las FAQs, el calendario de eventos y el registro de usuario y pasan las 60 pruebas automáticas.
+- El tiempo real ha sido menor que el estimado porque ya teníamos el proyecto base y ya sabíamos como trabajar y el sprint se hizo en dos días.
 
 ### Retrospectiva
 
 | Qué ha ido bien | Qué hay que mejorar | Acción para IT-03 |
 |---|---|---|
 | La Release R1 está entregada en `main` con su etiqueta | En US-09 se integró en develop sin traer antes develop a la rama | Antes del merge final, comprobar en el historial que existe el commit «Integrados los últimos cambios de develop» |
-| El CI ha salido en verde en todos los push | Un `git pull` sin `--ff-only` creó en develop un commit de merge de más | Usar siempre `git pull --ff-only` |
 | Todas las revisiones y la regresión están documentadas en `docs/revisiones` | Un commit se subió con un autor genérico y hubo que corregirlo | Comprobar `git config user.name` y `user.email` antes del primer commit |
 | Cada subtarea tiene sus horas reales y el tiempo restante a 0 | El informe de la regresión se guardó dentro de `Proyecto/` y hubo que moverlo | Volver a la raíz con `cd ..` y revisar `git status` antes de cada commit |
 | Los merges entre ramas no han tenido conflictos | Un merge no trajo nada porque develop estaba desactualizado en local | Antes de cada merge, `git checkout develop` y `git pull --ff-only` |
-| | Windows y OneDrive bloquearon carpetas al cambiar de rama | Responder «n» al aviso, no cortar con Ctrl + C y no tener el repositorio en OneDrive |
-| | Las horas de reuniones se registraron otra vez al final del sprint | Registrar las horas al terminar cada reunión |
 
 ### Decisiones
-- **IT-02 completado** en Jira el 12/11, sin elementos pendientes.
+- **IT-02 completado** en Jira el 12/11.
 - **Versión R1 publicada** en Jira el 12/11. Las épicas siguen abiertas porque tienen historias en R2 y R3.
-- **IT-03** se ejecuta del **12/11 al 13/11** con US-05, US-12, US-02, US-03 y TK-008.
+- **IT-03** se ejecutará del **12/11 al 13/11** con US-05, US-12, US-02, US-03 y TK-008.
 
 # Práctica 4
 
