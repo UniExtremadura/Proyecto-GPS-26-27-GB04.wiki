@@ -326,6 +326,70 @@ Objetivo del sprint: Permitir que los usuarios se puedan registrar y consultar e
 - **Versión R1 publicada** en Jira el 12/11. Las épicas siguen abiertas porque tienen historias en R2 y R3.
 - **IT-03** se ejecutará del **12/11 al 13/11** con US-05, US-12, US-02, US-03 y TK-008.
 
+## Quinta acta: Jueves 12 de noviembre (Sprint Planning de IT-03)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Iniciar el sprint IT-03 y crear sus ramas desde Jira
+- [x] Repartir las subtareas de US-05, US-12, US-02 y US-03
+- [x] Aplicar las acciones de mejora de la retrospectiva de IT-02
+
+### Decisiones
+- **Objetivo del sprint:** Permitir inscribirse en eventos, dar de alta productos y buscar y filtrar el catálogo.
+- **Fechas:** IT-03 se hace del **12/11 al 13/11**, con fechas comprimidas como en los sprints anteriores. Las fechas planificadas, del 4/11 al 10/11, se quedan como línea base.
+- **Reparto:** Celia tenía tres subtareas y dos de ellas dependían de que otro compañero terminase antes. Para no pasar el límite de dos tareas en curso, la interfaz de US-12 (GB04-93) pasa a José Antonio.
+- **Revisiones:** US-05 y US-12 no tenían subtarea de revisión. Durante el sprint se añaden GB04-136, revisión de US-05 por María Belén, y GB04-137, revisión de US-12 por David, de 1 h cada una. El sprint pasa de 43 h 30 min a 45 h 30 min.
+
+## Sexta acta: Viernes 13 de noviembre (Sprint Review y Retrospectiva de IT-03)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Revisar lo entregado en IT-03
+- [x] Comparar las horas estimadas con las reales
+- [x] Analizar qué ha ido bien y qué hay que mejorar
+- [x] Completar el sprint IT-03 en Jira
+
+### Sprint Review
+Objetivo del sprint: Permitir inscribirse en eventos, dar de alta productos y buscar y filtrar el catálogo.
+
+| Elemento | Resultado | Estimado | Real |
+|---|---|---|---|
+| US-05 Inscribirse en evento | Integrada en develop | 9 h | 7 h 45 min |
+| US-12 Añadir producto | Integrada en develop | 9 h | 7 h 45 min |
+| US-02 Buscar productos | Integrada en develop | 5 h | 4 h 15 min |
+| US-03 Filtrar por categoría | Integrada en develop | 5 h | 4 h 15 min |
+| TK-008 Reuniones y gestión | Completada | 17 h 30 min | 16 h 25 min |
+| **Total** | | **45 h 30 min** | **40 h 25 min** |
+
+- `develop` contiene las cuatro historias y pasa las 134 pruebas automáticas.
+- Cada historia la ha revisado otra persona y su informe está en `docs/revisiones`.
+- Las cuatro ramas se integraron sin ningún conflicto, en este orden: US-03, US-02, US-05 y US-12.
+- El merge de US-02 se repitió por error y dejó dos commits de merge vacíos en develop, que no cambian ningún archivo pero se dejan para no reescribir el historial.
+
+### Retrospectiva
+
+| Qué ha ido bien | Qué hay que mejorar | Acción para IT-04 |
+|---|---|---|
+| Se han cumplido las cuatro historias y el objetivo del sprint | El merge de US-02 se repitió por error | Antes de ejecutar hay que comprobar la rama |
+| Todo el trabajo lo ha revisado otra persona | US-05 y US-12 no tenían revisión y hubo que añadirla durante el sprint | En la planning, hay que comprobar que cada historia tiene su subtarea de revisión |
+| Se reaccionó a tiempo al riesgo de sobrecarga de Celia | El `#done` no cerró alguna subtarea en Jira | Comprobar la subtarea en Jira después de cada commit |
+| Las horas reales quedan por debajo de lo estimado | Casi todos los merges y cierres los hizo el Scrum Master | Repartir los merges con el Tech Lead y el DevOps |
+
+### Decisiones
+- **IT-03 completado** en Jira el 13/11.
+
 # Práctica 4
 
 
