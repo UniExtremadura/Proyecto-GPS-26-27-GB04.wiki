@@ -43,3 +43,27 @@ Como Scrum Master he facilitado el proceso Scrum: he preparado y moderarado las 
 
 ### Valoración y mejoras
 Los tres sprints se cerraron con su objetivo cumplido y el equipo aplicó la mayoría de las mejoras de cada retrospectiva. Para IT-04 quiero repartir los merges con el Tech Lead y el DevOps, que en IT-03 hice casi todos yo, y comprobar la rama antes de ejecutar cada paso.
+
+---
+
+## Celia González Cerrato · Product Owner
+
+*Informe pendiente de completar por Celia.*
+
+---
+
+## José Antonio Ramos Barragán · Tech Lead
+
+*Informe pendiente de completar por José Antonio.*
+
+---
+
+## Adrián Muñoz Ruiz · DevOps / QA
+
+*Informe pendiente de completar por Adrián.*
+
+---
+
+## María Belén Muñoz Ortiz · Developer
+
+*Informe pendiente de completar por María Belén.*
