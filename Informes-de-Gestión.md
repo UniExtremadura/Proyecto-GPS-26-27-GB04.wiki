@@ -66,4 +66,28 @@ Los tres sprints se cerraron con su objetivo cumplido y el equipo aplicó la may
 
 ## María Belén Muñoz Ortiz · Developer
 
-*Informe pendiente de completar por María Belén.*
+### Responsabilidades
+Como Developer he desarrollado y revisado historias de usuario y he hecho la regresión de la Release R1 para comprobar que todo lo anterior seguía funcionando.
+
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-84 · «Ver FAQs» completa (US-15) | 2 h |
+| IT-01 | GB04-82 · Revisión de «ver catálogo general» (US-01) | 2 h 30 min |
+| IT-02 | GB04-87 · Revisión de «registro de usuario» (US-09) | 1 h 30 min |
+| IT-02 | GB04-131 · Regresión de la Release R1 (TK-003) | 1 h 30 min |
+| IT-03 | GB04-98 · «Filtrar por categoría» completa (US-03) | 3 h 30 min |
+| IT-03 | GB04-136 · Revisión de «inscribirse en evento» (US-05) | 45 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 6 h 35 min |
+
+### Gestión y coordinación
+- En las revisiones comprobé cada criterio de aceptación en la web y dejé el informe en `docs/revisiones`.
+- En la regresión de R1 volví a comprobar el catálogo, las FAQs, el calendario y el registro antes de llevar develop a main.
+
+### Problemas y cómo se resolvieron
+- El informe de la regresión de R1 se guardó primero en una carpeta equivocada y hubo que moverlo a `docs/revisiones`. 
+
+### Valoración y mejoras
+Revisar el trabajo de otros compañeros me ha ayudado a entender todo el producto. Para IT-04 propongo seguir avisando en el grupo al terminar cada tarea, para que quien depende de ella pueda empezar cuanto antes.
+
