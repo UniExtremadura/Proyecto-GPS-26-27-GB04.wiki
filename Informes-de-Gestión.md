@@ -48,7 +48,32 @@ Los tres sprints se cerraron con su objetivo cumplido y el equipo aplicó la may
 
 ## Celia González Cerrato · Product Owner
 
-*Informe pendiente de completar por Celia.*
+### Responsabilidades
+Como Product Owner me he encargado de que el producto que se construye sea el que necesita nuestro proyecto: mantener el Product Backlog ordenado por prioridad, aclarar al equipo los criterios de aceptación de cada historia y aceptar o rechazar lo entregado en cada Sprint Review.
+
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-81 · Lógica y datos de «ver catálogo general» (US-01) | 8 h |
+| IT-01 | GB04-83 · Revisión de «ver FAQs» (US-15) | 1 h |
+| IT-02 | GB04-85 · Lógica y datos de «registro de usuario» (US-09) | 6 h |
+| IT-02 | GB04-89 · Revisión de «ver calendario de eventos» (US-04) | 45 min |
+| IT-03 | GB04-91 · Interfaz de «inscribirse en evento» (US-05) | 3 h 30 min |
+| IT-03 | GB04-96 · Revisión de «buscar productos» (US-02) | 45 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 7 h 30 min |
+
+### Gestión y coordinación
+- En cada Sprint Planning confirmé qué historias entraban según su prioridad, empezando por las Must de catálogo, eventos y usuarios.
+- En cada Sprint Review comprobé las historias contra sus criterios de aceptación y acepté las nueve historias entregadas en los tres sprints.
+- En las revisiones que me tocaron, comprobé cada criterio de aceptación en la web y dejé el informe en `docs/revisiones`.
+
+### Problemas y cómo se resolvieron
+- En la planning de IT-03 tenía tres subtareas, dos de ellas a la espera de que otro compañero terminase. Para no pasar el límite de dos tareas en curso, la interfaz de US-12 pasó a José Antonio y pude terminar las mías a tiempo.
+- En el merge de US-09 en IT-02 integré la rama en develop sin traer antes develop a la rama. Quedó anotado en el acta y en los sprints siguientes se comprobó siempre ese paso.
+
+### Valoración y mejoras
+Para IT-04 propongo revisar en la planning que cada historia tenga su subtarea de revisión y que nadie tenga más de dos tareas que dependan de otros.
 
 ---
 
