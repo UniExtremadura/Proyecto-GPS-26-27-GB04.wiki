@@ -1,4 +1,4 @@
-# Informes de Gestión · Práctica 3
+# Informes de Gestión de la Práctica 3
 
 Cada miembro del equipo GB04 describe su papel en la gestión del proyecto durante los sprints IT-01, IT-02 e IT-03, el trabajo que ha hecho, cómo se ha coordinado con el resto y qué mejoraría.
 
