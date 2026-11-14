@@ -85,7 +85,30 @@ Para IT-04 propongo revisar en la planning que cada historia tenga su subtarea d
 
 ## Adrián Muñoz Ruiz · DevOps / QA
 
-*Informe pendiente de completar por Adrián.*
+### Responsabilidades
+Como DevOps me he encargado de la integración continua, del entorno de pruebas y del despliegue de las releases, para que cada cambio se compruebe automáticamente antes de llegar a develop y a main.
+
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-128 · Pipeline de CI y entorno de pruebas (TK-002) | 4 h |
+| IT-02 | GB04-90 · Lógica y datos de «ver calendario de eventos» (US-04) | 2 h 45 min |
+| IT-02 | GB04-130 · Despliegue de la Release R1 (TK-003) | 45 min |
+| IT-03 | GB04-94 · Lógica y datos de «añadir producto» (US-12) | 3 h 30 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 6 h 50 min |
+| IT-01 a IT-03 | Gestión técnica de los tres sprints | 7 h |
+
+### Gestión y coordinación
+- Configuré el CI en GitHub Actions para que ejecute todas las pruebas en cada push a develop.
+- En IT-02 desplegué la Release R1: llevé develop a main y creé la etiqueta R1.
+
+### Problemas y cómo se resolvieron
+- En IT-02 se creó un commit de merge de más en develop por hacer `git pull` sin `--ff-only`. Desde entonces el equipo usa siempre `git pull --ff-only`.
+- En IT-03 subí GB04-94 más tarde de lo previsto y eso retrasó la interfaz de José Antonio. En la retrospectiva se acordó hacer primero las tareas que bloquean a otros y avisar al terminar.
+
+### Valoración y mejoras
+Para IT-04 prepararé la Release R2 y me ocuparé de parte de los merges.
 
 ---
 
