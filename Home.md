@@ -10,6 +10,7 @@ Aquí está toda la información sobre la planificación, desarrollo y gestión 
 - [Sección 5: Requisitos](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Requisitos)
 - [Sección 6: Revisiones y Trazabilidad](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Revisiones-y-Trazabilidad)
 - [Sección 7: Planificación](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Planificaci%C3%B3n)
+- [Sección 8: Informes de Gestión](http://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Informes-de-Gesti%C3%B3n)
 
 ---
 # Descripción General del Proyecto
