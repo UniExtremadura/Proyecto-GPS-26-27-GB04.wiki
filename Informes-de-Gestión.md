@@ -1,1 +1,45 @@
-Informes de Gestión
+# Informes de Gestión · Práctica 3
+
+Cada miembro del equipo GB04 describe su papel en la gestión del proyecto durante los sprints IT-01, IT-02 e IT-03, el trabajo que ha hecho, cómo se ha coordinado con el resto y qué mejoraría.
+
+| Miembro | Rol | Desarrollo y revisión | Reuniones y gestión | Total |
+|---|---|---|---|---|
+| Celia González Cerrato | Product Owner | 20 h | 7 h 30 min | 27 h 30 min |
+| David Muñoz Torrero Pérez | Scrum Master | 12 h 15 min | 7 h 5 min | 19 h 20 min |
+| José Antonio Ramos Barragán | Tech Lead | 15 h | 14 h 5 min | 29 h 5 min |
+| Adrián Muñoz Ruiz | DevOps / QA | 11 h | 13 h 50 min | 24 h 50 min |
+| María Belén Muñoz Ortiz | Developer | 11 h 45 min | 6 h 35 min | 18 h 20 min |
+| **Equipo** | | **70 h** | **49 h 5 min** | **119 h 5 min** |
+
+---
+
+## David Muñoz Torrero Pérez · Scrum Master
+
+### Responsabilidades
+Como Scrum Master he facilitado el proceso Scrum: he preparado y moderarado las reuniones de cada sprint, configurarado y mantenenido Jira, creaando las ramas de cada historia, eliminanado los bloqueos del equipo, comprobanado que se seguía GitFlow con smart commits y redactar las actas.
+
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-126 · Revisión de la arquitectura y el proyecto base (TK-001) | 1 h |
+| IT-01 | GB04-80 · Interfaz de «ver catálogo general» (US-01) | 3 h 45 min |
+| IT-02 | GB04-88 · Interfaz de «ver calendario de eventos» (US-04) | 2 h 30 min |
+| IT-03 | GB04-95 · «Buscar productos» completa (US-02) | 3 h 30 min |
+| IT-03 | GB04-97 · Revisión de «filtrar por categoría» (US-03) | 45 min |
+| IT-03 | GB04-137 · Revisión de «añadir producto» (US-12) | 45 min |
+| IT-01 a IT-03 | Preparación y moderación de las reuniones | 7 h 5 min |
+
+### Gestión y coordinación
+- Al empezar cada sprint lo inicié en Jira con su objetivo y sus fechas, y creé desde Jira una rama `feature/` por historia a partir de develop.
+- Seguí el avance en Jira y en GitHub durante cada sprint y avisé al equipo de lo que se podía hacer en cada momento y de lo que estaba bloqueado.
+- En IT-03 hice los merges de las cuatro historias en develop.
+- Redacté las actas de cada Sprint Planning y de cada Review y Retrospectiva, y completé los tres sprints en Jira.
+
+### Problemas y cómo se resolvieron
+- En la planning de IT-03 detecté la sobrecarga de Celia y propuse pasar GB04-93 a José Antonio.
+- US-05 y US-12 no tenían subtarea de revisión. Durante el sprint añadí GB04-136 y GB04-137 para que todo el trabajo lo revisase otra persona, aunque el sprint pasó de 43 h 30 min a 45 h 30 min.
+- En IT-03 repetí por error el merge de US-02 y quedaron dos commits de merge vacíos en develop. No cambian ningún archivo y se dejaron para no reescribir el historial.
+
+### Valoración y mejoras
+Los tres sprints se cerraron con su objetivo cumplido y el equipo aplicó la mayoría de las mejoras de cada retrospectiva. Para IT-04 quiero repartir los merges con el Tech Lead y el DevOps, que en IT-03 hice casi todos yo, y comprobar la rama antes de ejecutar cada paso.
