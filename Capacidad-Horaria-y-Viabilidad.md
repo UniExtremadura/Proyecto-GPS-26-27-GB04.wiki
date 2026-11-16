@@ -37,10 +37,8 @@ En esta sección vamos a calcular las horas reales de trabajo que nuestro equipo
 Para cumplir con lo que pide la práctica, no hemos restado el mismo porcentaje de tiempo a todo el mundo de forma automática. Hemos ajustado los descuentos a la situación real y al rol de cada persona, y por eso el porcentaje efectivo resulta distinto en cada caso:
 - **Horas base y otros proyectos:** Partimos de unas 4 a 5 horas diarias según la disponibilidad de cada uno. A todos nos hemos restado entre 1,5 y 2 horas al día para cubrir la carga de estudio y trabajos de otras asignaturas.
 -   **Tareas de gestión según el rol:**
-    -   **DevOps/QA (Adrián Muñoz Ruiz) y Tech Lead (José Antonio Ramos Barragán):** Se les descuenta 1 hora diaria de programación porque necesitan ese tiempo para organizar cosas técnicas: automatizar las pruebas y tomar decisiones sobre cómo estructurar el código.
-    -   **Scrum Master (David Muñoz Torrero Pérez) y Product Owner (Celia González Cerrato):** Tienen un descuento de 0,5 horas al día que usarán para organizar las reuniones del equipo, solucionar bloqueos y mantener al día la lista de tareas del proyecto.
-    -   **Reuniones del sprint:** el descuento de 0,5 h al día (2,5 h por semana) de todos los miembros cubre las reuniones de cada sprint: sprint planning 1 h, seguimiento semanal 0,5 h, review 0,5 h y retrospectiva 0,5 h.
-    -   **Developer (María Belén Muñoz Ortiz):** Se le descuenta 0,5 horas diarias para coordinarse técnicamente con el Tech Lead y ayudar a revisar el trabajo de los compañeros.
+    - **Gestión y reuniones (0,5 h/día para todos):** son las reuniones de cada sprint, 2,5 h por semana: sprint planning 1 h, seguimiento semanal 0,5 h, review 0,5 h y retrospectiva 0,5 h.
+    - **Gestión técnica (0,5 h/día más para el Tech Lead y el DevOps/QA):** José Antonio revisa PRs y decisiones de arquitectura, y Adrián mantiene el pipeline CI/CD y el entorno de pruebas. Por eso su descuento de gestión es de 1 h/día.
 
 ## 4. Viabilidad
 
