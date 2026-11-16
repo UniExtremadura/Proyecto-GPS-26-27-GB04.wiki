@@ -115,7 +115,7 @@ Como se puede observar nadie supera su capacidad en ningún sprint y la reserva 
 | Reserva (30 h de margen × tarifa de cada persona) | 816,00 € |
 | **Presupuesto total** | **7.935,00 €** |
 
-Como podemos observar,ProjectLibre muestra el mismo coste (7.119,00 €) porque usa las mismas horas y tarifas (€/h).
+Como podemos observar, ProjectLibre muestra el mismo coste (7.119,00 €) porque usa las mismas horas y las mismas tarifas, expresadas por día (tarifa €/h × 8 h: David 184 €/día, Celia 216, Adrián 232, José Antonio 280 y María Belén 184).
 
 ## 7. Hitos
 
