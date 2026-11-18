@@ -390,6 +390,76 @@ Objetivo del sprint: Permitir inscribirse en eventos, dar de alta productos y bu
 ### Decisiones
 - **IT-03 completado** en Jira el 13/11.
 
+## Séptima acta: Domingo 15 de noviembre (Sprint Planning de IT-04)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Iniciar el sprint IT-04 y crear sus ramas desde Jira
+- [x] Repartir las subtareas de US-07, US-16, US-13 y TK-004
+- [x] Aplicar las acciones de mejora de la retrospectiva de IT-03
+
+### Decisiones
+- **Objetivo del sprint:** Abrir el foro, gestionar el stock y la cesta, y cerrar la Release R2.
+- **Fechas:** IT-04 se hace del **14/11 al 17/11**. Las fechas planificadas, del 11/11 al 17/11, se quedan como línea base.
+- **Reparto:** Celia tenía 9 h en cuatro subtareas y dos de ellas dependían de otros compañeros. La interfaz de US-16 pasa a María Belén, que ya conoce el catálogo.
+- **Revisiones:** US-07 no tenía subtarea de revisión. La interfaz de US-07 (GB04-100) baja de 4 h a 3 h y se añade su revisión, GB04-138, de 1 h para Adrián. Así US-07 sigue en 8 h, el sprint en 41 h 30 min y todas las historias tienen revisión desde la planning, como se acordó en la retrospectiva de IT-03.
+- **Carga de desarrollo:** Celia pasa de 9 h a 5 h, María Belén de 3 h a 6 h y Adrián de 3 h a 4 h.
+- **Merges:** se reparten entre el Tech Lead y el DevOps, como se acordó en la retrospectiva de IT-03. José Antonio integra US-07 y US-13, y Adrián US-16.
+- **Release R2:** primero la valida la Product Owner y después se hace la regresión y se lleva develop a main. Como se decidió en IT-03, develop solo se lleva a main en las releases, así que R2 lleva a main IT-03 e IT-04 juntos.
+
+## Octava acta: Martes 17 de noviembre (Sprint Review y Retrospectiva de IT-04)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Revisar lo entregado en IT-04 y en la Release R2
+- [x] Comparar las horas estimadas con las reales
+- [x] Analizar qué ha ido bien y qué hay que mejorar
+- [x] Completar el sprint IT-04 en Jira
+
+### Sprint Review
+Objetivo del sprint: Abrir el foro (crear tema), gestionar el stock y la cesta, y cerrar la Release R2.
+
+| Elemento | Resultado | Estimado | Real |
+|---|---|---|---|
+| US-07 Crear tema en foro | Integrada en develop | 8 h | 7 h |
+| US-13 Modificar stock | Integrada en develop | 5 h | 4 h 15 min |
+| US-16 Añadir productos a la cesta | Integrada en develop | 8 h | 7 h |
+| TK-004 Release R2 | R2 en main con la etiqueta R2 | 3 h | 2 h 30 min |
+| TK-009 Reuniones y gestión | Completada | 17 h 30 min | 17 h 30 min |
+| **Total** | | **41 h 30 min** | **38 h 15 min** |
+
+- `develop` y `main` contienen las siete historias de R2 y pasan las 244 pruebas automáticas.
+- Cada historia la ha revisado otra persona y su informe está en `docs/revisiones`. US-13 tiene dos revisiones, de la Product Owner y de QA.
+- La Product Owner validó R2 y la regresión de R1 y R2 se aprobó. 
+- La versión **R2** se publicó en Jira el 17/11.
+- Las tres ramas se integraron sin ningún conflicto.
+
+### Retrospectiva
+
+| Qué ha ido bien | Qué hay que mejorar | Acción para IT-05 |
+|---|---|---|
+| Se han cumplido las tres historias y la Release R2 | El sprint empezó tarde, con la planning el 15/11 y el cierre se retrasó al 18/11 por un examen | Hacer la planning el mismo día en que empieza el sprint |
+| Todas las historias tuvieron revisión desde la planning | Una revisión se copió sin hacer el commit y un merge se empezó antes de terminar el anterior | No empezar hasta que te toque y comprobar `git log -1` con `origin` después de cada subida |
+| Los merges se repartieron y no hubo ningún conflicto | El Excel de planificación se subió a la rama de US-07 | Subir la documentación a develop o a su propia rama, nunca a una rama de historia |
+| Las horas reales quedan por debajo de lo estimado | Las horas de reuniones se registraron al final | Registrar las horas de cada reunión al terminarla |
+
+### Decisiones
+- **Calendario:** por un examen, el cierre de IT-04 se retrasa al **18/11 a las 14:30** e IT-05 empieza el **18/11 a las 15:30**.
+- **Merges:** José Antonio no pudo hacer sus merges por estar enfermo. Los de US-13 y US-07 los hizo María Belén.
+- **IT-04 completado** en Jira el 18/11.
+
 # Práctica 4
 
 
