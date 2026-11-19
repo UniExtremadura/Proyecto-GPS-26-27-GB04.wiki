@@ -460,6 +460,70 @@ Objetivo del sprint: Abrir el foro (crear tema), gestionar el stock y la cesta, 
 - **Merges:** José Antonio no pudo hacer sus merges por estar enfermo. Los de US-13 y US-07 los hizo María Belén.
 - **IT-04 completado** en Jira el 18/11.
 
+## Novena acta: Miércoles 18 de noviembre (Sprint Planning de IT-05)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Acordar el nuevo alcance de la Práctica 3 y el calendario de IT-05 e IT-06
+- [x] Iniciar el sprint IT-05 y crear sus ramas desde Jira
+- [x] Repartir las subtareas de US-17, US-08 y US-06
+- [x] Aplicar las acciones de mejora de la retrospectiva de IT-04
+
+### Decisiones
+- **Alcance:** la IT-04, IT-05 e IT-06 pasan a la Práctica 3, para entregar el proyecto completo en esta práctica y poder realizar la práctica 4 con el proyecto entero hecho.
+- **Objetivo del sprint:** Completar la compra simulada, responder en el foro y publicar eventos desde administración.
+- **Fechas:** IT-05 se hace del **18/11 al 20/11** e IT-06 del **20/11 al 22/11**, para empezar la Práctica 4 el lunes 23/11. Las fechas planificadas se quedan como línea base y el vencimiento de las incidencias de IT-05 pasa al 20/11.
+- **Integración:** se siguen haciendo los merges con `--no-ff` desde la terminal. 
+- **Cierre del proyecto:** al terminar IT-06 se lleva develop a main con la etiqueta R3 y se publica la versión R3 en Jira.
+
+## Décima acta: Viernes 20 de noviembre (Sprint Review y Retrospectiva de IT-05)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Revisar lo entregado en IT-05
+- [x] Comparar las horas estimadas con las reales
+- [x] Analizar qué ha ido bien y qué hay que mejorar
+- [x] Completar el sprint IT-05 en Jira
+
+### Sprint Review
+Objetivo del sprint: Completar la compra simulada, responder en el foro y publicar eventos desde administración. 
+
+| Elemento | Resultado | Estimado | Real |
+|---|---|---|---|
+| US-17 Simular compra | Integrada en develop | 13 h | 11 h 45 min |
+| US-08 Responder en foro | Integrada en develop | 5 h | 4 h 15 min |
+| US-06 Añadir evento | Integrada en develop | 8 h | 7 h |
+| TK-010 Reuniones y gestión | Completada | 17 h 30 min | 17 h 30 min |
+| **Total** | | **43 h 30 min** | **40 h 30 min** |
+
+- `develop` contiene las tres historias y pasa las 368 pruebas automáticas.
+- Cada historia la ha revisado otra persona y su informe está en `docs/revisiones`.
+- Las tres ramas se integraron sin ningún conflicto, en este orden: US-17, US-08 y US-06.
+- En la revisión de US-17 se encontró un fallo: al volver al resumen con el botón Atrás del navegador, el botón de confirmar se quedaba desactivado. Se corrigió en la misma revisión, con una prueba nueva, antes de integrar.
+
+### Retrospectiva
+
+| Qué ha ido bien | Qué hay que mejorar | Acción para IT-06 |
+|---|---|---|
+| Se han cumplido las tres historias y el objetivo del sprint en dos días y medio | El `#done` no movió a «Listo» GB04-110, GB04-117 ni US-06, y GB04-115 se quedó con 15 min de restante | Seguir comprobando la subtarea y la historia en Jira después de cada commit y merge |
+| La revisión encontró un fallo real y se corrigió antes de integrar | Las horas de las reuniones no se registraron al terminar cada una | Registrar las horas al final del sprint, pero con un registro por reunión y su fecha |
+
+### Decisiones
+- **IT-05 completado** en Jira el 20/11.
+- **IT-06** se hace del **20/11 al 22/11** con US-10, US-11, US-14, TK-005 Release R3 y TK-011, y cierra el proyecto con la Release R3 en main.
+
 # Práctica 4
 
 
