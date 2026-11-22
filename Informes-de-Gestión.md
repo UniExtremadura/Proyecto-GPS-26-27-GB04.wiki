@@ -76,4 +76,36 @@ Los seis sprints se cerraron con su objetivo cumplido y las tres releases están
 
 ## María Belén Muñoz Ortiz · Developer
 
+### Responsabilidades
+Como Developer he desarrollado y revisado historias de usuario, he hecho la regresión de la Release R1 y he integrado historias en develop cuando hacía falta.
 
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-84 · «Ver FAQs» completa (US-15) | 2 h |
+| IT-01 | GB04-82 · Revisión de «ver catálogo general» (US-01) | 2 h 30 min |
+| IT-02 | GB04-87 · Revisión de «registro de usuario» (US-09) | 1 h 30 min |
+| IT-02 | GB04-131 · Regresión de la Release R1 (TK-003) | 1 h 30 min |
+| IT-03 | GB04-98 · «Filtrar por categoría» completa (US-03) | 3 h 30 min |
+| IT-03 | GB04-136 · Revisión de «inscribirse en evento» (US-05) | 45 min |
+| IT-04 | GB04-103 · «Modificar stock» completa (US-13) | 2 h 45 min |
+| IT-04 | GB04-105 · Interfaz de «añadir productos a la cesta» (US-16) | 2 h 45 min |
+| IT-05 | GB04-110 · Interfaz de «simular compra»: confirmación y pedido (US-17) | 2 h 45 min |
+| IT-05 | GB04-113 · Revisión de «responder en foro» (US-08) | 45 min |
+| IT-05 | GB04-117 · Revisión de «añadir evento» (US-06) | 45 min |
+| IT-06 | GB04-123 · Lógica y datos de «notificación de eventos» (US-11) | 3 h 45 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 6 h 35 min |
+| IT-04 a IT-06 | Reuniones de los tres sprints | 7 h 30 min |
+
+### Gestión y coordinación
+- En las revisiones comprobé cada criterio de aceptación en la web y dejé el informe en `docs/revisiones`.
+- En la regresión de R1 volví a comprobar el catálogo, las FAQs, el calendario y el registro antes de llevar develop a main.
+- En IT-04 hice los merges de US-13 y US-07 en lugar de José Antonio, que estaba enfermo, y en IT-06 integré US-11.
+
+### Problemas y cómo se resolvieron
+- El informe de la regresión de R1 se guardó primero en una carpeta equivocada y hubo que moverlo a `docs/revisiones`.
+- En IT-05 el `#done` no movió a «Listo» GB04-110 ni GB04-117, y en IT-06 GB04-123 se quedó «En curso». Las pasé a mano y desde entonces compruebo Jira después de cada commit.
+
+### Valoración y mejoras
+Revisar el trabajo de otros compañeros y hacer merges que no eran míos me ha ayudado a entender todo el proyecto. Para la Práctica 4 propongo seguir avisando en el grupo al terminar cada tarea, para que quien depende de ella pueda empezar cuanto antes.
