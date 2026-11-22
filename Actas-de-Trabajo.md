@@ -524,6 +524,76 @@ Objetivo del sprint: Completar la compra simulada, responder en el foro y public
 - **IT-05 completado** en Jira el 20/11.
 - **IT-06** se hace del **20/11 al 22/11** con US-10, US-11, US-14, TK-005 Release R3 y TK-011, y cierra el proyecto con la Release R3 en main.
 
+## Undécima acta: Viernes 20 de noviembre (Sprint Planning de IT-06)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Iniciar el sprint IT-06
+- [x] Comprobar las subtareas de US-10, US-11, US-14, TK-005 y TK-011
+- [x] Repartir el trabajo respetando el límite de 2 tareas en curso por persona
+
+### Decisiones
+- **Objetivo del sprint:** Añadir la moderación, notificaciones y contacto, y cerrar la Release R3.
+- **Fechas:** IT-06 se inicia en Jira el **20/11 a las 16:00** y termina el **22/11 a las 23:59**. 
+- **Contenido:** US-10 Moderar foro y bloquear cuentas, 8 h, US-11 Notificación de eventos, 8 h, US-14 Formulario de contacto, 5 h, TK-005 Release R3, 3 h, y TK-011 Reuniones y gestión, 17 h 30 min. En total, **41 h 30 min**.
+- **Revisiones:** cada historia tiene su subtarea de revisión y nadie revisa su propio trabajo. US-10 la revisa David, y US-11 y US-14 las revisa Celia.
+- **Carga:** Celia es quien más horas de desarrollo tiene, 7 h, porque además de las revisiones hace la interfaz de US-10. 
+- **Ramas:** David crea desde Jira las ramas de las tres historias y de la release, a partir de develop.
+
+## Duodécima acta: Domingo 22 de noviembre (Sprint Review y Retrospectiva de IT-06)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Revisar lo entregado en IT-06 y en la Release R3
+- [x] Comparar las horas estimadas con las reales
+- [x] Analizar qué ha ido bien y qué hay que mejorar
+- [x] Completar el sprint IT-06 en Jira y cerrar el proyecto
+
+### Sprint Review
+Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la Release R3 (entrega final).
+
+| Elemento | Resultado | Estimado | Real |
+|---|---|---|---|
+| US-10 Moderar foro y bloquear cuentas | Integrada en develop | 8 h | 7 h 15 min |
+| US-11 Notificación de eventos | Integrada en develop | 8 h | 7 h 15 min |
+| US-14 Formulario de contacto | Integrada en develop | 5 h | 4 h 30 min |
+| TK-005 Release R3 | R3 en main con la etiqueta R3 | 3 h | 2 h 30 min |
+| TK-011 Reuniones y gestión | Completada | 17 h 30 min | 17 h 30 min |
+| **Total** | | **41 h 30 min** | **39 h** |
+
+- `develop` y `main` contienen las 17 historias del proyecto y pasan las **481 pruebas** automáticas.
+- Cada historia la ha revisado otra persona y su informe está en `docs/revisiones`.
+- La versión **R3** se publicó en Jira el 22/11. Con R1, R2 y R3 publicadas, el proyecto queda entregado.
+- Las tres ramas se integraron sin ningún conflicto.
+- US-10 cambió tres pruebas antiguas del foro a propósito: una cuenta bloqueada ahora pierde la sesión abierta, como pide su criterio US-10-AC-03.
+
+### Retrospectiva
+
+| Qué ha ido bien | Qué hay que mejorar | Acción para la Práctica 4 |
+|---|---|---|
+| Trabajar por rondas permitió hacer tres tareas a la vez sin pasar de 2 en curso por persona | Unas horas se registraron en la tarea principal en vez de en la subtarea, GB04-123 no pasó sola a «Listo» y GB04-121 y US-10 se quedaron con tiempo restante | Seguir comprobando en Jira el estado y el restante de la subtarea y de la historia |
+| Los merges se hicieron uno detrás de otro y no hubo ningún conflicto | | |
+| Las horas reales quedan por debajo de lo estimado en todos los elementos | | |
+
+### Decisiones
+- **Orden de los merges:** se cambia el previsto en la planning, US-14 → US-10 → US-11, por **US-14 → US-11 → US-10**, porque US-10 fue la última historia en revisarse.
+- **IT-06 completado** en Jira el 22/11 y versión R3 publicada.
+- **Cierre de la Práctica 3:** cada miembro amplía su informe de Informes de Gestión a los seis sprints.
+- **Práctica 4:** empieza el lunes 23/11 con el proyecto completo.
+
+
 # Práctica 4
 
 
