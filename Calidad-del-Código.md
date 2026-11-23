@@ -38,4 +38,106 @@ Cada miembro del equipo GB04 ha analizado con **SonarCloud** su copia pública d
 | 4 | | | | | [#]() |
 | 5 | | | | | [#]() |
 
-(Repetir este apartado para Celia, José Antonio, Adrián y María Belén)
+---
+
+## Celia González Cerrato · Eventos y compra
+
+### Análisis inicial y final
+
+| Métrica | Inicial | Final |
+|---|---|---|
+| Bugs (Reliability) | | |
+| Vulnerabilidades (Security) | | |
+| Code Smells (Maintainability) | | |
+| Security Hotspots | | |
+| Cobertura | | |
+| Duplicaciones | | |
+| Quality Gate | | |
+
+### Incidencias resueltas
+
+| # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
+|---|---|---|---|---|---|
+| 1 | | | | | [#]() |
+| 2 | | | | | [#]() |
+| 3 | | | | | [#]() |
+| 4 | | | | | [#]() |
+| 5 | | | | | [#]() |
+
+---
+
+## José Antonio Ramos Barragán · Usuarios, moderación y base
+
+### Análisis inicial y final
+
+| Métrica | Inicial | Final |
+|---|---|---|
+| Bugs (Reliability) | | |
+| Vulnerabilidades (Security) | | |
+| Code Smells (Maintainability) | | |
+| Security Hotspots | | |
+| Cobertura | | |
+| Duplicaciones | | |
+| Quality Gate | | |
+
+### Incidencias resueltas
+
+| # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
+|---|---|---|---|---|---|
+| 1 | | | | | [#]() |
+| 2 | | | | | [#]() |
+| 3 | | | | | [#]() |
+| 4 | | | | | [#]() |
+| 5 | | | | | [#]() |
+
+---
+
+## Adrián Muñoz Ruiz · Foro y soporte
+
+### Análisis inicial y final
+
+| Métrica | Inicial | Final |
+|---|---|---|
+| Bugs (Reliability) | | |
+| Vulnerabilidades (Security) | | |
+| Code Smells (Maintainability) | | |
+| Security Hotspots | | |
+| Cobertura | | |
+| Duplicaciones | | |
+| Quality Gate | | |
+
+### Incidencias resueltas
+
+| # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
+|---|---|---|---|---|---|
+| 1 | | | | | [#]() |
+| 2 | | | | | [#]() |
+| 3 | | | | | [#]() |
+| 4 | | | | | [#]() |
+| 5 | | | | | [#]() |
+
+---
+
+## María Belén Muñoz Ortiz · Inventario, cesta y notificaciones
+
+### Análisis inicial y final
+
+| Métrica | Inicial | Final |
+|---|---|---|
+| Bugs (Reliability) | | |
+| Vulnerabilidades (Security) | | |
+| Code Smells (Maintainability) | | |
+| Security Hotspots | | |
+| Cobertura | | |
+| Duplicaciones | | |
+| Quality Gate | | |
+
+### Incidencias resueltas
+
+| # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
+|---|---|---|---|---|---|
+| 1 | | | | | [#]() |
+| 2 | | | | | [#]() |
+| 3 | | | | | [#]() |
+| 4 | | | | | [#]() |
+| 5 | | | | | [#]() |
