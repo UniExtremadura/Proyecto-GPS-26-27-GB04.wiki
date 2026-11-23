@@ -58,6 +58,46 @@ Los seis sprints se cerraron con su objetivo cumplido y las tres releases están
 
 ## Celia González Cerrato · Product Owner
 
+### Responsabilidades
+Como Product Owner me he encargado de que el producto que se construye sea el que necesita nuestro proyecto: mantener el Product Backlog ordenado por prioridad, aclarar al equipo los criterios de aceptación de cada historia, aceptar o rechazar lo entregado en cada Sprint Review y validar cada release.
+
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-81 · Lógica y datos de «ver catálogo general» (US-01) | 8 h |
+| IT-01 | GB04-83 · Revisión de «ver FAQs» (US-15) | 1 h |
+| IT-02 | GB04-85 · Lógica y datos de «registro de usuario» (US-09) | 6 h |
+| IT-02 | GB04-89 · Revisión de «ver calendario de eventos» (US-04) | 45 min |
+| IT-03 | GB04-91 · Interfaz de «inscribirse en evento» (US-05) | 3 h 30 min |
+| IT-03 | GB04-96 · Revisión de «buscar productos» (US-02) | 45 min |
+| IT-04 | GB04-100 · Interfaz de «crear tema en foro» (US-07) | 2 h 45 min |
+| IT-04 | GB04-101 · Revisión de «modificar stock» (US-13) | 45 min |
+| IT-04 | GB04-132 · Validación de la Release R2 (TK-004) | 45 min |
+| IT-05 | GB04-107 · Lógica y datos de «simular compra» (US-17) | 5 h 30 min |
+| IT-05 | GB04-115 · Lógica y datos de «añadir evento» (US-06) | 2 h 45 min |
+| IT-06 | GB04-119 · Interfaz de «moderar foro y bloquear cuentas» (US-10) | 2 h 45 min |
+| IT-06 | GB04-124 · Revisión de «formulario de contacto» (US-14) | 1 h 45 min |
+| IT-06 | GB04-122 · Revisión de «notificación de eventos» (US-11) | 45 min |
+| IT-06 | GB04-134 · Validación de la Release R3 (TK-005) | 45 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 7 h 30 min |
+| IT-04 a IT-06 | Reuniones de los tres sprints | 7 h 30 min |
+
+### Gestión y coordinación
+- En cada Sprint Planning confirmé qué historias se hacian según su prioridad, empezando por las Must de catálogo, eventos y usuarios.
+- En cada Sprint Review comprobé las historias contra sus criterios de aceptación y acepté las 17 historias del proyecto.
+- En las revisiones que me tocaron, comprobé cada criterio de aceptación en la web y dejé el informe en `docs/revisiones`.
+- Validé las releases R2 y R3 recorriendo en la web todas sus historias antes de llevarlas a `main`.
+
+### Problemas y cómo se resolvieron
+- En la planning de IT-03 tenía tres subtareas, dos de ellas a la espera de que otro compañero terminase. Para no pasar el límite de dos tareas en curso, la interfaz de US-12 pasó a José Antonio y pude terminar las mías a tiempo.
+- En el merge de US-09 en IT-02 integré la rama en develop sin traer antes develop a la rama. Quedó anotado en el acta y en los sprints siguientes se comprobó siempre ese paso.
+- En IT-05 la lógica de US-17 bloqueaba dos interfaces, así que la hice la primera, antes que la de US-06.
+- En IT-06 era quien más horas de desarrollo tenía, 7 h. Se ordenaron mis tareas para no tener nunca más de dos a la vez.
+
+### Valoración y mejoras
+Las 17 historias se han entregado y cumplen sus criterios de aceptación. Revisar en la planning que cada historia tuviese su subtarea de revisión, como propuse en IT-03, ha funcionado desde IT-04. Para la Práctica 4 propongo dejar escritas en la spec las aclaraciones de alcance en cuanto se acuerden, para no tener que resolverlas durante la revisión.
+
 
 
 ---
