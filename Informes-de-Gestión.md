@@ -104,7 +104,42 @@ Las 17 historias se han entregado y cumplen sus criterios de aceptación. Revisa
 
 ## José Antonio Ramos Barragán · Tech Lead
 
+### Responsabilidades
+Como Tech Lead he definido la arquitectura del producto y he velado por la calidad técnica.
 
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-127 · Arquitectura y proyecto base (TK-001) | 4 h |
+| IT-01 | GB04-129 · Revisión del pipeline de CI (TK-002) | 45 min |
+| IT-02 | GB04-86 · Interfaz de «registro de usuario» (US-09) | 3 h 15 min |
+| IT-03 | GB04-92 · Lógica y datos de «inscribirse en evento» (US-05) | 3 h 30 min |
+| IT-03 | GB04-93 · Interfaz de «añadir producto» (US-12) | 3 h 30 min |
+| IT-04 | GB04-106 · Lógica y datos de «añadir productos a la cesta» (US-16) | 3 h 30 min |
+| IT-05 | GB04-109 · Interfaz de «simular compra»: resumen y método de pago (US-17) | 2 h 45 min |
+| IT-05 | GB04-116 · Revisión de «añadir evento» (US-06) | 45 min |
+| IT-06 | GB04-120 · Lógica y datos de «moderar foro y bloquear cuentas» (US-10) | 3 h 45 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 6 h 50 min |
+| IT-01 a IT-03 | Gestión técnica de los tres sprints | 7 h 15 min |
+| IT-04 a IT-06 | Reuniones de los tres sprints | 7 h 30 min |
+| IT-04 a IT-06 | Gestión técnica de los tres sprints | 7 h 30 min |
+
+### Gestión y coordinación
+- Definí la arquitectura en capas, rutas, gestores, repositorios y SQLite, con Python, Flask y pytest, y dejé el proyecto base preparado para que cada historia se añadiese sin tocar lo anterior.
+- En la gestión técnica de cada sprint revisé las ramas, los merges y que el código nuevo respetase la arquitectura.
+- En IT-03 hice la interfaz de US-12 para quitarle trabajo a Celia.
+- En IT-05 integré US-17 en develop y en IT-06 integré US-10, el último merge de historias del proyecto.
+
+### Problemas y cómo se resolvieron
+- La inscripción en eventos tenía que funcionar aunque llegasen varias peticiones a la vez por la última plaza. La plaza se reserva en una sola operación de la base de datos y comprueba con varias peticiones simultáneas que nunca hay plazas negativas ni inscripciones duplicadas.
+- GB04-93 dependía de la lógica de GB04-94 y no pude empezarla hasta que estuvo subida.
+- En IT-04 estuve enfermo y no pude hacer los merges de US-13 y US-07, que hizo María Belén.
+- En IT-06, al bloquear una cuenta había que cerrar también su sesión abierta. Se comprueba la cuenta en cada petición y se cambiaron tres pruebas antiguas del foro que esperaban otro comportamiento.
+- En IT-06 empecé GB04-120 más tarde de lo previsto, y la interfaz de Celia y la revisión de David tuvieron que esperar.
+
+### Valoración y mejoras
+Cada historia se ha añadido con archivos nuevos y cambios pequeños, y no ha habido ningún conflicto en los merges de IT-04 a IT-06. Para la Práctica 4 quiero empezar el mismo día las tareas que bloquean a otros.
 
 ---
 
