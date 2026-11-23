@@ -110,6 +110,43 @@ Las 17 historias se han entregado y cumplen sus criterios de aceptación. Revisa
 
 ## Adrián Muñoz Ruiz · DevOps / QA
 
+## Adrián Muñoz Ruiz · DevOps / QA
+
+### Responsabilidades
+Como DevOps me he encargado de la integración continua, del entorno de pruebas y del despliegue de las releases, para que cada cambio se compruebe automáticamente antes de llegar a develop y a main. Como QA he hecho la regresión de R2 y R3.
+
+### Trabajo realizado
+
+| Sprint | Subtarea | Horas |
+|---|---|---|
+| IT-01 | GB04-128 · Pipeline de CI y entorno de pruebas (TK-002) | 4 h |
+| IT-02 | GB04-90 · Lógica y datos de «ver calendario de eventos» (US-04) | 2 h 45 min |
+| IT-02 | GB04-130 · Despliegue de la Release R1 (TK-003) | 45 min |
+| IT-03 | GB04-94 · Lógica y datos de «añadir producto» (US-12) | 3 h 30 min |
+| IT-04 | GB04-102 · Revisión de «modificar stock» (US-13) | 45 min |
+| IT-04 | GB04-138 · Revisión de «crear tema en foro» (US-07) | 45 min |
+| IT-04 | GB04-133 · Regresión y despliegue de la Release R2 (TK-004) | 1 h 45 min |
+| IT-05 | GB04-112 · «Responder en foro» completa (US-08) | 2 h 45 min |
+| IT-05 | GB04-108 · Revisión de «simular compra» (US-17) | 45 min |
+| IT-06 | GB04-125 · «Formulario de contacto» completa (US-14) | 2 h 45 min |
+| IT-06 | GB04-135 · Regresión final y despliegue de la Release R3 (TK-005) | 1 h 45 min |
+| IT-01 a IT-03 | Reuniones de los tres sprints | 6 h 50 min |
+| IT-01 a IT-03 | Gestión técnica de los tres sprints | 7 h |
+| IT-04 a IT-06 | Reuniones de los tres sprints | 7 h 30 min |
+| IT-04 a IT-06 | Gestión técnica de los tres sprints | 7 h 30 min |
+
+### Gestión y coordinación
+- Desplegué las tres releases: llevé develop a `main` y creé las etiquetas R1, R2 y R3.
+- Integré US-16 en IT-04, US-08 en IT-05 y US-14 en IT-06, la primera de su sprint.
+- En la regresión final comprobé con 481 pruebas automáticas y en la web que R1, R2 y R3 seguían funcionando juntas.
+
+### Problemas y cómo se resolvieron
+- En IT-02 se creó un commit de merge de más en develop por hacer `git pull` sin `--ff-only`. Desde entonces el equipo usa siempre `git pull --ff-only`.
+- En IT-03 subí GB04-94 más tarde de lo previsto y eso retrasó la interfaz de José Antonio. En la retrospectiva se acordó hacer primero las tareas que bloquean a otros y avisar al terminar.
+- En la revisión de US-17 encontré un fallo: al volver al resumen con el botón Atrás del navegador, el botón de confirmar se quedaba desactivado. Lo corregí en la misma revisión, con una prueba nueva, antes de integrar.
+
+### Valoración y mejoras
+Las tres releases están en `main` con su etiqueta y todas las pruebas en verde. Para la Práctica 4 quiero comprobar la ruta de la terminal antes de descomprimir o ejecutar cualquier paso.
 
 
 ---
