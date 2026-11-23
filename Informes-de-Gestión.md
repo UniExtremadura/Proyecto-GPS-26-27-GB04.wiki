@@ -110,8 +110,6 @@ Las 17 historias se han entregado y cumplen sus criterios de aceptación. Revisa
 
 ## Adrián Muñoz Ruiz · DevOps / QA
 
-## Adrián Muñoz Ruiz · DevOps / QA
-
 ### Responsabilidades
 Como DevOps me he encargado de la integración continua, del entorno de pruebas y del despliegue de las releases, para que cada cambio se compruebe automáticamente antes de llegar a develop y a main. Como QA he hecho la regresión de R2 y R3.
 
