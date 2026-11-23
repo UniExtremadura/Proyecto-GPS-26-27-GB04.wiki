@@ -619,8 +619,6 @@ Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la
 | Adrián Muñoz Ruiz | Foro y soporte (EP-03 y US-14) | `foro`, `contacto`, `faqs`, `gestor_foro`, `gestor_soporte`, `foro_repo`, `incidencias_repo`, plantillas `foro/`, `contacto/` y `faqs/` |
 | María Belén Muñoz Ortiz | Inventario, cesta y notificaciones (EP-06, US-16 y EP-05) | `admin_productos`, `admin_stock`, `cesta`, `notificaciones`, `gestor_notificacion`, `cesta_repo`, `notificaciones_repo`, plantillas `cesta/` y `notificaciones/` |
 
-Cada componente incluye también su hoja de estilos de `static/css`.
-
 ### Decisiones
 - **Reparto por épicas:** a cada miembro le toca la parte que más ha desarrollado en la Práctica 3, para corregir código que ya conoce.
 - **Copia pública:** el repositorio del grupo es privado y un fork no se puede hacer público, así que cada miembro sube una copia con `git clone --mirror` y `git push --mirror` a un repositorio público propio, `Proyecto-GPS-GB04-sonar`.
