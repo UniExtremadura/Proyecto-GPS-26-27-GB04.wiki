@@ -593,8 +593,39 @@ Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la
 - **Cierre de la Práctica 3:** cada miembro amplía su informe de Informes de Gestión a los seis sprints.
 - **Práctica 4:** empieza el lunes 23/11 con el proyecto completo.
 
-
 # Práctica 4
 
+## Primera acta: Lunes 23 de noviembre 
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Repartir los componentes del proyecto para que entre todos se cubran todos
+- [x] Acordar una configuración común de SonarCloud y GitHub Actions
+- [x] Fijar el proceso para resolver las incidencias y la fecha de entrega
+
+### Reparto de componentes
+
+| Miembro | Componente | Archivos de los que corrige incidencias |
+|---|---|---|
+| David Muñoz Torrero Pérez | Catálogo (EP-01) | `catalogo`, `busqueda`, `categorias`, `inicio`, `gestor_catalogo`, `gestor_inicio`, `productos_repo`, `ajustes_repo`, plantillas `catalogo/` e `inicio.html` |
+| Celia González Cerrato | Eventos y compra (EP-02 y US-17) | `eventos`, `admin_eventos`, `pedidos`, `gestor_evento`, `eventos_repo`, `pedidos_repo`, plantillas `eventos/` |
+| José Antonio Ramos Barragán | Usuarios, moderación y base (EP-04 y TK-001) | `usuarios`, `sesion`, `moderacion`, `gestor_usuario`, `usuarios_repo`, `app/__init__.py`, `db.py`, `run.py`, plantillas `usuarios/`, `admin/`, `moderacion/`, `errores/` y `base.html` |
+| Adrián Muñoz Ruiz | Foro y soporte (EP-03 y US-14) | `foro`, `contacto`, `faqs`, `gestor_foro`, `gestor_soporte`, `foro_repo`, `incidencias_repo`, plantillas `foro/`, `contacto/` y `faqs/` |
+| María Belén Muñoz Ortiz | Inventario, cesta y notificaciones (EP-06, US-16 y EP-05) | `admin_productos`, `admin_stock`, `cesta`, `notificaciones`, `gestor_notificacion`, `cesta_repo`, `notificaciones_repo`, plantillas `cesta/` y `notificaciones/` |
+
+Cada componente incluye también su hoja de estilos de `static/css`.
+
+### Decisiones
+- **Reparto por épicas:** a cada miembro le toca la parte que más ha desarrollado en la Práctica 3, para corregir código que ya conoce.
+- **Copia pública:** el repositorio del grupo es privado y un fork no se puede hacer público, así que cada miembro sube una copia con `git clone --mirror` y `git push --mirror` a un repositorio público propio, `Proyecto-GPS-GB04-sonar`.
+- **Configuración común:** todos analizan el proyecto completo con el mismo `sonar-project.properties` y el mismo workflow `.github/workflows/sonar.yml`. Cada miembro solo corrige incidencias de sus archivos.
+- **Análisis inicial:** se hace antes de tocar el código y se guarda una captura del Overview.
+- **Si faltan incidencias:** quien tenga menos de 5 en sus archivos lo avisa en el grupo y se reparten las sobrantes.
 
 # Práctica 5
