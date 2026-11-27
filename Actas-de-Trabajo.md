@@ -611,19 +611,19 @@ Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la
 
 ### Reparto de componentes
 
-| Miembro | Componente | Archivos de los que corrige incidencias |
-|---|---|---|
-| David Muñoz Torrero Pérez | Catálogo (EP-01) | `catalogo`, `busqueda`, `categorias`, `inicio`, `gestor_catalogo`, `gestor_inicio`, `productos_repo`, `ajustes_repo`, plantillas `catalogo/` e `inicio.html` |
-| Celia González Cerrato | Eventos y compra (EP-02 y US-17) | `eventos`, `admin_eventos`, `pedidos`, `gestor_evento`, `eventos_repo`, `pedidos_repo`, plantillas `eventos/` |
-| José Antonio Ramos Barragán | Usuarios, moderación y base (EP-04 y TK-001) | `usuarios`, `sesion`, `moderacion`, `gestor_usuario`, `usuarios_repo`, `app/__init__.py`, `db.py`, `run.py`, plantillas `usuarios/`, `admin/`, `moderacion/`, `errores/` y `base.html` |
-| Adrián Muñoz Ruiz | Foro y soporte (EP-03 y US-14) | `foro`, `contacto`, `faqs`, `gestor_foro`, `gestor_soporte`, `foro_repo`, `incidencias_repo`, plantillas `foro/`, `contacto/` y `faqs/` |
-| María Belén Muñoz Ortiz | Inventario, cesta y notificaciones (EP-06, US-16 y EP-05) | `admin_productos`, `admin_stock`, `cesta`, `notificaciones`, `gestor_notificacion`, `cesta_repo`, `notificaciones_repo`, plantillas `cesta/` y `notificaciones/` |
+| Miembro | Componente de referencia |
+|---|---|
+| David Muñoz Torrero Pérez | Catálogo (EP-01) |
+| Celia González Cerrato | Eventos y compra (EP-02 y US-17) |
+| José Antonio Ramos Barragán | Usuarios, moderación y base (EP-04 y TK-001) |
+| Adrián Muñoz Ruiz | Foro y soporte (EP-03 y US-14) |
+| María Belén Muñoz Ortiz | Inventario, cesta y notificaciones (EP-06, US-16 y EP-05) |
 
 ### Decisiones
-- **Reparto por épicas:** a cada miembro le toca la parte que más ha desarrollado en la Práctica 3, para corregir código que ya conoce.
-- **Copia pública:** el repositorio del grupo es privado y un fork no se puede hacer público, así que cada miembro sube una copia con `git clone --mirror` y `git push --mirror` a un repositorio público propio, `Proyecto-GPS-GB04-sonar`.
-- **Configuración común:** todos analizan el proyecto completo con el mismo `sonar-project.properties` y el mismo workflow `.github/workflows/sonar.yml`. Cada miembro solo corrige incidencias de sus archivos.
+- **Reparto por épicas:** a cada miembro le corresponde, como componente de referencia, la parte que más desarrolló en la Práctica 3.
+- **Incidencias:** el análisis del proyecto completo solo detecta 5 incidencias propias del código, así que no se pueden repartir entre cinco personas. Se acuerda que **todos los miembros corrigen las mismas 5 incidencias**, cada uno en su propia copia pública y con una rama y una PR por incidencia.
+- **Copia pública:** cada miembro trabaja en una copia pública propia del repositorio del grupo, que es donde se ejecuta SonarCloud.
+- **Configuración común:** todos analizan el proyecto completo (`Proyecto/app` y `Proyecto/tests`) con el mismo `sonar-project.properties` y el mismo workflow `.github/workflows/sonar.yml`.
 - **Análisis inicial:** se hace antes de tocar el código y se guarda una captura del Overview.
-- **Si faltan incidencias:** quien tenga menos de 5 en sus archivos lo avisa en el grupo y se reparten las sobrantes.
 
 # Práctica 5
