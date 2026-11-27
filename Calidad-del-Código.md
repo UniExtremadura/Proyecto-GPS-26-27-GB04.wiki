@@ -1,12 +1,12 @@
 # Calidad del Código de la Práctica 4
 
-Cada miembro del equipo GB04 ha analizado con **SonarCloud** su copia pública del proyecto, ha corregido al menos cinco incidencias de su componente y ha vuelto a analizarlo para comprobar la mejora. El reparto está en [Actas de Trabajo](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Actas-de-Trabajo).
+Cada miembro del equipo GB04 ha hecho un fork público del proyecto, lo ha analizado con **SonarCloud** mediante GitHub Actions, ha corregido las incidencias detectadas (una rama y una Pull Request por incidencia) y ha vuelto a analizarlo para comprobar la mejora. El reparto y las decisiones están en [Actas de Trabajo](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Actas-de-Trabajo).
 
 ## Resumen del equipo
 
 | Miembro | Componente | Repositorio GitHub | Proyecto SonarCloud | Incidencias al inicio | Incidencias al final |
 |---|---|---|---|---|---|
-| David Muñoz Torrero Pérez | Catálogo | [enlace]() | [enlace]() | | |
+| David Muñoz Torrero Pérez | Aplicación completa | [enlace](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=Daviiiidmtp_Proyecto-GPS-26-27-GB04) | 8 | 0 |
 | Celia González Cerrato | Eventos y compra | [enlace]() | [enlace]() | | |
 | José Antonio Ramos Barragán | Usuarios, moderación y base | [enlace]() | [enlace]() | | |
 | Adrián Muñoz Ruiz | Foro y soporte | [enlace]() | [enlace]() | | |
@@ -14,29 +14,34 @@ Cada miembro del equipo GB04 ha analizado con **SonarCloud** su copia pública d
 
 ---
 
-## David Muñoz Torrero Pérez · Catálogo
+## David Muñoz Torrero Pérez
 
 ### Análisis inicial y final
 
 | Métrica | Inicial | Final |
 |---|---|---|
-| Bugs (Reliability) | | |
-| Vulnerabilidades (Security) | | |
-| Code Smells (Maintainability) | | |
-| Security Hotspots | | |
-| Cobertura | | |
-| Duplicaciones | | |
-| Quality Gate | | |
+| Bugs (Reliability) | 4 (C) | 0 (A) |
+| Vulnerabilidades (Security) | 4 (D) | 0 (A) |
+| Code Smells (Maintainability) | 0 (A) | 0 (A) |
+| Security Hotspots | 0 | 0 |
+| Cobertura | 95,3 % | 95,3 % |
+| Duplicaciones | 0,0 % | 0,0 % |
+| Quality Gate | Failed | Passed |
+
+El análisis inicial es el primero con GitHub Actions (commit `91058a9`). Incluye las 7 incidencias del proyecto más una de `sonar.yml`, que apareció al añadir el workflow. El final corresponde al merge de la PR #7 (commit `78d1c70`), con 0 incidencias abiertas.
 
 ### Incidencias resueltas
 
 | # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
 |---|---|---|---|---|---|
-| 1 | | | | | [#]() |
-| 2 | | | | | [#]() |
-| 3 | | | | | [#]() |
-| 4 | | | | | [#]() |
-| 5 | | | | | [#]() |
+| 1 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_compra_gestor.py` L60 | La prueba genera 20 códigos de compra y comprueba que no se repite ninguno | [#1](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/1) |
+| 2 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_contacto_gestor.py` L88 | La prueba genera 20 códigos de incidencia y comprueba que no se repite ninguno | [#2](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/2) |
+| 3 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_soporte.py` L15 | Regex de email: las partes del dominio excluyen el punto (`[^@\s.]+(?:\.[^@\s.]+)+`) | [#3](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/3) |
+| 4 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_usuario.py` L14 | Misma corrección de la regex de email | [#4](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/4) |
+| 5 | python:S4502 · protección CSRF desactivada | Seguridad · Alta | `Proyecto/app/__init__.py` L21 | Se activa `CSRFProtect` (Flask-WTF 1.3.0), se añade el token a los 20 formularios POST y solo se desactiva en la configuración de pruebas | [#5](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/5) |
+| 6 | githubactions:S8541 · pip sin `--only-binary :all:` | Seguridad · Media | `.github/workflows/ci.yml` L34 | pip solo instala paquetes ya compilados, que no ejecutan nada al instalarse | [#6](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/6) |
+| 7 | githubactions:S8544 · dependencias sin versiones bloqueadas | Seguridad · Media | `.github/workflows/ci.yml` L34 | Instalación desde `requirements-lock.txt` con versión y hash de cada paquete y `--require-hashes` | [#7](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/7) |
+| 8 | githubactions:S8544 · dependencias sin versiones bloqueadas | Seguridad · Media | `.github/workflows/sonar.yml` L21 | Misma corrección en el workflow de SonarCloud | [#7](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04/pull/7) |
 
 ---
 
