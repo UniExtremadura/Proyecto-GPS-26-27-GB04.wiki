@@ -595,7 +595,7 @@ Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la
 
 # Práctica 4
 
-## Primera acta: Lunes 23 de noviembre 
+## Primera acta: Lunes 23 de noviembre
 
 ### Participantes
 - Celia González Cerrato
@@ -620,10 +620,38 @@ Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la
 | María Belén Muñoz Ortiz | Inventario, cesta y notificaciones (EP-06, US-16 y EP-05) |
 
 ### Decisiones
-- **Reparto por épicas:** a cada miembro le corresponde, como componente de referencia, la parte que más desarrolló en la Práctica 3.
-- **Incidencias:** el análisis del proyecto completo solo detecta 5 incidencias propias del código, así que no se pueden repartir entre cinco personas. Se acuerda que **todos los miembros corrigen las mismas 5 incidencias**, cada uno en su propia copia pública y con una rama y una PR por incidencia.
-- **Copia pública:** cada miembro trabaja en una copia pública propia del repositorio del grupo, que es donde se ejecuta SonarCloud.
-- **Configuración común:** todos analizan el proyecto completo (`Proyecto/app` y `Proyecto/tests`) con el mismo `sonar-project.properties` y el mismo workflow `.github/workflows/sonar.yml`.
-- **Análisis inicial:** se hace antes de tocar el código y se guarda una captura del Overview.
+- **Reparto por épicas:** a cada miembro le corresponde la parte que más desarrolló en la Práctica 3.
+- **Proceso:** una rama `fix/sonar-…` y una Pull Request contra `main` del repositorio propio por cada incidencia, indicando la regla, el archivo, la línea y el enlace a SonarCloud. 
+- **Análisis inicial:** se hace antes de tocar el código.
+- **Configuración común:** todos vamos a analizar el proyecto completo (Proyecto/app y Proyecto/tests) con el mismo sonar-project.properties y el mismo workflow .github/workflows/sonar.yml.
+
+## Segunda acta: Miércoles 25 de noviembre (cambio de plan, por WhatsApp)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Ajustar el reparto al número real de incidencias
+- [x] Decidir cómo se crea la copia pública del repositorio
+
+### Decisiones
+- **Incidencias:** SonarCloud solo detecta **7 incidencias** en todo el proyecto (4 de fiabilidad y 3 de seguridad), así que no se pueden repartir por componentes. Se acuerda que todos vamos a corregir las 7, cada uno en su propio repositorio.
+
+| # | Archivo | Incidencia | Tipo |
+|---|---|---|---|
+| 1 | `tests/test_compra_gestor.py` | La aserción compara la misma expresión | Fiabilidad · Media |
+| 2 | `tests/test_contacto_gestor.py` | La aserción compara la misma expresión | Fiabilidad · Media |
+| 3 | `app/gestores/gestor_soporte.py` | Expresión regular lenta (backtracking) | Fiabilidad · Media |
+| 4 | `app/gestores/gestor_usuario.py` | Expresión regular lenta (backtracking) | Fiabilidad · Media |
+| 5 | `app/__init__.py` | Protección CSRF desactivada | Seguridad · Alta |
+| 6 | `.github/workflows/ci.yml` | pip sin `--only-binary :all:` | Seguridad · Media |
+| 7 | `.github/workflows/ci.yml` | Dependencias sin versiones bloqueadas | Seguridad · Media |
+
+- **Fork:** cada miembro va a hacer un fork del proyecto y va a trabajar en su fork público en lugar de en una copia del proyecto como se había pensado. Las Pull Requests se abren siempre contra `main` del fork, nunca contra el repositorio del grupo.
+- **Resultados:** cada miembro rellena su apartado en [Calidad del Código](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Calidad-del-C%C3%B3digo) con los análisis inicial y final y las incidencias resueltas con su PR.
 
 # Práctica 5
