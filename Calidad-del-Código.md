@@ -45,7 +45,7 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 ---
 
-## Celia González Cerrato · Eventos y compra
+## Celia González Cerrato 
 
 ### Análisis inicial y final
 
@@ -71,7 +71,7 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 ---
 
-## José Antonio Ramos Barragán · Usuarios, moderación y base
+## José Antonio Ramos Barragán 
 
 ### Análisis inicial y final
 
@@ -97,7 +97,7 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 ---
 
-## Adrián Muñoz Ruiz · Foro y soporte
+## Adrián Muñoz Ruiz 
 
 ### Análisis inicial y final
 
