@@ -28,7 +28,7 @@ Cada miembro del equipo GB04 ha hecho un fork público del proyecto, lo ha anali
 | Duplicaciones | 0,0 % | 0,0 % |
 | Quality Gate | Failed | Passed |
 
-El análisis inicial es el primero con GitHub Actions (commit `91058a9`). Incluye las 7 incidencias del proyecto más una de `sonar.yml`, que apareció al añadir el workflow. El final corresponde al merge de la PR #7 (commit `78d1c70`), con 0 incidencias abiertas.
+El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias del proyecto más una de `sonar.yml`, que apareció al añadir el workflow. El final corresponde al merge de la PR #7 con 0 incidencias abiertas.
 
 ### Incidencias resueltas
 
