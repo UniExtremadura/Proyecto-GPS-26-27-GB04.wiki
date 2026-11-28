@@ -9,7 +9,7 @@ Cada miembro del equipo GB04 ha hecho un fork público del proyecto, lo ha anali
 | David Muñoz Torrero Pérez | Aplicación completa | [enlace](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=Daviiiidmtp_Proyecto-GPS-26-27-GB04) | 8 | 0 |
 | Celia González Cerrato | Aplicación completa | [enlace]() | [enlace]() | | |
 | José Antonio Ramos Barragán | Aplicación completa | [enlace]() | [enlace]() | | |
-| Adrián Muñoz Ruiz | Aplicación completa | [enlace]() | [enlace]() | | |
+| Adrián Muñoz Ruiz | Aplicación completa | [enlace](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=Adriotus2003_Proyecto-GPS-26-27-GB04) | | |
 | María Belén Muñoz Ortiz | Aplicación completa | [enlace](https://github.com/meyrayo/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=meyrayo_Proyecto-GPS-26-27-GB04) | 7 | 0 |
 
 ---
@@ -98,8 +98,6 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 ---
 
 ## Adrián Muñoz Ruiz 
-
-Repositorio: https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04 · SonarCloud: https://sonarcloud.io/project/overview?id=Adriotus2003_Proyecto-GPS-26-27-GB04
 
 Nota: las fichas 6 y 7 (`ci.yml`) no aparecen en mi análisis porque `sonar.sources` solo incluye `Proyecto/app`.
 
