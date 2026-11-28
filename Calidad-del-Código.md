@@ -24,7 +24,7 @@ Cada miembro del equipo GB04 ha hecho un fork público del proyecto, lo ha anali
 | Vulnerabilidades (Security) | 4 (D) | 0 (A) |
 | Code Smells (Maintainability) | 0 (A) | 0 (A) |
 | Security Hotspots | 0 | 0 |
-| Cobertura | 95,3 % | 100 % |
+| Cobertura | 95,3 % | 95,3 % |
 | Duplicaciones | 0,0 % | 0,0 % |
 | Quality Gate | Failed | Passed |
 
