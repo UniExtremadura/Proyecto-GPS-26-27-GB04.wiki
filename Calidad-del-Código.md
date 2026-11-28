@@ -99,27 +99,31 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 ## Adrián Muñoz Ruiz 
 
+Repositorio: https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04 · SonarCloud: https://sonarcloud.io/project/overview?id=Adriotus2003_Proyecto-GPS-26-27-GB04
+
+Nota: las fichas 6 y 7 (`ci.yml`) no aparecen en mi análisis porque `sonar.sources` solo incluye `Proyecto/app`.
+
 ### Análisis inicial y final
 
 | Métrica | Inicial | Final |
 |---|---|---|
-| Bugs (Reliability) | | |
-| Vulnerabilidades (Security) | | |
-| Code Smells (Maintainability) | | |
-| Security Hotspots | | |
-| Cobertura | | |
-| Duplicaciones | | |
-| Quality Gate | | |
+| Bugs (Reliability) | 4 (C) | 0 (A) |
+| Vulnerabilidades (Security) | 1 (D) | 0 (A) |
+| Code Smells (Maintainability) | 0 (A) | 0 (A) |
+| Security Hotspots | 0 | 0 |
+| Cobertura | 95,6 % | 95,6 % |
+| Duplicaciones | 0,0 % | 0,0 % |
+| Quality Gate | Passed | Passed |
 
 ### Incidencias resueltas
 
 | # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
 |---|---|---|---|---|---|
-| 1 | | | | | [#]() |
-| 2 | | | | | [#]() |
-| 3 | | | | | [#]() |
-| 4 | | | | | [#]() |
-| 5 | | | | | [#]() |
+| 1 | python:S5863 | Reliability · Medium | `Proyecto/tests/test_compra_gestor.py`, L60 | La prueba genera 20 códigos de compra y comprueba que no se repite ninguno | [#1](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04/pull/1) |
+| 2 | python:S5863 | Reliability · Medium | `Proyecto/tests/test_contacto_gestor.py`, L88 | La prueba genera 20 códigos de incidencia y comprueba que no se repite ninguno | [#2](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04/pull/2) |
+| 3 | python:S8786 | Reliability · Medium | `Proyecto/app/gestores/gestor_soporte.py`, L15 | Expresión regular del email sin backtracking: el dominio se valida por trozos sin puntos | [#3](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04/pull/3) |
+| 4 | python:S8786 | Reliability · Medium | `Proyecto/app/gestores/gestor_usuario.py`, L14 | Expresión regular del email sin backtracking: el dominio se valida por trozos sin puntos | [#4](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04/pull/4) |
+| 5 | python:S4502 | Security · High | `Proyecto/app/__init__.py`, L21 | Se activa CSRFProtect de Flask-WTF y los 20 formularios POST llevan el token oculto | [#5](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04/pull/5) |
 
 ---
 
