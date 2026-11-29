@@ -70,6 +70,7 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 | 5 | S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_usuario.py` L14 | Misma corrección en la expresión regular de validación de correo electrónico | [#3](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/3)  |
 
 ---
+## José Antonio Ramos Barragán
 
 ### Análisis inicial y final
 
