@@ -8,7 +8,7 @@ Cada miembro del equipo GB04 ha hecho un fork público del proyecto, lo ha anali
 |---|---|---|---|---|---|
 | David Muñoz Torrero Pérez | Aplicación completa | [enlace](https://github.com/Daviiiidmtp/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=Daviiiidmtp_Proyecto-GPS-26-27-GB04) | 8 | 0 |
 | Celia González Cerrato | Aplicación completa | [enlace](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=cgzrrt_Proyecto-GPS-26-27-GB04) | 7 | 0 |
-| José Antonio Ramos Barragán | Aplicación completa | [enlace]() | [enlace]() | | |
+| José Antonio Ramos Barragán | Aplicación completa | [enlace](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=josentoniorbex_Proyecto-GPS-26-27-GB04) | 9 | 0 |
 | Adrián Muñoz Ruiz | Aplicación completa | [enlace](https://github.com/Adriotus2003/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=Adriotus2003_Proyecto-GPS-26-27-GB04) | 5 | 0 |
 | María Belén Muñoz Ortiz | Aplicación completa | [enlace](https://github.com/meyrayo/Proyecto-GPS-26-27-GB04) | [enlace](https://sonarcloud.io/project/overview?id=meyrayo_Proyecto-GPS-26-27-GB04) | 7 | 0 |
 
@@ -71,31 +71,33 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 ---
 
-## José Antonio Ramos Barragán 
-
 ### Análisis inicial y final
 
 | Métrica | Inicial | Final |
 |---|---|---|
-| Bugs (Reliability) | | |
-| Vulnerabilidades (Security) | | |
-| Code Smells (Maintainability) | | |
-| Security Hotspots | | |
-| Cobertura | | |
-| Duplicaciones | | |
-| Quality Gate | | |
+| Bugs (Reliability) | 2 (C) | 0 (A) |
+| Vulnerabilidades (Security) | 5 (D) | 0 (A) |
+| Code Smells (Maintainability) | 2 (A) | 0 (A) |
+| Security Hotspots | 0 | 0 |
+| Cobertura | 95,3 % | 95,3 % |
+| Duplicaciones | 0,0 % | 0,0 % |
+| Quality Gate | Failed | Passed |
+
+El análisis inicial es el primero con GitHub Actions. Incluye las 7 incidencias del proyecto y 2 de `sonar.yml`, que aparecieron al añadir el workflow. El final corresponde al merge de la PR #9, con 0 incidencias abiertas.
 
 ### Incidencias resueltas
 
 | # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
 |---|---|---|---|---|---|
-| 1 | | | | | [#]() |
-| 2 | | | | | [#]() |
-| 3 | | | | | [#]() |
-| 4 | | | | | [#]() |
-| 5 | | | | | [#]() |
-
----
+| 1 | githubactions:S7637 · acción sin fijar a un commit SHA | Seguridad · Alta | `.github/workflows/sonar.yml` L27 | La acción de SonarCloud se fija al SHA completo de su versión, con la versión en un comentario | [#1](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/1) |
+| 2 | githubactions:S8544 · dependencias sin versiones bloqueadas | Seguridad · Media | `.github/workflows/sonar.yml` L23 | Instalación desde `requirements-lock.txt` con versión y hash de cada paquete (`--require-hashes`) | [#2](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/2) |
+| 3 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_soporte.py` L15 | Las partes del dominio del email excluyen el punto, así no hay backtracking | [#3](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/3) |
+| 4 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_usuario.py` L14 | Misma corrección que la anterior | [#4](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/4) |
+| 5 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_compra_gestor.py` L60 | Los dos códigos se guardan en variables antes de compararlos | [#5](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/5) |
+| 6 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_contacto_gestor.py` L88 | Los dos códigos se guardan en variables antes de compararlos | [#6](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/6) |
+| 7 | python:S4502 · protección CSRF desactivada | Seguridad · Alta | `Proyecto/app/__init__.py` L21 | Se activa `CSRFProtect` de Flask-WTF, se añade el token a los 20 formularios POST y solo se desactiva en la configuración de pruebas | [#7](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/7) |
+| 8 | githubactions:S8541 · pip sin `--only-binary :all:` | Seguridad · Media | `.github/workflows/ci.yml` L34 | pip solo instala paquetes ya compilados, que no ejecutan nada al instalarse | [#8](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/8) |
+| 9 | githubactions:S8544 · dependencias sin versiones bloqueadas | Seguridad · Media | `.github/workflows/ci.yml` L34 | Instalación desde `requirements-lock.txt` con versión y hash de cada paquete | [#9](https://github.com/josentoniorbex/Proyecto-GPS-26-27-GB04/pull/9) |
 
 ## Adrián Muñoz Ruiz 
 
