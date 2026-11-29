@@ -45,29 +45,29 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 ---
 
-## Celia González Cerrato 
+## Celia González Cerrato
 
 ### Análisis inicial y final
 
 | Métrica | Inicial | Final |
 |---|---|---|
-| Bugs (Reliability) | | |
-| Vulnerabilidades (Security) | | |
-| Code Smells (Maintainability) | | |
-| Security Hotspots | | |
-| Cobertura | | |
-| Duplicaciones | | |
-| Quality Gate | | |
+| Bugs (Reliability) | 4 (C) | 0 (A) |
+| Vulnerabilidades (Security) | 3 (D) | 0 (A) |
+| Code Smells (Maintainability) | 0 (A) | 0 (A) |
+| Security Hotspots | 0 | 0 |
+| Cobertura | 95,6 % | 95,6 % |
+| Duplicaciones | 0,0 % | 0,0 % |
+| Quality Gate | Failed | Failed |
 
 ### Incidencias resueltas
 
 | # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
 |---|---|---|---|---|---|
-| 1 | | | | | [#]() |
-| 2 | | | | | [#]() |
-| 3 | | | | | [#]() |
-| 4 | | | | | [#]() |
-| 5 | | | | | [#]() |
+| 1 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_compra_gestor.py` L60 | Se generan códigos de compra distintos antes de compararlos para evitar comparar la misma expresión | [#1](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/1) |
+| 2 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_contacto_gestor.py` L88 | Se generan códigos de incidencia distintos antes de compararlos para evitar comparar la misma expresión | [#2](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/2) |
+| 3 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_soporte.py` L15 | Se simplifica la expresión regular del correo excluyendo el punto en los segmentos del dominio para evitar backtracking | [#3](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/3) |
+| 4 | python:S4502 · protección CSRF desactivada | Seguridad · Alta | `Proyecto/app/__init__.py` L21 | Se activa `CSRFProtect` de Flask-WTF, se añade el token oculto en los formularios POST y se desactiva solo en `test_config` | [#4](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/4) |
+| 5 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_usuario.py` L14 | Misma corrección en la expresión regular de validación de correo electrónico | [#5](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/5) |
 
 ---
 
