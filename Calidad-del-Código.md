@@ -63,11 +63,11 @@ El análisis inicial es el primero con GitHub Actions, incluye las 7 incidencias
 
 | # | Regla | Tipo y severidad | Archivo y línea | Corrección | PR |
 |---|---|---|---|---|---|
-| 1 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_compra_gestor.py` L60 | Se generan códigos de compra distintos antes de compararlos para evitar comparar la misma expresión | [#1](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/1) |
-| 2 | python:S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_contacto_gestor.py` L88 | Se generan códigos de incidencia distintos antes de compararlos para evitar comparar la misma expresión | [#2](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/2) |
-| 3 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_soporte.py` L15 | Se simplifica la expresión regular del correo excluyendo el punto en los segmentos del dominio para evitar backtracking | [#3](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/3) |
-| 4 | python:S4502 · protección CSRF desactivada | Seguridad · Alta | `Proyecto/app/__init__.py` L21 | Se activa `CSRFProtect` de Flask-WTF, se añade el token oculto en los formularios POST y se desactiva solo en `test_config` | [#4](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/4) |
-| 5 | python:S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_usuario.py` L14 | Misma corrección en la expresión regular de validación de correo electrónico | [#5](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/5) |
+| 1 | S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_compra_gestor.py` L60 | Se generan códigos de compra distintos antes de compararlos para evitar comparar la misma expresión | [#5](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/5) |
+| 2 | S5863 · la aserción compara la misma expresión | Fiabilidad · Media | `Proyecto/tests/test_contacto_gestor.py` L88 | Se generan códigos de incidencia distintos antes de compararlos para evitar comparar la misma expresión | [#1](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/1) |
+| 3 | S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_soporte.py` L15 | Se simplifica la expresión regular del correo excluyendo el punto en los segmentos del dominio para evitar backtracking | [#2](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/2) |
+| 4 | S4502 · protección CSRF desactivada | Seguridad · Alta | `Proyecto/app/__init__.py` L21 | Se activa `CSRFProtect` de Flask-WTF, se añade el token oculto en los formularios POST y se desactiva solo en `test_config` | [#4](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/4) |
+| 5 | S8786 · expresión regular con backtracking | Fiabilidad · Media | `Proyecto/app/gestores/gestor_usuario.py` L14 | Misma corrección en la expresión regular de validación de correo electrónico | [#3](https://github.com/cgzrrt/Proyecto-GPS-26-27-GB04/pull/3)  |
 
 ---
 
