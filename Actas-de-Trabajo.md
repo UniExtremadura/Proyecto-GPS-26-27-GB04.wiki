@@ -655,3 +655,36 @@ Objetivo del sprint: Añadir moderación, notificaciones y contacto, y cerrar la
 - **Resultados:** cada miembro rellena su apartado en [Calidad del Código](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/wiki/Calidad-del-C%C3%B3digo) con los análisis inicial y final y las incidencias resueltas con su PR.
 
 # Práctica 5
+
+## Primera acta: Miércoles 2 de diciembre (Reparto de la Práctica 5)
+
+### Participantes
+- Celia González Cerrato
+- David Muñoz Torrero Pérez
+- Adrián Muñoz Ruiz
+- José Antonio Ramos Barragán
+- María Belén Muñoz Ortiz
+
+### Objetivos
+- [x] Leer el enunciado de la Práctica 5 y repartir el trabajo
+- [x] Elegir cómo conectar la web con Grafana Cloud
+- [x] Decidir qué métricas y qué paneles tendrá el Dashboard
+- [x] Fijar las fechas de trabajo y de entrega
+
+### Reparto
+
+| Persona | Rol | Tarea |
+|---|---|---|
+| David Muñoz Torrero Pérez | Scrum Master | Integrar la monitorización en el repositorio, llevarla a `develop` y `main` y documentar en la Wiki |
+| Celia González Cerrato | Product Owner | Validar que el Dashboard cumple los 7 puntos del enunciado y que la URL pública se ve sin iniciar sesión |
+| Adrián Muñoz Ruiz | DevOps / QA | Comprobar que las 489 pruebas y el CI pasan y que `.env` no se sube a GitHub |
+| José Antonio Ramos Barragán | Tech Lead | Revisar `monitorizacion.py` |
+| María Belén Muñoz Ortiz | Developer | Crear el stack de Grafana Cloud del grupo y el token, importar el Dashboard y publicarlo |
+| Todos | | Arrancar la web con su `.env` y generar tráfico 15 minutos desde su ordenador |
+
+### Decisiones
+- **Conexión:** OpenTelemetry con instrumentación automática de Flask y se envían métricas, trazas y logs a Grafana Cloud.
+- **Dashboard:** 11 paneles de 7 tipos distintos, incluidos los logs.
+- **Seguridad:** el token lo crea María Belén y va en `Proyecto/.env`, que no se sube a GitHub.
+- **Git:** rama `feature/practica5-grafana` desde `develop`, integrada en `develop` y después en `main`.
+
