@@ -99,6 +99,7 @@ Capturas con tráfico real:
 # 5. URL pública 
 
 - **Dashboard público:** https://chippercarnation1743.grafana.net/public-dashboards/8e2f9efd32d84c998030c82d9e67fc65
+- **JSON del Dashboard:** [docs/grafana/dashboard-hogar-del-hobbit.json](https://github.com/UniExtremadura/Proyecto-GPS-26-27-GB04/blob/main/docs/grafana/dashboard-hogar-del-hobbit.json)
 
 Lo comprobamos en una ventana de incógnito, sin iniciar sesión:
 
