@@ -130,3 +130,11 @@ Lo comprobamos en una ventana de incógnito, sin iniciar sesión:
 | La clave de Grafana no puede estar en GitHub | Va en el `.env` y nos la pasamos por privado |
 | Las pruebas no deben enviar datos a Grafana | La web solo envía datos si hay `.env` y nunca durante las pruebas |
 | El panel de acciones salía con cada fila en una página | Lo pusimos en formato tabla |
+
+# 7. Reparto de tareas
+
+| Miembro | Tarea |
+|---|---|
+| David | Código en el repositorio y Wiki |
+| María Belén | Cuenta de Grafana, Dashboard y URL pública |
+| Celia, Adrián y José Antonio | Revisión y tráfico |
