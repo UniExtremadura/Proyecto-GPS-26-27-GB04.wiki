@@ -69,6 +69,22 @@ Simula 3 personas a la vez durante 15 minutos. Miran el catálogo, buscan produc
 
 # 4. Dashboard
 
+**Consultas** (`M` = `http_server_request_duration_seconds`, todas con `job="hogar-del-hobbit"`)
+
+| # | Consulta |
+|---|---|
+| 1 | `sum(increase(M_count[$__range]))` |
+| 2 | `histogram_quantile(0.95, sum by (le) (rate(M_bucket[$__range])))` |
+| 3 | `100 * sum(increase(M_count{http_response_status_code=~"4..\|5.."}[$__range])) / sum(increase(M_count[$__range]))` |
+| 4 | `sum(increase(M_sum[$__range])) / sum(increase(M_count[$__range]))` |
+| 5 | `sum by (http_route) (rate(M_count[$__rate_interval]))` |
+| 6 | `histogram_quantile(0.95, sum by (le) (rate(M_bucket[$__rate_interval])))`, igual con 0.50 y 0.99 |
+| 7 | `sum by (http_response_status_code) (increase(M_count[$__range]))` |
+| 8 | `topk(10, sum by (http_route) (increase(M_count[$__range])))` |
+| 9 | `sum by (accion, resultado) (increase(hobbit_acciones_total[$__range]))` |
+| 10 | `sum by (instance) (rate(M_count[$__rate_interval]))` |
+| 11 | `{service_name="hogar-del-hobbit"}` (LogQL) |
+
 | # | Panel | Qué mide | Tipo | Cómo leerlo |
 |---|---|---|---|---|
 | 1 | Peticiones atendidas | Cuántas visitas ha recibido la web | Stat | Cuanto más alto, más uso |
