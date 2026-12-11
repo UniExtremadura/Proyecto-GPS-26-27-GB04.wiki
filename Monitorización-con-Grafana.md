@@ -16,7 +16,7 @@ flowchart LR
 La web usa **OpenTelemetry** para mandar cada 10 segundos tres tipos de datos a Grafana Cloud:
 
 | Tipo | Qué es | 
-|---|---|---|
+|---|---|
 | Métricas | Números que cambian con el tiempo |
 | Trazas | El recorrido de cada visita | 
 | Logs | Los mensajes que escribe la web | 
